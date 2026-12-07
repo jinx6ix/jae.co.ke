@@ -7,10 +7,8 @@
 //
 // This runs after `npm ci` (fresh node_modules) on every build, so it survives
 // dependency reinstalls.
-"use strict";
-
-const fs = require("fs");
-const path = require("path");
+import fs from "fs";
+import path from "path";
 
 const target = path.join(
   "node_modules",
