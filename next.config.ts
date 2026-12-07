@@ -32,6 +32,12 @@ const NEXT_PUBLIC_SERVER_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
 const nextConfig: NextConfig = {
   trailingSlash: false,
 
+  // Required for Cloudflare Pages + OpenNext deployment: next build must
+  // emit .next/standalone so @opennextjs/cloudflare can bundle it.
+  // Without this, OpenNext's bundle step dies on
+  // .next/standalone/.next/server/pages-manifest.json (ENOENT).
+  output: 'standalone',
+
   images: {
     // Was `unoptimized: true` — that skipped Next's image optimizer
     // entirely, which hurts Core Web Vitals (LCP) once real photos
