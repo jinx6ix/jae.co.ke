@@ -51,5 +51,38 @@ function makeClient(): PrismaClient {
   return new PrismaClient({ adapter });
 }
 
-export const prisma = globalForPrisma.prisma ?? makeClient();
-if (process.env.NODE_ENV !== 'production') globalForPrisma.prisma = prisma;
+/**
+ * Lazily-constructed Prisma client.
+ *
+ * The client is NOT created at module load time. Importing this module must be
+ * safe without a database (e.g. during `next build` in CI where DATABASE_URL is
+ * unset). The connection is established on first actual use at request time;
+ * if DATABASE_URL is still absent then, makeClient() throws as before.
+ */
+let clientInstance: PrismaClient | null = null;
+
+function getClient(): PrismaClient {
+  if (!clientInstance) {
+    clientInstance = globalForPrisma.prisma ?? makeClient();
+    if (process.env.NODE_ENV !== 'production') globalForPrisma.prisma = clientInstance;
+  }
+  return clientInstance;
+}
+
+// Proxy so every existing `prisma.model.method()` call site works unchanged,
+// with methods rebound so `this` (the client) is preserved.
+export const prisma = new Proxy({} as PrismaClient, {
+  get(_target, prop: string) {
+    const client = getClient();
+    const value = client[prop as keyof PrismaClient];
+    return typeof value === 'function' ? (value as (...args: any[]) => any).bind(client) : value;
+  },
+});
+
+if (process.env.NODE_ENV !== 'production') {
+  // Expose the real client on globalThis so hot-reloads in dev reuse it.
+  Object.defineProperty(globalForPrisma, 'prisma', {
+    get: () => clientInstance ?? makeClient(),
+    configurable: true,
+  });
+}
