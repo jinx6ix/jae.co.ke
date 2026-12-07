@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "build": "npm run cms:generate:importmap && next build",
+    "build": "npm run cms:generate:importmap && npx opennextjs-cloudflare build --skipWranglerConfigCheck",
     "deploy": "npx wrangler pages deploy .next --project-name jae-co-ke",
     "preview": "npx wrangler pages deploy .next --project-name jae-co-ke --branch preview",
     "start": "next start",
