@@ -28,7 +28,7 @@ if (!fs.existsSync(target)) {
 
 let content = fs.readFileSync(target, "utf8");
 const old = 'external: ["./middleware.mjs"]';
-const neo = 'external: ["./middleware.mjs", "sharp", "@img"]';
+const neo = 'external: ["./middleware.mjs", "sharp", "@img", /^sharp-.*/, /^@img\\/sharp-.*/]';
 
 if (content.includes(neo)) {
   console.log("Already patched.");
