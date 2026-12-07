@@ -115,6 +115,22 @@ function normalizeVideo(raw: PayloadVideo): PublicVideo | null {
 }
 
 /**
+ * Payload (getPayload) requires PAYLOAD_SECRET and PAYLOAD_DATABASE_URL to
+ * initialize and query. During CI builds these are often unset, so importing
+ * or calling Payload-dependent modules must not crash `next build`.
+ *
+ * When the env vars are absent we return empty results: no static video
+ * pages are generated at build time, and the build/deploy proceeds. In
+ * production both vars are set (see .env.example), so full Payload
+ * functionality is preserved at runtime.
+ */
+function isPayloadConfigured(): boolean {
+  return Boolean(
+    process.env.PAYLOAD_SECRET && process.env.PAYLOAD_DATABASE_URL
+  )
+}
+
+/**
  * Create the Payload client.
  */
 async function getPayloadClient() {
@@ -130,6 +146,10 @@ async function getPayloadClient() {
  * `_status` must NOT be used here.
  */
 async function fetchAllVideoSlugs(): Promise<string[]> {
+  if (!isPayloadConfigured()) {
+    return []
+  }
+
   const payload = await getPayloadClient()
 
   const result = await payload.find({
@@ -172,6 +192,10 @@ export const getAllVideoSlugs = unstable_cache(
  * - have publishedAt set
  */
 async function fetchVideoBySlug(slug: string): Promise<PublicVideo | null> {
+  if (!isPayloadConfigured()) {
+    return null
+  }
+
   const cleanSlug = slug.trim()
 
   if (!cleanSlug) {
@@ -233,6 +257,10 @@ export const getVideoBySlug = unstable_cache(
  * Used by sitemap/SEO code and other public-facing video listings.
  */
 async function fetchAllVideos(): Promise<PublicVideo[]> {
+  if (!isPayloadConfigured()) {
+    return []
+  }
+
   const payload = await getPayloadClient()
 
   const result = await payload.find({
