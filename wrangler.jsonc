@@ -5,10 +5,5 @@
   "observability": {
     "enabled": true
   },
-  "main": "src/index.js",
-  "assets": {
-  "directory": "./public/",
-  "binding": "ASSETS"
-
-  }
+  "pages_build_output_dir": ".next"
 }
