@@ -30,6 +30,7 @@ desktop.ini
 
 # --- Dependencies & build outputs ---
 node_modules/
+.open-next/
 vendor/
 __pycache__/
 *.py[cod]

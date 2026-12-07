@@ -11,8 +11,13 @@
 // not work on Cloudflare Workers — this only fixes the build error.
 // If sharp-dependent endpoints are hit, they'll fail at runtime
 // instead of at bundle time.
-export default {
+import { defineCloudflareConfig } from "@opennextjs/cloudflare";
+
+// sharp is a native Node.js module (used by Payload CMS for image
+// processing). Cloudflare Workers / workerd cannot load native Node
+// addons, so esbuild must exclude it from the bundle.
+export default defineCloudflareConfig({
   esbuild: {
-    external: ['sharp'],
+    external: ["sharp"],
   },
-};
+});
