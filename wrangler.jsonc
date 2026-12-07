@@ -5,5 +5,10 @@
   "observability": {
     "enabled": true
   },
-  "pages_build_output_dir": ".next"
+  "main": ".open-next/worker.js",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  }
 }
