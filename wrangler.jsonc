@@ -5,8 +5,8 @@
   "observability": {
     "enabled": true
   },
-  "main": ".open-next/worker.js",
+  "main": "src/index.js",
   "assets": {
-    "directory": ".open-next/assets"
+    "directory": "./public/"
   }
 }
