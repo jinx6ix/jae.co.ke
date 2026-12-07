@@ -91,7 +91,7 @@ const nextConfig: NextConfig = {
   generateEtags: true,
   reactStrictMode: true,
 
-  serverExternalPackages: ['@prisma/client', 'bcryptjs'],
+  serverExternalPackages: ['@prisma/client', 'bcryptjs', 'sharp'],
 
   // Payload's sass entry points — paths updated from the original
   // template's ./src to ./cms, matching where Payload's code actually
