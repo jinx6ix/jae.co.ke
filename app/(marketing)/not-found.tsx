@@ -68,7 +68,7 @@ export default function NotFound() {
           </Button>
           
           <Button asChild size="lg" variant="outline" className="border-orange-600 text-orange-600 hover:bg-orange-50">
-            <Link href="/tours/popular">
+            <Link href="/tours">
               <Compass className="mr-2 h-5 w-5" />
               Popular Safaris
             </Link>

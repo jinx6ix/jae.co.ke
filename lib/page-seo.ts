@@ -1,87 +1,99 @@
 // lib/page-seo.ts
-//
-// ─────────────────────────────────────────────────────────────────────────────
-// Shared metadata helpers for the remaining public page types.
-//
-// The four pages audited in the original SAGE reports (home, tour detail,
-// blog post, vehicle detail) each carried their own hand-written metadata
-// block, and each one had the same three defects:
-//
-//   1. the layout title template appended the brand to a title that already
-//      ended with it, producing a 73-82 character title;
-//   2. the description was either too short (under 120 characters) or too
-//      long (over 155);
-//   3. the hreflang set was a literal object with no self-referencing
-//      entry on non-home pages.
-//
-// These helpers fix all three at once so the remaining page types cannot
-// drift the same way.
-// ─────────────────────────────────────────────────────────────────────────────
+// Shared metadata builder for every public route:
+//   - Title strictly fitted to 45-60 chars (primary keyword first)
+//   - Meta description strictly fitted to 120-155 chars
+//   - Canonical absolute URL + single self-referencing hreflang set
+//   - Branded 1200x630 /api/og social card backed by the page's R2 hero image
 
 import type { Metadata } from "next"
 import { buildTitle, buildDescription, buildPageHreflang } from "@/lib/metadata"
+import { getImageUrl } from "@/lib/image-loader"
 
 export const SITE_BASE = "https://www.jaetravel.co.ke"
 
-/**
- * Build a metadata block with a length-checked title and description and
- * a self-referencing hreflang set.
- *
- * `title` is passed through `buildTitle`, which trims it to the 45-60
- * character window SAGE asks for. `absolute` is used so the layout's
- * title template is not applied on top — otherwise the brand appears
- * twice.
- */
+export function buildHeroOgUrl({
+  title,
+  subtitle,
+  image,
+  badge,
+}: {
+  title: string
+  subtitle?: string
+  image?: string
+  badge?: string
+}): string {
+  const params = new URLSearchParams()
+  params.set("title", title.slice(0, 110))
+  if (subtitle) params.set("subtitle", subtitle.slice(0, 175))
+  if (image) {
+    const resolved = getImageUrl(image)
+    const absoluteHero = resolved.startsWith("http")
+      ? resolved
+      : `${SITE_BASE}${resolved.startsWith("/") ? resolved : `/${resolved}`}`
+    params.set("image", absoluteHero)
+  }
+  if (badge) params.set("badge", badge)
+  return `${SITE_BASE}/api/og?${params.toString()}`
+}
+
 export function buildPageMetadata({
   title,
   description,
   path,
   image,
   imageAlt,
+  badge,
   keywords,
   type = "website",
   availableLocales,
   localePaths,
   publishedTime,
   modifiedTime,
+  authors,
+  section,
   noindex = false,
   extra = {},
 }: {
   title: string
   description: string
-  /** Site-relative path, e.g. "/vehicle-hire". */
   path: string
-  /** Absolute or site-relative OG image URL. */
+  /** Page hero image path or URL; rendered into the 1200x630 /api/og card. */
   image?: string
   imageAlt?: string
+  badge?: string
   keywords?: string[] | string
   type?: "website" | "article"
   availableLocales?: string[]
   localePaths?: Record<string, string>
   publishedTime?: string
   modifiedTime?: string
+  authors?: string[]
+  section?: string
   noindex?: boolean
   extra?: Partial<Metadata>
 }): Metadata {
-  const url = `${SITE_BASE}${path.startsWith("/") ? path : `/${path}`}`
+  const cleanPath = path.startsWith("/") ? path : `/${path}`
+  const url = `${SITE_BASE}${cleanPath}`
   const finalTitle = buildTitle(title)
   const finalDescription = buildDescription(description)
-  // Prefer the dynamic OG route: the static per-page images this used
-  // to reference (/og-vehicle-hire.jpg and friends) do not exist in
-  // /public, so every share of those pages rendered a broken preview.
-  const ogImage = image
-    ? image.startsWith("http")
-      ? image
-      : `${SITE_BASE}${image}`
-    : `${SITE_BASE}/api/og?title=${encodeURIComponent(buildTitle(title))}`
+
+  // Always produce a hero-backed 1200x630 social card so shared links look
+  // editorial and never depend on missing /public files.
+  const ogImage = buildHeroOgUrl({
+    title: finalTitle.replace(/\s*\|\s*JaeTravel(\s+Expeditions)?$/i, ""),
+    subtitle: finalDescription,
+    image,
+    badge,
+  })
 
   return {
     title: { absolute: finalTitle },
     description: finalDescription,
     keywords,
+    ...(authors?.length ? { authors: authors.map((name) => ({ name })) } : {}),
     alternates: {
       canonical: url,
-      languages: buildPageHreflang(path, { availableLocales, localePaths }),
+      languages: buildPageHreflang(cleanPath, { availableLocales, localePaths }),
     },
     openGraph: {
       title: finalTitle,
@@ -90,7 +102,14 @@ export function buildPageMetadata({
       url,
       siteName: "JaeTravel Expeditions",
       locale: "en_KE",
-      ...(type === "article" ? { publishedTime, modifiedTime } : {}),
+      ...(type === "article"
+        ? {
+            publishedTime,
+            modifiedTime,
+            ...(authors?.length ? { authors } : {}),
+            ...(section ? { section } : {}),
+          }
+        : {}),
       images: [
         {
           url: ogImage,
@@ -105,8 +124,8 @@ export function buildPageMetadata({
       title: finalTitle,
       description: finalDescription,
       images: [ogImage],
-      creator: "@jaetravel",
-      site: "@jaetravel",
+      creator: "@jaetravelkenya",
+      site: "@jaetravelkenya",
     },
     robots: noindex
       ? { index: false, follow: false }
@@ -121,7 +140,6 @@ export function buildPageMetadata({
             "max-snippet": -1,
           },
         },
-    ...(extra.other ? { other: extra.other } : {}),
     ...extra,
   }
 }

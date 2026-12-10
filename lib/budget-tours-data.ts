@@ -694,7 +694,7 @@ Don't miss this opportunity to experience Kenya's wildlife diversity across mult
   {
     id: "7",
     slug: "masai-mara-nakuru-amboseli-6-days-shared-safari",
-    title: "Masai Mara-Nakuru-Amboseli 6 Days Shared Safari Kenya 2026 - Comprehensive Three-Park Tour from $850",
+    title: "6-Day Mara, Nakuru & Amboseli Shared Camping Safari from $850",
     description: "Experience Kenya's top three wildlife parks on this comprehensive 6-day budget shared safari: Masai Mara for predators, Lake Nakuru for flamingos, Amboseli for elephants with Kilimanjaro views. Shared groups, budget accommodations, all-inclusive from $850.",
     shortDescription: "Kenya's top three parks: Masai Mara predators, Lake Nakuru flamingos, Amboseli elephants with Kilimanjaro. Shared group, extended game viewing, budget camps. Comprehensive wildlife experience. From $850.",
     longDescription: `Discover Kenya's premier wildlife destinations on our comprehensive 6-Day Masai Mara-Nakuru-Amboseli Shared Safari Kenya 2026. This exceptional three-park adventure, starting from just $850 per person, combines Kenya's most iconic and diverse wildlife areas into one affordable package offering maximum wildlife variety and photographic opportunities. From the predator-rich savannahs of Masai Mara to the flamingo-filled shores of Lake Nakuru and the elephant herds of Amboseli with Mount Kilimanjaro backdrop, this tour represents the ultimate Kenya wildlife experience at budget pricing, perfect for travelers wanting comprehensive exposure across different ecosystems without luxury costs.
@@ -1386,7 +1386,7 @@ Don't miss this ultimate opportunity for comprehensive Kenyan wildlife experienc
   {
     id: "12",
     slug: "3-day-masai-mara-budget-safari",
-    title: "3-Day Masai Mara Budget Safari 2026 - Affordable Wildlife Adventure from $790",
+    title: "3-Day Masai Mara Small-Group Budget Safari from $790",
     description: "An unforgettable 3-day budget safari to Kenya's most famous wildlife reserve, Masai Mara. Witness the Big Five, stunning savannah landscapes, and incredible wildlife diversity. Shared group experience with budget accommodations, professional guides, and comprehensive game drives starting from $790.",
     shortDescription: "Affordable 3-day Masai Mara safari featuring Big Five game drives, budget camp accommodation, shared group experience. Perfect short wildlife adventure from Nairobi. From $790.",
     longDescription: `Experience the magic of Africa's most iconic wildlife reserve with our 3-Day Masai Mara Budget Safari 2026. Starting from just $790 per person, this condensed yet comprehensive safari delivers maximum wildlife experiences in minimal time, perfect for travelers with limited schedules or those wanting to add a safari component to a broader Kenyan itinerary. Masai Mara National Reserve, Kenya's crown jewel of wildlife destinations, offers unparalleled game viewing with its vast savannah landscapes, abundant predator populations, and the famous seasonal Great Migration (July-October). Our carefully crafted 3-day itinerary optimizes your limited time with strategic game drives, comfortable budget accommodations, and professional guiding that ensures you experience the essence of the Mara.
@@ -1504,7 +1504,7 @@ Don't miss this opportunity to experience Africa's most famous wildlife reserve 
   {
     id: "13",
     slug: "6-day-masai-mara-nakuru-amboseli-budget-safari",
-    title: "6-Day Masai Mara, Nakuru & Amboseli Budget Safari 2026 - Classic Kenya Circuit from $1490",
+    title: "6-Day Mara, Nakuru & Amboseli Private-Lodge Budget Safari from $1,490",
     description: "Comprehensive 6-day budget safari covering Kenya's most iconic parks: Masai Mara for the Big Five, Lake Nakuru for flamingos and rhinos, and Amboseli for elephants with Kilimanjaro views. Shared group experience with budget accommodations starting from $1490.",
     shortDescription: "Classic 6-day Kenya safari circuit visiting Masai Mara, Lake Nakuru, and Amboseli. Big Five, flamingos, elephants with Kilimanjaro backdrop. Budget group tour from $1490.",
     longDescription: `Experience the classic Kenyan safari circuit with our comprehensive 6-Day Masai Mara, Nakuru & Amboseli Budget Safari 2026. Starting from just $1490 per person, this balanced itinerary combines Kenya's most iconic wildlife destinations into one affordable package, offering diverse ecosystems, maximum wildlife variety, and efficient travel logistics. Masai Mara delivers the quintessential African savannah experience with abundant predators and the seasonal Great Migration spectacle. Lake Nakuru provides the unique alkaline lake ecosystem famous for its pink flamingo carpets and rhino sanctuary. Amboseli completes the circuit with its signature elephant herds roaming against the stunning backdrop of Mount Kilimanjaro. This 6-day journey represents the perfect balance between comprehensive coverage and manageable duration for travelers wanting substantial Kenyan wildlife experiences without extended time commitments.

@@ -3,7 +3,7 @@ import { buildReviewsArraySchema, buildAggregateRatingSchema } from "@/lib/revie
 import { ReviewsSlider } from "@/components/ReviewsSlider"
 import { buildPageMetadata } from "@/lib/page-seo"
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
-import { CmsPage } from "@/app/(marketing)/_components/CmsPage";
+import { getLiveReviews } from "@/lib/reviews-live"
 // app/destinations/page.tsx
 import type { Metadata } from "next"
 import Link from "next/link"
@@ -263,6 +263,8 @@ export const generateMetadata = async (): Promise<Metadata> => {
 // Server Component: Page
 // ————————————————————————
 export default async function DestinationsPage() {
+  const { reviews: allReviews, sourceRatings, overall } = await getLiveReviews()
+
   return (
     <>
       {/* FULL RICH RESULTS SCHEMA — WITH IMAGEOBJECT! */}
@@ -279,7 +281,6 @@ export default async function DestinationsPage() {
           ],
         }}
       />
-      <CmsPage slug="destinations" fallback={
         <div className="container mx-auto px-4 py-16">
 
         {/* Hero Header */}
@@ -421,9 +422,13 @@ export default async function DestinationsPage() {
         </section>
 
         {/* Real reviews from SafariBookings, TripAdvisor and Google. */}
-        <ReviewsSlider title="Traveller reviews of our East Africa safaris" />
+        <ReviewsSlider
+          title="Traveller reviews of our East Africa safaris"
+          reviews={allReviews}
+          sourceRatings={sourceRatings}
+          overall={overall}
+        />
       </div>
-      } />
     </>
   )
 }

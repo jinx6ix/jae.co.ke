@@ -1,8 +1,8 @@
 // File: app/about/page.tsx
-import type { Metadata } from "next"
-import AboutClient from "./AboutClient"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
+import AboutClient from "./AboutClient";
 import JsonLd from "@/components/JsonLd";
-import { CmsPage } from "@/app/(marketing)/_components/CmsPage";
 
 // BULLET-PROOF ABOUT PAGE SCHEMA — 100% RICH RESULTS (2025–2026)
 const aboutPageSchema = {
@@ -210,10 +210,13 @@ const aboutPageSchema = {
   ]
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "About JaeTravel Expeditions | East Africa Safari Experts",
-description:
-  "Discover JaeTravel Expeditions, a trusted safari operator in East Africa offering accessible, sustainable wildlife tours since 2008.",
+  description:
+    "Discover JaeTravel Expeditions, a trusted safari operator in East Africa offering accessible, sustainable wildlife tours since 2008.",
+  path: "/about",
+  image: "/african-safari-team-with-tourists.jpg",
+  imageAlt: "About JaeTravel Expeditions — East Africa safari team",
   keywords: [
     "about jaetravel expeditions",
     "safari company east africa",
@@ -235,27 +238,7 @@ description:
     "carbon neutral safaris",
     "community supported tourism"
   ],
-  openGraph: {
-    title: "About JaeTravel Expeditions | Trusted East Africa Safari Experts",
-    description:
-      "Since 2008, we've pioneered accessible, sustainable, and authentic safaris across Kenya, Tanzania, Rwanda, and Uganda.",
-    images: ["/african-safari-team-with-tourists.jpg"],
-    url: "https://www.jaetravel.co.ke/about",
-    type: "website",
-  },
-  alternates: {
-    canonical: "https://www.jaetravel.co.ke/about",
-    languages: {
-      'en': 'https://www.jaetravel.co.ke/about',           // Main English/global
-      'en-US': 'https://www.jaetravel.co.ke/about',       // US
-      'en-GB': 'https://www.jaetravel.co.ke/about',       // UK (optional)
-      'en-AU': 'https://www.jaetravel.co.ke/about',       // Australia (optional)
-      'en-CA': 'https://www.jaetravel.co.ke/about',       // Canada (optional)
-      'x-default': 'https://www.jaetravel.co.ke/about',   // Fallback
-    },
-  },
-  robots: "index, follow",
-}
+});
 
 // FAQ data – SEO-rich and expanded
 const faqs = [
@@ -359,21 +342,12 @@ const values = [
 ]
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function AboutPage() {
   return (
     <>
       {/* FULL RICH RESULTS SCHEMA */}
       <JsonLd data={aboutPageSchema} />
-      <CmsPage slug="about" fallback={<AboutClient faqs={faqs} teamMembers={teamMembers} values={values} />} />
+      <AboutClient faqs={faqs} teamMembers={teamMembers} values={values} />
     </>
   )
 }

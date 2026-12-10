@@ -1,5 +1,6 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
 import { Suspense } from "react"
 import Link from "next/link"
 import Image from "next/image"
@@ -67,9 +68,12 @@ const heroImages = {
   alt: "Thousands of pink flamingos wading in Lake Nakuru, Kenya - Jae Travel Expeditions flamingo safari tour"
 }
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
+  path: "/flamingo-safari-tours",
+  image: "/media/lake-nakuru-flamingos-in-red-sunset-590x390.webp",
+  imageAlt: "Thousands of pink flamingos wading in Lake Nakuru, Kenya",
   keywords: [
     "flamingo safari tours 2026",
     "lake nakuru flamingos 2026",
@@ -85,53 +89,7 @@ export const metadata: Metadata = {
     "budget flamingo safari kenya",
     "lake nakuru vs lake bogoria flamingos",
   ],
-  authors: [{ name: "Jae Travel Expeditions" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "/flamingo-safari-tours",
-    languages: {
-      "en-US": "/en-us/flamingo-safari-tours",
-      "en-GB": "/en-gb/flamingo-safari-tours",
-      "en-AU": "/en-au/flamingo-safari-tours",
-    },
-  },
-  openGraph: {
-    title: "Flamingo Safari Tours 2026 | Lake Nakuru Kenya | Jae Travel Expeditions",
-    description: "Witness thousands of flamingos at Lake Nakuru. Pink horizons, rhino sanctuary, 450+ bird species. Short safaris from Nairobi. Kenya-based operator since 2015.",
-    images: [
-      {
-        url: "/media/lake-nakuru-flamingos-in-red-sunset-590x390.webp",
-        width: 590,
-        height: 390,
-        alt: "Thousands of pink flamingos wading in Lake Nakuru, Kenya - Jae Travel Expeditions flamingo safari tour",
-      },
-    ],
-    locale: "en_US",
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Flamingo Safari Tours 2026 | Lake Nakuru Kenya",
-    description: "Witness thousands of flamingos at Lake Nakuru. Book your 2026 safari from Nairobi.",
-    images: ["/media/lake-nakuru-flamingos-in-red-sunset-590x390-500x500.webp"],
-    creator: "@jaetravel",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-}
-
+})
 // Enhanced JSON-LD Schema
 const jsonLd = {
   "@context": "https://schema.org",
@@ -297,15 +255,6 @@ const jsonLd = {
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function FlamingoSafariToursPage() {
   return (
     <>
@@ -607,7 +556,7 @@ function HeroSection() {
           size="lg" 
           className="text-base px-10 py-6 bg-pink-600 hover:bg-pink-700 shadow-lg rounded-full w-full sm:w-auto min-w-[240px]"
         >
-          <Link href="/tours/lake-nakuru-flamingo-safari">
+          <Link href="/tours/lake-nakuru-flamingo-spectacle">
             <Calendar className="mr-3 h-5 w-5" /> 
             View 2026 Packages
           </Link>

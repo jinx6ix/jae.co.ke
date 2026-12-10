@@ -107,7 +107,9 @@ model RateCard {
   validFrom     DateTime
   validTo       DateTime
   basedOn2      Float
+  basedOn3      Float?
   basedOn4      Float
+  basedOn5      Float?
   basedOn6      Float
   basedOn8      Float
   basedOn10     Float?

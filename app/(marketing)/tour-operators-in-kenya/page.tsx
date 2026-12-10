@@ -1,4 +1,5 @@
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
@@ -24,59 +25,11 @@ const PATH = "/tour-operators-in-kenya"
 const URL = BASE_URL + PATH
 const NOW = "2026-11-27"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Tour Operators in Kenya | Licensed Safari Experts",
-  description:
-    "Looking for the best licensed tour operators in Kenya? JaeTravel Expeditions is a KATO-certified local operator offering accessible safaris, 4x4 vehicle hire, and expert-guided tours across East Africa.",
-  keywords: [
-    "tour operators in Kenya",
-    "best tour operators in Kenya",
-    "licensed tour operators Kenya",
-    "KATO certified tour operators",
-    "safari tour operators Kenya",
-    "accessible safari Kenya",
-    "wheelchair accessible safari Kenya",
-    "disability vehicles Kenya",
-    "JaeTravel Expeditions",
-    "Kenya safari company",
-  ],
-  alternates: {
-    canonical: URL,
-    languages: {
-      en: URL,
-      fr: "https://www.jaetravel.co.ke/fr/tour-operators-in-kenya",
-      de: "https://www.jaetravel.co.ke/de/tour-operators-in-kenya",
-      it: "https://www.jaetravel.co.ke/it/tour-operators-in-kenya",
-      hi: "https://www.jaetravel.co.ke/hi/tour-operators-in-kenya",
-      ar: "https://www.jaetravel.co.ke/ar/tour-operators-in-kenya",
-      zh: "https://www.jaetravel.co.ke/zh/tour-operators-in-kenya",
-      "x-default": URL,
-    },
-  },
-  openGraph: {
-    title: "Tour Operators in Kenya | Licensed Safari Experts",
-    description:
-      "KATO-certified local operator offering accessible safaris, 4x4 vehicle hire, and expert-guided tours across East Africa.",
-    url: URL,
-    siteName: "Jae Travel Expeditions",
-    locale: "en_KE",
-    type: "website",
-    images: [
-      {
-        url: BASE_URL + "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Tour Operators in Kenya - JaeTravel Expeditions",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Tour Operators in Kenya | Licensed Safari Experts",
-    description:
-      "KATO-certified local operator offering accessible safaris, 4x4 vehicle hire, and expert-guided tours across East Africa.",
-  },
-}
+  description: "Looking for the best licensed tour operators in Kenya? JaeTravel Expeditions is a KATO-certified local operator offering accessible safaris, 4x4 vehicle hire, and expert-guided tours across East Africa.",
+  path: "/tour-operators-in-kenya",
+})
 
 const organizationSchema = {
   "@context": "https://schema.org",

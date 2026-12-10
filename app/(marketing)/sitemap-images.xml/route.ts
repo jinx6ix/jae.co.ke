@@ -26,8 +26,7 @@ import { vehicles } from '@/lib/vehicles-data'
 import { budgetTours } from '@/lib/budget-tours-data'
 import { destinations } from '@/lib/destinations-data'
 import { blogPosts } from '@/lib/blog-data'
-import { getAllPosts } from '@/lib/posts'
-import { toLocalMediaUrl } from '@/lib/marketing-media'
+import { getImageUrl } from '@/lib/image-loader'
 
 export const revalidate = 3600
 export const dynamic = 'force-dynamic'
@@ -37,8 +36,9 @@ const MAX_IMAGES_PER_URL = 1000
 
 function absUrl(src: string): string {
   if (!src) return ''
-  if (/^https?:\/\//i.test(src)) return src
-  return `${BASE}${src.startsWith('/') ? '' : '/'}${src}`
+  const resolved = getImageUrl(src)
+  if (/^https?:\/\//i.test(resolved)) return resolved
+  return `${BASE}${resolved.startsWith('/') ? '' : '/'}${resolved}`
 }
 
 function escapeXml(s: string): string {
@@ -93,7 +93,7 @@ export async function GET() {
   for (const t of tours ?? []) {
     if (!t.slug || !t.image) continue
     records.push({
-      pageUrl: `${BASE}/tour/${t.slug}`,
+      pageUrl: `${BASE}/tours/${t.slug}`,
       images: [{ loc: absUrl(t.image), title: t.title, caption: t.description?.slice(0, 200) }],
     })
   }
@@ -124,7 +124,7 @@ export async function GET() {
   for (const d of destinations ?? []) {
     if (!d.country) continue
     const imgs: ImageRecord[] = []
-    if (d.heroImage) imgs.push({ loc: absUrl(d.heroImage), title: d.title, caption: d.description?.slice(0, 200) })
+    if (d.heroImage) imgs.push({ loc: absUrl(d.heroImage), title: d.name, caption: d.description?.slice(0, 200) })
     if (imgs.length) records.push({ pageUrl: `${BASE}/destinations/${d.country.toLowerCase()}`, images: imgs })
   }
 
@@ -135,31 +135,6 @@ export async function GET() {
       pageUrl: `${BASE}/blog/${b.slug}`,
       images: [{ loc: absUrl(b.image), title: b.title, caption: b.excerpt?.slice(0, 200) }],
     })
-  }
-
-  // Blog — CMS posts (authoritative). heroImage is a Media relationship.
-  try {
-    const posts = await getAllPosts()
-    for (const p of posts) {
-      const slug = (p as { slug?: string }).slug
-      if (!slug) continue
-      const hero = p.heroImage as { url?: string } | string | null | undefined
-      const heroUrl = typeof hero === 'object' && hero?.url ? toLocalMediaUrl(hero.url) : ''
-      if (!heroUrl) continue
-      records.push({
-        pageUrl: `${BASE}/blog/${slug}`,
-        images: [
-          {
-            loc: absUrl(heroUrl),
-            title: p.title,
-            caption: p.meta?.description?.slice(0, 200) ?? '',
-          },
-        ],
-      })
-    }
-  } catch (err) {
-    // CMS unreachable — static blog list still covers the important URLs.
-    console.warn('[sitemap-images] CMS post fetch failed:', err)
   }
 
   // Dedupe on pageUrl; merge images from duplicates if they ever appear.
@@ -182,7 +157,7 @@ export async function GET() {
   <url>
     <loc>${BASE}/</loc>
     <lastmod>${today}</lastmod>
-${buildImageBlock([{ loc: `${BASE}/jaetravel-logo.png`, title: 'JaeTravel Expeditions' }])}
+${buildImageBlock([{ loc: absUrl('/logos/logo.jpg'), title: 'JaeTravel Expeditions' }])}
   </url>
 ${final.join('\n')}
 </urlset>`

@@ -1,20 +1,9 @@
 // lib/render-post-content.tsx
-//
-// Lightweight inline link parser for blog post content. Handles:
-//
-//   [anchor text](https://example.com)
-//   [anchor text](/tours/some-slug)
-//   bare https://example.com or /tours/some-slug
-//
-// Used by the static-fallback path in app/(marketing)/blog/[slug]/page.tsx
-// when a post's content is a plain `\n\n`-separated string (e.g. entries
-// in lib/blog-data.ts or content ingested from data/query_based_posts*.json
-// before the CMS-author path takes over). CMS-authored posts that go
-// through the Lexical pipeline render via their own lexical-to-React layer
-// elsewhere; this is only for the static / fallback render path.
-//
-// Intentionally minimal — no headings, no lists, no images, no emphasis.
-// Paragraph-level markdown features are NOT supported.
+// Rich editorial renderer for blog posts. Supports:
+//   - Paragraphs separated by `\n\n` (string) or string[] blocks
+//   - `## Section Heading` and `### Subheading` with stable anchor IDs for TableOfContents
+//   - `- Bullet item` lists
+//   - Inline `[label](href)` markdown links and bare URLs
 
 import type { ReactNode } from "react"
 import Link from "next/link"
@@ -23,14 +12,58 @@ type Token =
   | { kind: "text"; value: string }
   | { kind: "link"; label: string; href: string }
 
+export interface PostHeading {
+  id: string
+  text: string
+  level: 2 | 3
+}
+
 const MARKDOWN_LINK_RE = /\[([^\]]+)\]\(([^)\s]+)\)/g
 const BARE_URL_RE = /((?:https?:\/\/|www\.)[^\s<]+|\/[a-z0-9][a-z0-9/_\-.]*)/gi
+
+export function slugifyHeading(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9\s-]/g, "")
+    .trim()
+    .replace(/\s+/g, "-")
+}
+
+function normalizeBlocks(content: string | string[]): string[] {
+  if (Array.isArray(content)) {
+    return content.map((b) => b.trim()).filter(Boolean)
+  }
+  return content
+    .split(/\r?\n\r?\n+/)
+    .map((p) => p.trim())
+    .filter(Boolean)
+}
+
+export function extractPostHeadings(content: string | string[]): PostHeading[] {
+  const blocks = normalizeBlocks(content)
+  const seen = new Map<string, number>()
+  const headings: PostHeading[] = []
+
+  for (const block of blocks) {
+    const h3 = block.match(/^###\s+(.+)$/)
+    const h2 = !h3 ? block.match(/^##\s+(.+)$/) : null
+    if (!h2 && !h3) continue
+    const text = (h3?.[1] ?? h2?.[1] ?? "").trim()
+    let baseId = slugifyHeading(text)
+    if (!baseId) baseId = "section"
+    const count = seen.get(baseId) ?? 0
+    seen.set(baseId, count + 1)
+    const id = count === 0 ? baseId : `${baseId}-${count + 1}`
+    headings.push({ id, text, level: h3 ? 3 : 2 })
+  }
+
+  return headings
+}
 
 function tokenize(input: string): Token[] {
   const out: Token[] = []
   let cursor = 0
 
-  // First pass: extract [label](url) pairs
   MARKDOWN_LINK_RE.lastIndex = 0
   let match: RegExpExecArray | null
   while ((match = MARKDOWN_LINK_RE.exec(input)) !== null) {
@@ -45,7 +78,6 @@ function tokenize(input: string): Token[] {
     out.push({ kind: "text", value: input.slice(cursor) })
   }
 
-  // Second pass: inside each text token, extract bare URLs
   const withBareLinks: Token[] = []
   for (const tok of out) {
     if (tok.kind !== "text") {
@@ -72,19 +104,15 @@ function tokenize(input: string): Token[] {
   return withBareLinks
 }
 
-function isInternal(href: string): boolean {
-  return href.startsWith("/")
-}
-
 function renderTokens(tokens: Token[]): ReactNode {
   return tokens.map((tok, idx) => {
     if (tok.kind === "text") return <span key={idx}>{tok.value}</span>
-    if (isInternal(tok.href)) {
+    if (tok.href.startsWith("/")) {
       return (
         <Link
           key={idx}
           href={tok.href}
-          className="text-primary underline-offset-4 hover:underline"
+          className="font-medium text-primary underline underline-offset-4 hover:text-primary/80"
         >
           {tok.label}
         </Link>
@@ -96,7 +124,7 @@ function renderTokens(tokens: Token[]): ReactNode {
         href={tok.href}
         target="_blank"
         rel="noopener noreferrer"
-        className="text-primary underline-offset-4 hover:underline"
+        className="font-medium text-primary underline underline-offset-4 hover:text-primary/80"
       >
         {tok.label}
       </a>
@@ -104,18 +132,54 @@ function renderTokens(tokens: Token[]): ReactNode {
   })
 }
 
-/**
- * Render a plain-string blog post body. Splits on blank lines into
- * paragraphs; each paragraph runs through the inline link parser.
- * Returns a React fragment ready to be dropped into a `<div>`.
- */
-export function renderPostContent(content: string): ReactNode {
-  const paragraphs = content.split(/\n\n+/).map((p) => p.trim()).filter(Boolean)
-  return (
-    <>
-      {paragraphs.map((para, i) => (
-        <p key={i}>{renderTokens(tokenize(para))}</p>
-      ))}
-    </>
-  )
+export function renderPostContent(content: string | string[]): ReactNode {
+  const blocks = normalizeBlocks(content)
+  const seenIds = new Map<string, number>()
+
+  return blocks.map((block, index) => {
+    const h3Match = block.match(/^###\s+(.+)$/)
+    if (h3Match) {
+      const text = h3Match[1].trim()
+      const baseId = slugifyHeading(text) || "section"
+      const count = seenIds.get(baseId) ?? 0
+      seenIds.set(baseId, count + 1)
+      const id = count === 0 ? baseId : `${baseId}-${count + 1}`
+      return (
+        <h3 key={index} id={id} className="mt-8 mb-3 scroll-mt-24 font-serif text-2xl font-semibold text-foreground">
+          {text}
+        </h3>
+      )
+    }
+
+    const h2Match = block.match(/^##\s+(.+)$/)
+    if (h2Match) {
+      const text = h2Match[1].trim()
+      const baseId = slugifyHeading(text) || "section"
+      const count = seenIds.get(baseId) ?? 0
+      seenIds.set(baseId, count + 1)
+      const id = count === 0 ? baseId : `${baseId}-${count + 1}`
+      return (
+        <h2 key={index} id={id} className="mt-10 mb-4 scroll-mt-24 font-serif text-3xl font-bold text-foreground">
+          {text}
+        </h2>
+      )
+    }
+
+    const lines = block.split(/\r?\n/).map((l) => l.trim())
+    if (lines.length > 0 && lines.every((l) => l.startsWith("- "))) {
+      return (
+        <ul key={index} className="my-5 list-disc space-y-2 pl-6 text-foreground/85 leading-relaxed">
+          {lines.map((line, liIdx) => (
+            <li key={liIdx}>{renderTokens(tokenize(line.slice(2)))}</li>
+          ))}
+        </ul>
+      )
+    }
+
+    return (
+      <p key={index} className="text-base md:text-lg leading-relaxed text-foreground/85">
+        {renderTokens(tokenize(block))}
+      </p>
+    )
+  })
 }

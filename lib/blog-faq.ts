@@ -16,7 +16,8 @@
 // category, author, excerpt) so they describe the article the reader
 // is actually on. Each is written to sit in the 40-60 word window.
 
-import type { BlogPost } from "@/lib/posts"
+import type { BlogPost } from "@/lib/blog-data"
+import { getAuthorProfile } from "@/lib/authors"
 
 export interface BlogFaq {
   question: string
@@ -24,20 +25,24 @@ export interface BlogFaq {
 }
 
 export function buildBlogFaqs(post: BlogPost): BlogFaq[] {
+  if (post.faqs && post.faqs.length > 0) {
+    return post.faqs
+  }
+
   const title = post.title.replace(/\s+/g, " ").trim()
   const shortTitle =
     title.length > 90 ? `${title.slice(0, 87).replace(/[\s,–—-]+$/, "")}...` : title
   const category = post.category || "East African Safari Travel"
-  const author = post.author || "the JaeTravel team"
+  const author = getAuthorProfile(post.authorSlug || post.author)
 
   return [
     {
       question: `What does "${shortTitle}" cover?`,
-      answer: `This ${category.toLowerCase()} guide draws on first-hand operating experience running accessible safaris across Kenya, Tanzania, Rwanda, and Uganda. It sets out what the experience involves, who it suits, how it is priced, and what accessibility support is available at every stage of the trip.`
+      answer: `This ${category.toLowerCase()} guide draws on first-hand operating experience running accessible safaris across Kenya, Tanzania, Rwanda, and Uganda. It sets out what the experience involves, who it suits, how it is priced, and what accessibility support is available at every stage of the trip.`,
     },
     {
       question: `Who wrote "${shortTitle}"?`,
-      answer: `The article was written by ${author}, an East African safari specialist with more than a decade of experience in regional tourism. The author has planned and guided safaris across Kenya, Tanzania, Rwanda, and Uganda, including accessible itineraries for travellers using wheelchairs. Every recommendation in the guide reflects that practical, on-the-ground experience rather than generic destination marketing.`,
+      answer: `The article was written by ${author.name}, ${author.role} at JaeTravel Expeditions in ${author.location} with ${author.yearsExperience} years of field experience in East African tourism. Every recommendation reflects practical, on-the-ground safari planning across Kenya, Tanzania, Rwanda, and Uganda.`,
     },
     {
       question: `Is wheelchair-accessible safari travel possible in East Africa?`,

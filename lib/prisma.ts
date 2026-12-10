@@ -40,10 +40,10 @@ function makeClient(): PrismaClient {
   const cleanUrl = stripSslFilePaths(url);
   const parsed = parseConnectionString(cleanUrl);
 
+  const { cert: _cert, ca: _ca, key: _key, ...restParsed } = parsed as any;
   const pool = new Pool({
-    ...parsed,
+    ...restParsed,
     ssl: {
-      ...(typeof parsed.ssl === 'object' && parsed.ssl !== null ? parsed.ssl : {}),
       rejectUnauthorized: false,
     },
   });

@@ -1,5 +1,6 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
 import Link from "next/link"
 import { tours } from "@/lib/tours-data"
 import { Button } from "@/components/ui/button"
@@ -8,12 +9,13 @@ import { faqSchema } from "./faq-schema"
 import GreatMigrationVehicleCard from "./GreatMigrationVehicleCard"
 import JsonLd from "@/components/JsonLd"
 
-export const generateMetadata = (): Metadata => ({
-  // ✅ Keep under ~60–65 chars (brand added globally)
+export const generateMetadata = (): Metadata => (buildPageMetadata({
   title: "Maasai Mara Great Migration Safari 2026 | Accessible",
-
   description:
-  "Experience the 2026 Maasai Mara Great Migration on a wheelchair-accessible safari. See Mara River crossings with expert guides and adapted 4x4 vehicles.",
+    "Experience the 2026 Maasai Mara Great Migration on a wheelchair-accessible safari. See Mara River crossings with expert guides and adapted 4x4 vehicles.",
+  path: "/wheelchair-accessible-maasai-mara-migration",
+  image: "https://www.jaetravel.co.ke/masai-mara-migration.jpg",
+  imageAlt: "Maasai Mara Great Migration river crossing with wildebeest herds",
   keywords: [
     "maasai mara great migration 2026",
     "great migration kenya safari",
@@ -22,52 +24,9 @@ export const generateMetadata = (): Metadata => ({
     "mara river crossing safari",
     "masai mara safari packages",
     "adaptive safari vehicles",
-    "kenya accessible travel"
-  ].join(", "),
-
-  openGraph: {
-    title: "Maasai Mara Great Migration 2026 Safari",
-    description:
-      "Witness dramatic Mara River crossings on a fully accessible safari in Kenya with adapted 4x4 vehicles and expert guides.",
-    images: [
-      {
-        url: "https://www.jaetravel.co.ke/masai-mara-migration.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Maasai Mara Great Migration river crossing with wildebeest herds",
-      },
-    ],
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-
-  alternates: {
-    canonical: "https://www.jaetravel.co.ke/wheelchair-accessible-maasai-mara-migration",
-    languages: {
-      en: "https://www.jaetravel.co.ke/wheelchair-accessible-maasai-mara-migration",
-      "en-US": "https://www.jaetravel.co.ke/wheelchair-accessible-maasai-mara-migration",
-      "en-GB": "https://www.jaetravel.co.ke/wheelchair-accessible-maasai-mara-migration",
-      "en-AU": "https://www.jaetravel.co.ke/wheelchair-accessible-maasai-mara-migration",
-      "en-CA": "https://www.jaetravel.co.ke/wheelchair-accessible-maasai-mara-migration",
-      "x-default": "https://www.jaetravel.co.ke/wheelchair-accessible-maasai-mara-migration",
-    },
-  },
-
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-
-  authors: [{ name: "Jae Travel Expeditions" }],
-  publisher: "Jae Travel Expeditions",
-  category: "Travel",
-})
+    "kenya accessible travel",
+  ],
+}))
 
 const sections = [
   {
@@ -182,7 +141,7 @@ For real-time migration updates and detailed seasonal analysis from JaeTravel Ex
 <h3  class="text-xl font-bold text-orange-900" id="pioneers-in-accessible-safari-technology">Pioneers in Accessible Safari Technology</h3>
 </div>
 </div>
-<p class="text-orange-800">JaeTravel Expeditions introduced East Africa's first fully <a href="/wheelchair-vehicle" class="text-orange-900 underline font-semibold">wheelchair-accessible safari vehicles</a> in 2018. Our continuous innovation in <a href="/wheelchair-accessible-safari-landcruiser" class="text-orange-900 underline font-semibold">adaptive safari Land Cruiser technology</a> ensures that we maintain the highest standards of accessibility, safety, and comfort for all our clients experiencing the Maasai Mara Great Migration.</p>
+<p class="text-orange-800">JaeTravel Expeditions introduced East Africa's first fully <a href="/vehicle-hire/wheelchair-accessible-vehicle" class="text-orange-900 underline font-semibold">wheelchair-accessible safari vehicles</a> in 2018. Our continuous innovation in <a href="/vehicle-hire/wheelchair-accessible-vehicle" class="text-orange-900 underline font-semibold">adaptive safari Land Cruiser technology</a> ensures that we maintain the highest standards of accessibility, safety, and comfort for all our clients experiencing the Maasai Mara Great Migration.</p>
 </div>
 
 <div class="bg-gradient-to-br from-amber-50 to-orange-50 p-6 rounded-2xl border border-amber-200">
@@ -265,15 +224,6 @@ For real-time migration updates and detailed seasonal analysis from JaeTravel Ex
 ]
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function MaasaiMaraGreatMigrationPage() {
   return (
     <>

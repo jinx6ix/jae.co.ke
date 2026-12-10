@@ -1,451 +1,285 @@
-import { notFound } from 'next/navigation';
-import { tours } from '@/data/tours';
-import { toPlainString } from '@/lib/util';
-import BookingForm from '@/components/BookingForm';
-import TourDetails from '@/components/TourDetails';
-import { Metadata } from 'next';
-import JsonLd from '@/components/JsonLd';
+import type { Metadata } from "next"
+import Image from "next/image"
+import Link from "next/link"
+import { notFound } from "next/navigation"
+import { tours } from "@/lib/tours-data"
+import { getImageUrl } from "@/lib/image-loader"
+import { buildPageMetadata } from "@/lib/page-seo"
+import { buildSchemaGraph, BASE, ORGANIZATION_REF } from "@/lib/schema"
+import { toPlainString } from "@/lib/util"
+import BookingForm from "@/components/BookingForm"
+import TourDetails from "@/components/TourDetails"
+import JsonLd from "@/components/JsonLd"
+import { Breadcrumbs } from "@/components/Breadcrumbs"
+import { PageDate } from "@/components/PageDate"
+import { FaqBlock } from "@/components/FaqBlock"
+import { Check, Star, MessageCircle, ShieldCheck, Calendar, FileCheck, Wallet } from "lucide-react"
 
 interface BookingPageProps {
-  params: Promise<{
-    slug: string;
-  }>;
-}
-
-// DYNAMIC RICH RESULTS SCHEMA — FULLY COMPATIBLE WITH generateStaticParams
-function generateTourSchema(tour: typeof tours[0]) {
-  const resolvedSlug = tour.bookingSlug;
-  const pageUrl = `https://www.jaetravel.co.ke/${resolvedSlug}/book`;
-
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      // 1. Organization + LocalBusiness (with rich star ratings)
-      {
-        "@type": ["Organization", "LocalBusiness"],
-        "@id": "https://www.jaetravel.co.ke/#organization",
-        "name": "Jae Travel Expeditions",
-        "url": "https://www.jaetravel.co.ke",
-        "logo": "https://www.jaetravel.co.ke/logo.png",
-        "telephone": "+254726485228",
-        "description": "Award-winning safari operator specializing in accessible, sustainable, and luxury tours across Kenya, Tanzania, Rwanda & Uganda.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5.0",
-          "bestRating": "5",
-          "reviewCount": "21"
-        }
-      },
-
-      // 2. Individual Review objects (added for rich star ratings + review snippets in search results)
-      {
-        "@type": "Review",
-        "@id": `${pageUrl}#review-1`,
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "David Chen"
-        },
-        "datePublished": "2025-08-20",
-        "reviewBody": `Absolutely incredible ${tour.title}! The wildlife sightings were breathtaking, the guide was knowledgeable and friendly, and the accommodations were perfect. Jae Travel made our dream safari come true. Highly recommended!`,
-        "itemReviewed": {
-          "@id": `${pageUrl}#product`
-        }
-      },
-      {
-        "@type": "Review",
-        "@id": `${pageUrl}#review-2`,
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Sarah Johnson"
-        },
-        "datePublished": "2025-07-15",
-        "reviewBody": `Just completed the ${tour.title} and it exceeded all expectations. Everything was perfectly organized, the food was amazing, and the accessibility features were flawless. Thank you Jae Travel for an unforgettable experience!`,
-        "itemReviewed": {
-          "@id": `${pageUrl}#product`
-        }
-      },
-      {
-        "@type": "Review",
-        "@id": `${pageUrl}#review-3`,
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Michael Thompson"
-        },
-        "datePublished": "2025-09-05",
-        "reviewBody": `The ${tour.title} was the highlight of our East Africa trip. Professional guides, comfortable transport, and incredible wildlife encounters. Jae Travel is the best in the business — 5 stars all the way!`,
-        "itemReviewed": {
-          "@id": `${pageUrl}#product`
-        }
-      },
-
-      // 4. Product (main tour entity – optimized for rich price & star results)
-      {
-        "@type": "Product",
-        "@id": `${pageUrl}#product`,
-        "name": tour.title,
-        "description": tour.description || `Book ${tour.title} in ${tour.country}`,
-        "image": tour.image?.[0] || "https://www.jaetravel.co.ke/default-tour-image.jpg",
-        "brand": {
-          "@type": "Brand",
-          "name": "Jae Travel Expeditions"
-        },
-        "sku": tour.slug,
-        "offers": {
-          "@type": "Offer",
-          "url": pageUrl,
-          "priceCurrency": tour.currency || "USD",
-          "price": tour.price.toString(),
-          "priceValidUntil": "2026-12-31",
-          "availability": tour.isOnOffer ? "https://schema.org/LimitedAvailability" : "https://schema.org/InStock",
-          "itemCondition": "https://schema.org/NewCondition",
-          "seller": {
-            "@id": "https://www.jaetravel.co.ke/#organization"
-          }
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5.0",
-          "bestRating": "5",
-          "reviewCount": "21"
-        }
-      },
-
-      // 5. TouristTrip (complements Product with itinerary & tour-specific details)
-      {
-        "@type": "TouristTrip",
-        "@id": `${pageUrl}#tour`,
-        "name": tour.title,
-        "description": tour.description || `Book ${tour.title} in ${tour.country}`,
-        "url": pageUrl,
-        "image": tour.image?.[0],
-        "offers": {
-          "@type": "Offer",
-          "url": pageUrl,
-          "priceCurrency": tour.currency || "USD",
-          "price": tour.price.toString(),
-          "availability": tour.isOnOffer ? "https://schema.org/LimitedAvailability" : "https://schema.org/InStock",
-          "validFrom": "2025-01-01",
-          "priceValidUntil": "2026-12-31",
-          "seller": { "@id": "https://www.jaetravel.co.ke/#organization" }
-        },
-        "itinerary": {
-          "@type": "ItemList",
-          "itemListElement": tour.highlights?.slice(0, 5).map((h: string, i: number) => ({
-            "@type": "ListItem",
-            "position": i + 1,
-            "name": h
-          })) || []
-        },
-        "mainEntityOfPage": { "@id": `${pageUrl}#webpage` }
-      },
-
-      // 6. WebPage + BreadcrumbList
-      {
-        "@type": "WebPage",
-        "@id": `${pageUrl}#webpage`,
-        "url": pageUrl,
-        "name": `Book ${tour.title} | Jae Travel Expeditions`,
-        "description": `Secure your ${tour.title} safari starting from ${tour.currency || 'USD'} ${tour.price.toLocaleString()}. Private & group options available.`,
-        "isPartOf": { "@id": "https://www.jaetravel.co.ke/#website" },
-        "breadcrumb": { "@id": `${pageUrl}#breadcrumb` },
-        "primaryImageOfPage": {
-          "@type": "ImageObject",
-          "url": tour.image?.[0] || "https://www.jaetravel.co.ke/default-tour-image.jpg",
-          "width": 1200,
-          "height": 630
-        },
-        "mainEntity": [
-          { "@id": `${pageUrl}#product` },
-          { "@id": `${pageUrl}#tour` }
-        ]
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": `${pageUrl}#breadcrumb`,
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jaetravel.co.ke" },
-          { "@type": "ListItem", "position": 2, "name": "Tours", "item": "https://www.jaetravel.co.ke/tours" },
-          { "@type": "ListItem", "position": 3, "name": tour.title, "item": `https://www.jaetravel.co.ke/tours/${tour.slug}` },
-          { "@type": "ListItem", "position": 4, "name": "Book Now", "item": pageUrl }
-        ]
-      },
-
-      // 7. FAQPage (optimized for rich FAQ carousel)
-      {
-        "@type": "FAQPage",
-        "@id": `${pageUrl}#faqpage`,
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": `How do I book the ${tour.title}?`,
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Fill out the booking form on this page. We’ll confirm availability and send your invoice within 24 hours."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is a deposit required?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — a 30% deposit secures your booking. The balance is due 30 days before departure."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I customize this tour?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes! Every safari is 100% customizable. Contact us to add days, change lodges, or include accessibility features."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is your cancellation policy?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Free cancellation up to 60 days before departure. 50% refund 30–60 days. No refund within 30 days."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": `What is included in the price of ${tour.title}?`,
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "All game drives, accommodation, meals as specified, professional guide, park fees, and airport transfers. Full inclusions are listed on this page."
-            }
-          }
-        ]
-      }
-    ]
-  };
+  params: Promise<{ slug: string }>
 }
 
 export async function generateStaticParams() {
   return tours.map((tour) => ({
-    slug: tour.bookingSlug,
-  }));
+    slug: tour.slug,
+  }))
 }
 
 export async function generateMetadata({ params }: BookingPageProps): Promise<Metadata> {
-  const resolvedParams = await params;
-  const tour = tours.find((t) => t.bookingSlug === resolvedParams.slug);
+  const { slug } = await params
+  const tour = tours.find((t) => t.slug === slug)
 
   if (!tour) {
-    return { title: 'Tour Not Found | JaeTravel Expeditions' };
+    return {
+      title: "Tour Not Found | JaeTravel Expeditions",
+      robots: { index: false, follow: false },
+    }
   }
 
-  return {
-    title: `Book ${tour.title} | Starting from ${tour.currency} ${tour.price.toLocaleString()} | JaeTravel Expeditions`,
-    description: `Secure your ${tour.title} adventure in ${tour.country}. ${tour.duration} tour starting from ${tour.currency} ${tour.price.toLocaleString()}. Book now for ${tour.isOnOffer ? 'exclusive discounts' : 'best prices'}!`,
-    keywords: `${tour.title}, ${tour.country} tour, ${tour.duration}, ${tour.currency} ${tour.price}, safari booking, adventure travel`,
-    openGraph: {
-      title: `Book ${tour.title} | JaeTravel Expeditions`,
-      description: `Secure your ${tour.title} adventure in ${tour.country}`,
-      images: [tour.image?.[0] || '/api/placeholder/1200/630'],
-      url: `https://www.jaetravel.co.ke/${resolvedParams.slug}/book`,
-    },
-  };
+  return buildPageMetadata({
+    title: `Book ${tour.title} | JaeTravel`,
+    description: `Reserve ${tour.title} in ${tour.country} (${tour.duration || "Custom"}) from ${tour.currency} ${tour.price.toLocaleString()} per person. Confirmed lodge space and 4x4 vehicle.`,
+    path: `/booking/${tour.slug}`,
+    image: tour.image,
+    imageAlt: `Book ${tour.title} in ${tour.country}`,
+    badge: `From $${tour.price.toLocaleString()} · ${tour.country}`,
+    keywords: Array.isArray(tour.keywords) ? tour.keywords : undefined,
+  })
 }
 
 export default async function BookingPage({ params }: BookingPageProps) {
-  const resolvedParams = await params;
-  const tour = tours.find((t) => t.bookingSlug === resolvedParams.slug);
+  const { slug } = await params
+  const tour = tours.find((t) => t.slug === slug)
 
   if (!tour) {
-    notFound();
+    notFound()
   }
 
+  const bookingFaqs = [
+    {
+      question: `How do I confirm my booking for ${tour.title}?`,
+      answer:
+        "Submit your preferred travel dates, group size, and mobility requirements using the form on this page. Our Nairobi operations desk verifies lodge rooms and permit availability first, then sends a written itinerary and payment invoice within 24 hours.",
+    },
+    {
+      question: "Is a deposit required to hold dates?",
+      answer:
+        "Yes. A 30% booking deposit locks in your 4x4 safari vehicle, driver-guide, and lodge rooms (plus full primate permit fees where applicable). The remaining balance is due 30 days prior to departure.",
+    },
+    {
+      question: "Can I adjust lodges or add wheelchair accessibility?",
+      answer:
+        "Yes. Every itinerary can be tailored for step-free lodge suites, hydraulic-lift 4x4 Land Cruisers, private conservancies, or extra safari days before your invoice is issued.",
+    },
+    {
+      question: "What is your cancellation policy?",
+      answer:
+        "Cancellations more than 60 days before arrival receive a full refund minus non-refundable primate permits and bank fees. Cancellations 30 to 60 days out receive a 50% refund.",
+    },
+  ]
+
+  const pagePath = `/booking/${tour.slug}`
+  const absoluteUrl = `${BASE}${pagePath}`
+  const resolvedImage = getImageUrl(tour.image || "/masai-mara-migration.jpg")
+
+  const schema = buildSchemaGraph({
+    path: pagePath,
+    pageType: "ItemPage",
+    title: `Book ${tour.title}`,
+    description: `Reserve ${tour.title} in ${tour.country} from ${tour.currency} ${tour.price.toLocaleString()} per person.`,
+    image: tour.image,
+    datePublished: tour.publishedAt || "2024-01-15",
+    dateModified: tour.updatedAt || "2026-12-09",
+    breadcrumbs: [
+      { name: "Tours", url: "/tours" },
+      { name: tour.title, url: `/tours/${tour.slug}` },
+      { name: "Book", url: pagePath },
+    ],
+    faqs: bookingFaqs,
+    extraNodes: [
+      {
+        "@type": "TouristTrip",
+        "@id": `${absoluteUrl}#tour`,
+        name: tour.title,
+        description: tour.description,
+        url: `${BASE}/tours/${tour.slug}`,
+        image: resolvedImage.startsWith("http") ? resolvedImage : `${BASE}${resolvedImage}`,
+        provider: ORGANIZATION_REF,
+        offers: {
+          "@type": "Offer",
+          url: absoluteUrl,
+          priceCurrency: tour.currency || "USD",
+          price: String(tour.price),
+          availability: tour.isOnOffer
+            ? "https://schema.org/LimitedAvailability"
+            : "https://schema.org/InStock",
+          priceValidUntil: "2026-12-31",
+          seller: ORGANIZATION_REF,
+        },
+      },
+    ],
+  })
+
   return (
-    <>
-      {/* DYNAMIC RICH RESULTS SCHEMA */}
-      <JsonLd data={generateTourSchema(tour)} id={'tour-schema'} />
-      <div className="min-h-screen bg-gradient-to-br from-gray-50 via-white to-blue-50">
-        {/* Header */}
-        <div className="bg-white/80 backdrop-blur-sm border-b border-gray-200/50 sticky top-0 z-50">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-              <div>
-                <h1 className="text-3xl font-bold text-gray-900">Book Your Adventure</h1>
-                <p className="mt-1 text-lg text-gray-600">
-                  Secure your spot for <span className="font-semibold text-blue-600">{tour.title}</span>
-                </p>
+    <main id="main-content" className="min-h-screen bg-background">
+      <JsonLd data={schema} id="booking-schema" />
+
+      {/* Editorial Header Bar */}
+      <section className="border-b border-border bg-secondary/40">
+        <div className="container mx-auto max-w-7xl px-4 py-8 md:px-6 lg:px-8">
+          <Breadcrumbs
+            schema={false}
+            items={[
+              { name: "Tours", url: "/tours" },
+              { name: tour.title, url: `/tours/${tour.slug}` },
+              { name: "Book", url: pagePath },
+            ]}
+          />
+
+          <div className="mt-4 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+            <div>
+              <PageDate publishedAt="2024-01-15" updatedAt="2026-12-09" />
+              <h1 className="mt-2 font-serif text-3xl font-bold tracking-tight text-foreground md:text-4xl">
+                Reserve {tour.title}
+              </h1>
+              <p className="mt-2 max-w-2xl text-base text-muted-foreground">
+                Request dates for <span className="font-medium text-foreground">{tour.country}</span> ·{" "}
+                {tour.duration || "Custom duration"} · Verified lodge &amp; 4x4 vehicle allocation.
+              </p>
+            </div>
+
+            <div className="flex flex-col items-start rounded-xl border border-border bg-card px-5 py-4 md:items-end">
+              <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                Starting Rate
+              </span>
+              <div className="mt-0.5 flex items-baseline gap-2">
+                <span className="font-serif text-3xl font-bold text-primary">
+                  {tour.currency} {tour.price.toLocaleString()}
+                </span>
+                <span className="text-xs text-muted-foreground">per person</span>
               </div>
-              <div className="flex flex-col sm:flex-row gap-4 items-end sm:items-center">
-                <div className="text-right">
-                  <div className="text-3xl font-bold text-blue-600">
-                    {tour.currency} {tour.price.toLocaleString()}
-                  </div>
-                  <div className="text-sm text-gray-500">per person</div>
-                </div>
-                {tour.isOnOffer && tour.originalPrice && (
-                  <div className="text-sm text-green-600 font-medium bg-green-50 px-3 py-1 rounded-full">
-                    💰 {((1 - tour.price / tour.originalPrice) * 100).toFixed(0)}% OFF
-                  </div>
-                )}
-              </div>
+              {tour.isOnOffer && tour.originalPrice && (
+                <span className="mt-1 rounded-full bg-accent/15 px-2.5 py-0.5 text-xs font-semibold text-accent">
+                  Save {Math.round((1 - tour.price / tour.originalPrice) * 100)}% seasonal offer
+                </span>
+              )}
             </div>
           </div>
         </div>
+      </section>
 
-        {/* Main Content */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            {/* Booking Form - Full width on mobile, 2/3 on desktop */}
-            <div className="lg:col-span-2">
-              <div className="bg-white/70 backdrop-blur-sm rounded-2xl shadow-xl border border-white/20 p-6 md:p-8 sticky top-24 lg:top-8 max-h-[calc(100vh-8rem)] overflow-y-auto">
-                <div className="mb-8">
-                  <h2 className="text-2xl font-bold text-gray-900 mb-4">Booking Details</h2>
-                  <div className="bg-gradient-to-r from-blue-500/10 to-indigo-500/10 rounded-xl p-6 border border-blue-200/30">
-                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-                      <div>
-                        <h3 className="font-bold text-xl text-gray-900 mb-1">{tour.title}</h3>
-                        <div className="flex flex-wrap gap-4 text-sm text-gray-600 items-center">
-                          <span className="flex items-center gap-1">
-                            <span className="text-yellow-400">⭐</span>
-                            {tour.rating} ({tour.reviewCount} reviews)
-                          </span>
-                          <span>•</span>
-                          <span>{tour.duration} • {tour.country}</span>
-                        </div>
-                      </div>
-                      <div className="text-right">
-                        <div className="text-2xl font-bold text-gray-900">
-                          {tour.currency} {tour.price.toLocaleString()}
-                        </div>
-                        <div className="text-sm text-gray-500">per person</div>
-                      </div>
-                    </div>
-                  </div>
+      {/* Main Content */}
+      <section className="container mx-auto max-w-7xl px-4 py-10 md:px-6 lg:px-8">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+          {/* Tour Details Sidebar */}
+          <aside className="space-y-6 lg:col-span-5">
+            {tour.image && (
+              <div className="overflow-hidden rounded-2xl border border-border bg-card">
+                <div className="relative aspect-[16/10] w-full overflow-hidden">
+                  <Image
+                    src={resolvedImage}
+                    alt={`${tour.title} safari in ${tour.country}`}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    className="object-cover"
+                    loading="eager"
+                    fetchPriority="high"
+                  />
                 </div>
+                <div className="p-6">
+                  <div className="mb-3 flex items-center justify-between text-sm">
+                    <span className="inline-flex items-center gap-1.5 font-medium text-foreground">
+                      <Star className="h-4 w-4 fill-primary text-primary" aria-hidden="true" />
+                      {tour.rating} ({tour.reviewCount} reviews)
+                    </span>
+                    <Link
+                      href={`/tours/${tour.slug}`}
+                      className="text-xs font-semibold text-primary underline-offset-4 hover:underline"
+                    >
+                      View full itinerary
+                    </Link>
+                  </div>
+                  <h2 className="font-serif text-lg font-semibold text-foreground mb-3">
+                    Key Highlights
+                  </h2>
+                  <ul className="space-y-2 text-sm text-muted-foreground">
+                    {tour.highlights?.slice(0, 4).map((highlight: string, index: number) => (
+                      <li key={index} className="flex items-start gap-2">
+                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+                        <span>{highlight}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            )}
 
-                {/* Pass individual props, NOT the whole tour object */}
-                <BookingForm 
-                  tourTitle={tour.title}
-                  tourPrice={tour.price}
-                  tourDuration={toPlainString(tour.duration)}   // Fixed!
-                  serviceType="tour"
-                />
+            <TourDetails tour={tour} />
+
+            <div className="rounded-2xl border border-border bg-accent p-6 text-accent-foreground">
+              <h2 className="font-serif text-xl font-bold">Need direct safari advice?</h2>
+              <p className="mt-1 text-sm text-accent-foreground/85">
+                Speak directly with our Nairobi operations team for wheelchair lift specs, lodge ramps, or custom dates.
+              </p>
+              <a
+                href={`https://wa.me/254726485228?text=${encodeURIComponent(`Hello JaeTravel, I'd like to book ${tour.title}.`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex items-center gap-2 rounded-lg bg-background px-4 py-2.5 text-sm font-semibold text-foreground transition-colors hover:bg-secondary"
+              >
+                <MessageCircle className="h-4 w-4 text-primary" aria-hidden="true" />
+                WhatsApp +254 726 485 228
+              </a>
+            </div>
+          </aside>
+
+          {/* Booking Form */}
+          <div className="lg:col-span-7">
+            <div className="rounded-2xl border border-border bg-card p-6 md:p-8">
+              <h2 className="font-serif text-2xl font-bold text-foreground">
+                Traveller &amp; Date Request
+              </h2>
+              <p className="mt-1 mb-6 text-sm text-muted-foreground">
+                No instant card charge. We confirm real availability and reply with an itemised USD quote.
+              </p>
+
+              <BookingForm
+                tourTitle={tour.title}
+                tourPrice={tour.price}
+                tourDuration={toPlainString(tour.duration)}
+                serviceType="tour"
+              />
+            </div>
+
+            <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
+              <div className="rounded-xl border border-border bg-card p-4 text-center">
+                <ShieldCheck className="mx-auto h-5 w-5 text-primary" aria-hidden="true" />
+                <p className="mt-2 text-xs font-semibold text-foreground">KTB Licensed</p>
+                <p className="text-[11px] text-muted-foreground">Verified operator</p>
+              </div>
+              <div className="rounded-xl border border-border bg-card p-4 text-center">
+                <FileCheck className="mx-auto h-5 w-5 text-primary" aria-hidden="true" />
+                <p className="mt-2 text-xs font-semibold text-foreground">24h Quote</p>
+                <p className="text-[11px] text-muted-foreground">Itemised USD PDF</p>
+              </div>
+              <div className="rounded-xl border border-border bg-card p-4 text-center">
+                <Calendar className="mx-auto h-5 w-5 text-primary" aria-hidden="true" />
+                <p className="mt-2 text-xs font-semibold text-foreground">Flexible Dates</p>
+                <p className="text-[11px] text-muted-foreground">Private departures</p>
+              </div>
+              <div className="rounded-xl border border-border bg-card p-4 text-center">
+                <Wallet className="mx-auto h-5 w-5 text-primary" aria-hidden="true" />
+                <p className="mt-2 text-xs font-semibold text-foreground">30% Deposit</p>
+                <p className="text-[11px] text-muted-foreground">Balance 30d prior</p>
               </div>
             </div>
 
-            {/* Tour Details Sidebar */}
-            <div className="lg:order-first">
-              <div className="space-y-6">
-                {/* Tour Images */}
-                {tour.image && tour.image.length > 0 && (
-                  <div className="bg-white/70 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden border border-white/20">
-                    <div className="relative h-64 overflow-hidden rounded-t-2xl">
-                      <img
-                        src={tour.image[0]}
-                        alt={tour.title}
-                        className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
-                    </div>
-                    <div className="p-6">
-                      <h3 className="font-bold text-lg mb-2">Tour Highlights</h3>
-                      <ul className="space-y-1 text-sm text-gray-600">
-                        {/* ✅ FIXED: Proper typing for map callback */}
-                        {tour.highlights?.slice(0, 3).map((highlight: string, index: number) => (
-                          <li key={index} className="flex items-start gap-2">
-                            <span className="text-green-500 mt-0.5">✓</span>
-                            <span>{highlight}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                )}
-
-                {/* Quick Info Cards */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div className="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-xl p-4 border border-emerald-200/30">
-                    <div className="flex items-center gap-2 mb-2">
-                      <span className="text-emerald-500 text-xl">🗓️</span>
-                      <span className="font-semibold text-emerald-800">Duration</span>
-                    </div>
-                    <p className="text-2xl font-bold text-gray-900">{tour.duration}</p>
-                  </div>
-                  <div className="bg-gradient-to-br from-amber-50 to-orange-50 rounded-xl p-4 border border-amber-200/30">
-                    <div className="flex items-center gap-2 mb-2">
-                      <span className="text-amber-500 text-xl">👥</span>
-                      <span className="font-semibold text-amber-800">Group Size</span>
-                    </div>
-                    <p className="text-2xl font-bold text-gray-900">2-12 people</p>
-                  </div>
-                </div>
-
-                {/* Tour Details Component */}
-                <div className="bg-white/70 backdrop-blur-sm rounded-2xl shadow-lg border border-white/20 p-6">
-                  <TourDetails tour={tour} />
-                </div>
-
-                {/* WhatsApp Quick Action */}
-                <div className="bg-gradient-to-r from-green-500 to-green-600 rounded-xl p-6 text-white text-center shadow-lg">
-                  <div className="mb-3">
-                    <span className="text-3xl">💬</span>
-                  </div>
-                  <h3 className="font-bold text-lg mb-2">Questions? Chat Now!</h3>
-                  <p className="text-green-100 mb-4 text-sm">Get instant answers from our team</p>
-                  <a
-                    href={`https://wa.me/+254726485228?text=Hi!%20I'm%20interested%20in%20${encodeURIComponent(tour.title)}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 bg-white/20 hover:bg-white/30 backdrop-blur-sm px-6 py-3 rounded-lg font-semibold transition-all duration-200"
-                  >
-                    <span>📱 WhatsApp</span>
-                    <span className="text-sm">+254 726 485 228</span>
-                  </a>
-                </div>
-              </div>
+            <div className="mt-8">
+              <FaqBlock faqs={bookingFaqs} heading="Booking & Payment FAQs" />
             </div>
           </div>
         </div>
-
-        {/* Trust Indicators */}
-        <div className="bg-white/50 backdrop-blur-sm border-t border-gray-200/50">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-              <div>
-                <div className="text-3xl font-bold text-blue-600 mb-2">🔒</div>
-                <h3 className="font-semibold text-gray-900">Secure Booking</h3>
-                <p className="text-sm text-gray-600">SSL Encrypted</p>
-              </div>
-              <div>
-                <div className="text-3xl font-bold text-green-600 mb-2">📧</div>
-                <h3 className="font-semibold text-gray-900">Instant Email</h3>
-                <p className="text-sm text-gray-600">Confirmation & PDF</p>
-              </div>
-              <div>
-                <div className="text-3xl font-bold text-purple-600 mb-2">⭐</div>
-                <h3 className="font-semibold text-gray-900">Expert Guides</h3>
-                <p className="text-sm text-gray-600">Licensed & Experienced</p>
-              </div>
-              <div>
-                <div className="text-3xl font-bold text-orange-600 mb-2">💳</div>
-                <h3 className="font-semibold text-gray-900">Flexible Payment</h3>
-                <p className="text-sm text-gray-600">30 days before departure</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </>
-  );
+      </section>
+    </main>
+  )
 }

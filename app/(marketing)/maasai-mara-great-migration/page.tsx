@@ -1,7 +1,8 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
-import { CmsPage } from "@/app/(marketing)/_components/CmsPage";
 // app/maasai-mara-great-migration/page.tsx
 import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
+import { getLiveReviews } from "@/lib/reviews-live";
 import Link from "next/link";
 import Image from "next/image";
 import Script from "next/script";
@@ -88,61 +89,12 @@ const maxPrice = totalTours > 0
 // ============================================
 // METADATA - Title: 60 chars | Description: 115 chars
 // ============================================
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Masai Mara Great Migration 2026| Accessible Safari Kenya",
-  description:
-    "See the 2026 Great Migration in Masai Mara. Wheelchair-accessible safaris with lift vehicles, expert guides & pop-up roof 4x4s.",
+  description: "See the 2026 Great Migration in Masai Mara. Wheelchair-accessible safaris with lift vehicles, expert guides & pop-up roof 4x4s.",
+  path: "/maasai-mara-great-migration",
   keywords: "masai mara great migration 2026, wheelchair accessible masai mara safari, masai mara packages 2026, accessible masai mara tours, mara river crossing wheelchair, masai mara safari kenya, great migration packages, accessible safari kenya, disability friendly safari, hydraulic lift safari vehicles",
-  authors: [{ name: "Jae Travel Expeditions", url: "https://www.jaetravel.co.ke" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "https://www.jaetravel.co.ke/maasai-mara-great-migration",
-    languages: {
-      "en-US": "https://www.jaetravel.co.ke/en-us/maasai-mara-great-migration",
-      "en-GB": "https://www.jaetravel.co.ke/en-gb/maasai-mara-great-migration",
-      "en-AU": "https://www.jaetravel.co.ke/en-au/maasai-mara-great-migration",
-      "en-CA": "https://www.jaetravel.co.ke/en-ca/maasai-mara-great-migration",
-    }
-  },
-  openGraph: {
-    title: "Masai Mara Great Migration 2026 | Accessible Safari Packages Kenya",
-    description: "Experience dramatic Mara River crossings from your wheelchair in 2026. Custom vehicles, expert guides, accessible lodges. Book your accessible safari today.",
-    url: "https://www.jaetravel.co.ke/maasai-mara-great-migration",
-    siteName: "Jae Travel Expeditions",
-    images: [
-      {
-        url: "https://www.jaetravel.co.ke/masai-mara-migration-hero.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Masai Mara Great Migration - Wildebeest crossing Mara River with crocodiles, viewed from accessible safari vehicle",
-        type: "image/jpeg",
-      },
-    ],
-    locale: "en_US",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Masai Mara Great Migration 2026 | Accessible Safari Packages",
-    description: "Witness the Great Migration from your wheelchair. Custom hydraulic lift vehicles, expert guides, guaranteed river crossings.",
-    images: ["https://www.jaetravel.co.ke/masai-mara-migration-hero.jpg"],
-    site: "@jaetravel",
-    creator: "@jaetravel",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
-    },
-  },
-};
+});
 
 // ============================================
 // COMPREHENSIVE SCHEMA MARKUP
@@ -186,7 +138,7 @@ const pageSchema = {
       }
     },
     {
-      "@type": "WebPage", "name": " Webpage",
+      "@type": "WebPage",
       "@id": "https://www.jaetravel.co.ke/maasai-mara-great-migration/#webpage",
       url: "https://www.jaetravel.co.ke/maasai-mara-great-migration",
       name: "Masai Mara Great Migration 2026 | Wheelchair Accessible Safari Packages",
@@ -372,16 +324,10 @@ const renderContent = (content: string) => {
 // MAIN PAGE COMPONENT
 // ============================================
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
-    export default function MaasaiMaraGreatMigrationPage() {
+        
+    export default async function MaasaiMaraGreatMigrationPage() {
+  const { reviews: allReviews, sourceRatings, overall } = await getLiveReviews()
+
   return (
     <>
       <AllPageSEOSchema
@@ -398,7 +344,7 @@ const renderContent = (content: string) => {
       <JsonLd id="organization-schema" data={pageSchema["@graph"][0]} />
       <JsonLd id="video-schema" data={pageSchema["@graph"][6]} />
 
-      <CmsPage slug="maasai-mara-great-migration" fallback={
+      
         <div className="container mx-auto px-4 py-16 md:py-24 max-w-7xl">
         {/* ========== HERO SECTION ========== */}
         <header className="text-center mb-20 md:mb-32">
@@ -465,7 +411,7 @@ const renderContent = (content: string) => {
               </Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="text-lg px-10 py-7">
-              <Link href="/tours/big-five-masai-mara">
+              <Link href="/tours/masai-mara-safari-adventure">
                 View Classic Masai Mara Tours →
               </Link>
             </Button>
@@ -478,10 +424,10 @@ const renderContent = (content: string) => {
         Yes, we operate wheelchair-accessible safaris with German hydraulic lift vehicles (400kg capacity), barrier-free lodges, and disability-trained guides. All accessibility features are included at no extra cost.
       </p>
           <div className="mt-10 flex flex-wrap justify-center gap-8 text-sm text-gray-500">
-            <span className="flex items-center gap-2"><CreditCard size={14} /> Secure Booking</span>
-            <span className="flex items-center gap-2"><Phone size={14} /> 24/7 Support</span>
-            <span className="flex items-center gap-2"><Headphones size={14} /> Local Experts</span>
-            <span className="flex items-center gap-2"><Truck size={14} /> Airport Transfer</span>
+            <span className="flex items-center gap-2"><CreditCard size={14} />Secure Booking</span>
+            <span className="flex items-center gap-2"><Phone size={14} />24/7 Support</span>
+            <span className="flex items-center gap-2"><Headphones size={14} />Local Experts</span>
+            <span className="flex items-center gap-2"><Truck size={14} />Airport Transfer</span>
           </div>
         </header>
 
@@ -653,6 +599,9 @@ const renderContent = (content: string) => {
           <ReviewsSlider
             title="Real Experiences from Our Guests"
             subtitle="Verified reviews from travellers who booked with Jae Travel."
+            reviews={allReviews}
+            sourceRatings={sourceRatings}
+            overall={overall}
           />
         </section>
 
@@ -708,7 +657,6 @@ const renderContent = (content: string) => {
           </div>
         </section>
       </div>
-      } />
     </>
   );
 }

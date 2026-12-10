@@ -101,7 +101,7 @@ export async function POST(req: NextRequest) {
   }
 
   for (const tag of tagParams) {
-    revalidateTag(tag)
+    revalidateTag(tag, 'max')
   }
   for (const path of pathParams) {
     revalidatePath(path)

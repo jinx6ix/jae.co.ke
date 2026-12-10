@@ -1,6 +1,7 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 // app/ngorongoro-safaris/page.tsx
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { 
@@ -67,65 +68,11 @@ const fallbackImages = [
   "https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=2000",
 ]
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
-  keywords: [
-    "ngorongoro crater safaris 2026",
-    "ngorongoro crater black rhino sightings",
-    "ngorongoro big five safari tanzania",
-    "best time ngorongoro crater june october",
-    "ngorongoro crater rim lodges 2026",
-    "ngorongoro crater descent fee",
-    "ngorongoro unesco world heritage safari",
-    "arusha ngorongoro private safari",
-    "Jae Travel ngorongoro tours",
-    "tanzania safari packages",
-  ],
-  authors: [{ name: "Jae Travel Expeditions" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "/ngorongoro-safaris",
-    languages: {
-      "en-US": "/en-us/ngorongoro-safaris",
-      "en-GB": "/en-gb/ngorongoro-safaris",
-      "en-AU": "/en-au/ngorongoro-safaris",
-    },
-  },
-  openGraph: {
-    title: "Ngorongoro Crater Safaris 2026 | Big Five & Black Rhinos | Jae Travel Expeditions",
-    description: "Descend into Ngorongoro Crater – highest Big Five density, reliable black rhinos. Tanzania's UNESCO World Heritage site. Kenya-based operator since 2015.",
-    images: [{
-      url: "/og/ngorongoro-safaris-2026.jpg",
-      width: 1200,
-      height: 630,
-      alt: "Ngorongoro Crater Safari Tanzania",
-    }],
-    locale: "en_US",
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Ngorongoro Crater Safaris 2026 | Big Five & Black Rhinos",
-    description: "Descend into Ngorongoro Crater – highest Big Five density in Africa. Book your 2026 safari.",
-    images: ["/twitter/ngorongoro-safaris.jpg"],
-    creator: "@jaetravel",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-}
+  path: "/ngorongoro-safaris",
+})
 
 // JSON-LD Schema
 const jsonLd = {
@@ -190,15 +137,7 @@ const jsonLd = {
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
+        
     export default function NgorongoroSafarisPage() {
   return (
     <>

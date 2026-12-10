@@ -1,13 +1,14 @@
 "use client"
 
-import { useState } from "react"
+import { useMemo, useState } from "react"
 import Link from "next/link"
 import Image from "next/image"
-import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { Calendar, User, ArrowRight, Camera, Video, ChevronDown } from "lucide-react"
+import { Input } from "@/components/ui/input"
+import { Calendar, User, ArrowRight, Camera, Search, X } from "lucide-react"
+import { getImageUrl } from "@/lib/image-loader"
 
-interface BlogPost {
+export interface BlogListItem {
   id: string
   slug: string
   title: string
@@ -15,149 +16,263 @@ interface BlogPost {
   image: string
   publishedAt: string
   author: string
+  authorRole: string
   category: string
-}
-
-interface FAQ {
-  question: string
-  answer: string
+  readingTime: string
 }
 
 interface BlogClientProps {
-  blogPosts: BlogPost[]
-  faqs: FAQ[]
+  posts: BlogListItem[]
 }
 
-export default function BlogClient({ blogPosts, faqs }: BlogClientProps) {
-  const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null)
+export default function BlogClient({ posts }: BlogClientProps) {
+  const [selectedCategory, setSelectedCategory] = useState("All")
+  const [searchQuery, setSearchQuery] = useState("")
+
+  const categories = useMemo(() => {
+    const counts = new Map<string, number>()
+    for (const post of posts) {
+      counts.set(post.category, (counts.get(post.category) ?? 0) + 1)
+    }
+    return ["All", ...Array.from(counts.keys()).sort()]
+  }, [posts])
+
+  const filteredPosts = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase()
+    return posts.filter((post) => {
+      if (selectedCategory !== "All" && post.category !== selectedCategory) return false
+      if (q) {
+        const hay = `${post.title} ${post.excerpt} ${post.category} ${post.author}`.toLowerCase()
+        if (!hay.includes(q)) return false
+      }
+      return true
+    })
+  }, [posts, selectedCategory, searchQuery])
+
+  const [leadPost, ...restPosts] = filteredPosts
 
   return (
-    <div className="container mx-auto px-4 py-16">
-      {/* Header */}
-      <div className="mb-12 text-center">
-        <h1 className="mb-4 font-serif text-5xl font-bold text-balance">Safari Travel Blog</h1>
-        <p className="mx-auto max-w-2xl text-lg text-muted-foreground leading-relaxed text-pretty">
-          Expert tips, destination guides, and inspiring stories from our East African safari adventures. Learn
-          everything you need to know to plan your perfect trip.
-        </p>
-      </div>
-
-      {/* Gallery CTA */}
-      <div className="mb-12 overflow-hidden rounded-2xl bg-gradient-to-r from-primary to-primary/80 p-8 text-primary-foreground md:p-12">
-        <div className="flex flex-col items-center gap-6 md:flex-row md:justify-between">
-          <div className="flex-1 text-center md:text-left">
-            <div className="mb-3 flex items-center justify-center gap-2 md:justify-start">
-              <Camera className="h-6 w-6" />
-              <Video className="h-6 w-6" />
-            </div>
-            <h2 className="mb-3 font-serif text-3xl font-bold text-balance">Explore Our Photo & Video Gallery</h2>
-            <p className="text-lg leading-relaxed text-primary-foreground/90 text-pretty">
-              Browse stunning safari photos and videos from Kenya, Tanzania, Rwanda, and Uganda. See the Great
-              Migration, mountain gorillas, and breathtaking landscapes.
-            </p>
-          </div>
-          <Button asChild size="lg" variant="secondary" className="shrink-0">
-            <Link href="/blog/blog-gallery">
-              View Gallery <ArrowRight className="ml-2 h-5 w-5" />
-            </Link>
-          </Button>
+    <section aria-labelledby="blog-articles-heading" className="my-10">
+      {/* Filter + Search Bar */}
+      <div className="mb-8 flex flex-col gap-4 rounded-2xl border border-border bg-card p-5 md:flex-row md:items-center md:justify-between">
+        <div className="flex flex-wrap gap-2" role="tablist" aria-label="Filter articles by topic">
+          {categories.map((cat) => {
+            const active = selectedCategory === cat
+            return (
+              <button
+                key={cat}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => setSelectedCategory(cat)}
+                className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors ${
+                  active
+                    ? "bg-primary text-primary-foreground"
+                    : "bg-secondary text-secondary-foreground hover:bg-secondary/80"
+                }`}
+              >
+                {cat}
+              </button>
+            )
+          })}
         </div>
+
+        <form
+          action="/blog"
+          method="get"
+          toolname="searchBlogArticles"
+          tooldescription="Search JaeTravel safari field guides by destination, cost, wildlife, or accessibility topic."
+          onSubmit={(e) => e.preventDefault()}
+          className="relative w-full md:w-72"
+        >
+          <Search
+            className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+            aria-hidden="true"
+          />
+          <Input
+            type="search"
+            name="q"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder="Search safari guides..."
+            toolparamdescription="Topic, national park, or safari question"
+            aria-label="Search safari guides"
+            className="bg-background pl-9 pr-8"
+          />
+          {searchQuery && (
+            <button
+              type="button"
+              onClick={() => setSearchQuery("")}
+              aria-label="Clear article search"
+              className="absolute right-2.5 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground"
+            >
+              <X className="h-4 w-4" aria-hidden="true" />
+            </button>
+          )}
+        </form>
       </div>
 
-      {/* Blog Posts Grid */}
-      <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-        {blogPosts.map((post) => (
-          <Card key={post.id} className="flex flex-col">
-            <CardHeader className="p-0">
-              <Link href={`/blog/${post.slug}`}>
-                <div className="relative aspect-[16/9] overflow-hidden rounded-t-lg">
-                  <Image
-                    src={post.image || "/placeholder.svg"}
-                    alt={post.title}
-                    fill
-                    className="object-cover transition-transform duration-300 hover:scale-105 pt-0"
-                  />
-                </div>
-              </Link>
-            </CardHeader>
-            <CardContent className="flex-1 p-6">
-              <div className="mb-3 flex items-center gap-4 text-sm text-muted-foreground">
-                <div className="flex items-center gap-1">
-                  <Calendar className="h-4 w-4" />
-                  <span>{new Date(post.publishedAt).toLocaleDateString()}</span>
-                </div>
-                <div className="flex items-center gap-1">
-                  <User className="h-4 w-4" />
-                  <span>{post.author}</span>
-                </div>
-              </div>
-              <Link href={`/blog/${post.slug}`}>
-                <h2 className="mb-3 text-xl font-bold leading-tight transition-colors hover:text-primary">
-                  {post.title}
-                </h2>
-              </Link>
-              <p className="mb-3 text-sm text-muted-foreground leading-relaxed">{post.excerpt}</p>
-              <div className="inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
-                {post.category}
-              </div>
-            </CardContent>
-            <CardFooter className="p-6 pt-0">
-              <Button asChild variant="ghost" className="w-full">
-                <Link href={`/blog/${post.slug}`}>
-                  Read More <ArrowRight className="ml-2 h-4 w-4" />
+      <h2 id="blog-articles-heading" className="sr-only">
+        Published Safari Field Guides
+      </h2>
+
+      {/* Featured Lead Article */}
+      {leadPost ? (
+        <article className="mb-10 grid overflow-hidden rounded-2xl border border-border bg-card lg:grid-cols-12">
+          <Link
+            href={`/blog/${leadPost.slug}`}
+            className="relative aspect-[16/10] overflow-hidden bg-muted lg:col-span-6 lg:aspect-auto"
+          >
+            <Image
+              src={getImageUrl(leadPost.image)}
+              alt={leadPost.title}
+              fill
+              loading="eager"
+              fetchPriority="high"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover transition-transform duration-500 hover:scale-105"
+            />
+          </Link>
+          <div className="flex flex-col justify-center p-6 md:p-8 lg:col-span-6">
+            <div className="mb-3 flex flex-wrap items-center gap-3 text-xs font-semibold uppercase tracking-wider text-primary">
+              <span>Featured · {leadPost.category}</span>
+              <span className="text-muted-foreground">· {leadPost.readingTime}</span>
+            </div>
+            <Link href={`/blog/${leadPost.slug}`}>
+              <h3 className="font-serif text-2xl font-bold text-foreground transition-colors hover:text-primary md:text-3xl">
+                {leadPost.title}
+              </h3>
+            </Link>
+            <p className="mt-3 text-base text-muted-foreground leading-relaxed">
+              {leadPost.excerpt}
+            </p>
+            <div className="mt-5 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
+              <span className="inline-flex items-center gap-1.5 font-medium text-foreground">
+                <User className="h-4 w-4 text-primary" aria-hidden="true" />
+                {leadPost.author}
+                <span className="font-normal text-muted-foreground">({leadPost.authorRole})</span>
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <Calendar className="h-4 w-4" aria-hidden="true" />
+                <time dateTime={leadPost.publishedAt}>
+                  {new Date(leadPost.publishedAt).toLocaleDateString("en-US", {
+                    year: "numeric",
+                    month: "short",
+                    day: "numeric",
+                  })}
+                </time>
+              </span>
+            </div>
+            <div className="mt-6">
+              <Button asChild>
+                <Link href={`/blog/${leadPost.slug}`}>
+                  Read Field Guide <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
                 </Link>
               </Button>
-            </CardFooter>
-          </Card>
-        ))}
-      </div>
-
-      {/* FAQ Section */}
-      <section className="mt-16 border-t border-border bg-muted/30 py-16">
-        <div className="container mx-auto px-4 max-w-3xl">
-          <h2 className="mb-10 text-center font-serif text-4xl font-bold text-balance">Blog FAQs</h2>
-          <div className="space-y-4">
-            {faqs.map((faq, index) => (
-              <div
-                key={index}
-                className="rounded-xl border bg-background p-5 shadow-sm transition-all hover:shadow-md"
-              >
-                <button
-                  className="flex w-full items-center justify-between text-left text-lg font-medium"
-                  onClick={() => setOpenFaqIndex(openFaqIndex === index ? null : index)}
-                >
-                  {faq.question}
-                  <ChevronDown
-                    className={`h-5 w-5 transition-transform ${
-                      openFaqIndex === index ? "rotate-180 text-primary" : ""
-                    }`}
-                  />
-                </button>
-                {openFaqIndex === index && (
-                  <p className="mt-3 text-muted-foreground leading-relaxed">{faq.answer}</p>
-                )}
-              </div>
-            ))}
+            </div>
           </div>
+        </article>
+      ) : (
+        <div className="rounded-2xl border border-border bg-card p-12 text-center">
+          <p className="font-serif text-2xl font-bold text-foreground">No matching guides found</p>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Clear your search or choose another topic to browse all {posts.length} articles.
+          </p>
+          <Button
+            className="mt-5"
+            onClick={() => {
+              setSelectedCategory("All")
+              setSearchQuery("")
+            }}
+          >
+            Show All Articles
+          </Button>
         </div>
-      </section>
+      )}
 
-      {/* CTA Section */}
-      <div className="mt-16 rounded-2xl bg-muted/50 p-8 text-center md:p-12">
-        <h2 className="mb-4 font-serif text-3xl font-bold text-balance">Ready to Start Your Safari?</h2>
-        <p className="mx-auto mb-6 max-w-2xl text-muted-foreground leading-relaxed text-pretty">
-          Turn your safari dreams into reality. Browse our tours or contact us to plan your perfect East African
-          adventure.
-        </p>
-        <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <Button asChild size="lg">
-            <Link href="/tours">Explore Tours</Link>
-          </Button>
-          <Button asChild size="lg" variant="outline">
-            <Link href="/contact">Contact Us</Link>
-          </Button>
+      {/* Remaining Editorial Articles */}
+      {restPosts.length > 0 && (
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {restPosts.map((post) => (
+            <article
+              key={post.id}
+              className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card transition-shadow hover:shadow-md"
+            >
+              <Link
+                href={`/blog/${post.slug}`}
+                className="relative aspect-[16/10] overflow-hidden bg-muted"
+              >
+                <Image
+                  src={getImageUrl(post.image)}
+                  alt={post.title}
+                  fill
+                  loading="lazy"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <span className="absolute left-3 top-3 rounded-full bg-background/90 px-3 py-1 text-xs font-semibold text-foreground">
+                  {post.category}
+                </span>
+              </Link>
+
+              <div className="flex flex-1 flex-col p-6">
+                <div className="mb-2 flex items-center gap-3 text-xs text-muted-foreground">
+                  <time dateTime={post.publishedAt}>
+                    {new Date(post.publishedAt).toLocaleDateString("en-US", {
+                      year: "numeric",
+                      month: "short",
+                      day: "numeric",
+                    })}
+                  </time>
+                  <span>·</span>
+                  <span>{post.readingTime}</span>
+                </div>
+
+                <Link href={`/blog/${post.slug}`}>
+                  <h3 className="font-serif text-xl font-bold leading-snug text-foreground transition-colors group-hover:text-primary line-clamp-2">
+                    {post.title}
+                  </h3>
+                </Link>
+
+                <p className="mt-2.5 text-sm text-muted-foreground leading-relaxed line-clamp-3">
+                  {post.excerpt}
+                </p>
+
+                <div className="mt-auto flex items-center justify-between border-t border-border pt-4 mt-5">
+                  <span className="text-xs font-medium text-foreground">{post.author}</span>
+                  <Link
+                    href={`/blog/${post.slug}`}
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-primary hover:underline"
+                  >
+                    Read <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </Link>
+                </div>
+              </div>
+            </article>
+          ))}
         </div>
+      )}
+
+      {/* Gallery & Field Media Callout */}
+      <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-2xl border border-border bg-secondary/50 p-6 md:flex-row md:items-center md:p-8">
+        <div>
+          <div className="mb-2 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
+            <Camera className="h-4 w-4" aria-hidden="true" />
+            Field Photography &amp; Fleet Archive
+          </div>
+          <h3 className="font-serif text-2xl font-bold text-foreground">
+            Explore Our East Africa Safari Photo &amp; Video Gallery
+          </h3>
+          <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
+            See real wildlife sightings, hydraulic-lift Land Cruiser interiors, and lodge routes across Kenya, Tanzania, Rwanda, and Uganda.
+          </p>
+        </div>
+        <Button asChild variant="outline" size="lg" className="shrink-0">
+          <Link href="/blog/blog-gallery">
+            View Gallery <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
+          </Link>
+        </Button>
       </div>
-    </div>
+    </section>
   )
 }

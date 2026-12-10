@@ -1,261 +1,187 @@
 import type { Metadata } from "next"
-import BlogClient from "./BlogClient"
-import { getAllBlogPosts } from "@/lib/posts"
-import JsonLd from "@/components/JsonLd";
+import BlogClient, { type BlogListItem } from "./BlogClient"
+import { blogPosts } from "@/lib/blog-data"
+import { AUTHORS, getAuthorProfile, buildAuthorPersonNode } from "@/lib/authors"
+import { buildPageMetadata } from "@/lib/page-seo"
+import { blogOgUrl } from "@/lib/blog-images"
+import { buildSchemaGraph, BASE } from "@/lib/schema"
+import { getImageUrl } from "@/lib/image-loader"
+import JsonLd from "@/components/JsonLd"
+import { Breadcrumbs } from "@/components/Breadcrumbs"
+import { PageDate } from "@/components/PageDate"
+import { AnswerSummary } from "@/components/AnswerSummary"
+import { FaqBlock } from "@/components/FaqBlock"
 
 export const revalidate = 3600
 
-// FAQ data for the blog page
-const faqs = [
+const blogOgImage = (post: (typeof blogPosts)[number]) =>
+  blogOgUrl({
+    title: post.title,
+    subtitle: post.excerpt,
+    badge: `${post.category} · ${post.updatedAt || post.publishedAt}`,
+  })
+
+const blogFaqs = [
   {
-    question: "How often do you publish new blog posts?",
-    answer: "We publish new content weekly, featuring safari tips, destination guides, wildlife updates, and travel stories from across East Africa."
+    question: "Who writes the safari guides on the JaeTravel blog?",
+    answer:
+      "Every article is written by JaeTravel Expeditions' Nairobi and East Africa field specialists—including founder Antony Waititu, senior KPSGA-certified driver-guides, and conservation advisors—based on direct experience operating accessible and classic safaris across Kenya, Tanzania, Rwanda, and Uganda.",
   },
   {
-    question: "Can I request specific topics for your blog?",
-    answer: "Absolutely! We welcome topic suggestions from our readers. Feel free to contact us with any specific safari or travel questions you'd like us to cover."
+    question: "Do your safari cost and accessibility guides reflect 2026 park rates?",
+    answer:
+      "Yes. Pricing articles reflect current 2026 national park entry fees, conservancy levies, gorilla permit fees in Rwanda and Uganda, and audited wheelchair-accessible vehicle and lodge rates.",
   },
   {
-    question: "Do you share personal safari experiences in your blog?",
-    answer: "Yes, many of our posts feature real experiences from our guides and travelers, offering authentic insights into safari life and East African culture."
+    question: "Can I book the exact safari routes featured in your blog posts?",
+    answer:
+      "Yes. Each guide links directly to matching Kenya, Tanzania, Rwanda, and Uganda itineraries—or you can request a custom private departure with hydraulic-lift 4x4 transport through our Nairobi team.",
   },
   {
-    question: "Are your blog posts helpful for first-time safari travelers?",
-    answer: "Definitely! We have comprehensive guides for first-timers covering everything from packing tips to wildlife etiquette and cultural norms."
+    question: "How do I subscribe to new JaeTravel field guides?",
+    answer:
+      "You can subscribe via our RSS feed at /blog/rss.xml or request bespoke destination notes when planning your itinerary with our Nairobi operations desk.",
   },
-  {
-    question: "Can I share your blog posts on social media?",
-    answer: "Please do! We encourage sharing our content to help other travelers discover the wonders of East Africa. Social share buttons are available on each post."
-  }
 ]
 
-// BULLET-PROOF BLOG PAGE SCHEMA — MAXIMUM RICH RESULTS (2025–2026)
-function buildBlogPageSchema(posts: { slug: string; title: string; image: string; publishedAt: string; author: string; excerpt: string; keywords: string[] }[]) {
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      // 1. Organization + LocalBusiness (trust signals + star ratings)
-      {
-        "@type": ["Organization", "LocalBusiness"],
-        "@id": "https://www.jaetravel.co.ke/#organization",
-        "name": "Jae Travel Expeditions",
-        "url": "https://www.jaetravel.co.ke",
-        "logo": "https://www.jaetravel.co.ke/logo.png",
-        "description": "East Africa’s leading operator of accessible, sustainable, and responsible safaris in Kenya, Tanzania, Rwanda, and Uganda.",
-        "telephone": "+254726485228",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KE"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5.0",
-          "bestRating": "5",
-          "reviewCount": "21"
-        }
-      },
+export const metadata: Metadata = buildPageMetadata({
+  title: "East Africa Safari Blog & Field Guides | JaeTravel",
+  description:
+    "First-hand safari planning guides, 2026 park cost breakdowns, wheelchair accessibility audits, and wildlife notes across Kenya, Tanzania, Rwanda & Uganda.",
+  path: "/blog",
+  imageAlt: "East Africa safari field journal by JaeTravel Expeditions",
+  badge: `${blogPosts.length} Field Guides`,
+  keywords: [
+    "East Africa safari blog",
+    "Kenya safari travel guide",
+    "wheelchair accessible safari guide",
+    "Masai Mara cost guide",
+    "gorilla trekking advice",
+  ],
+})
 
-      // 2. WebSite
-      {
-        "@type": "WebSite",
-        "@id": "https://www.jaetravel.co.ke/#website",
-        "url": "https://www.jaetravel.co.ke",
-        "name": "Jae Travel Expeditions",
-        "publisher": {
-          "@id": "https://www.jaetravel.co.ke/#organization"
-        }
-      },
-
-      // 3. WebPage (main blog page)
-      {
-        "@type": "WebPage",
-        "@id": "https://www.jaetravel.co.ke/blog/#webpage",
-        "url": "https://www.jaetravel.co.ke/blog",
-        "name": "Safari Travel Blog | Tips, Guides & Stories | Jae Travel Expeditions",
-        "description": "Expert safari tips, destination guides, wildlife stories, and accessible travel advice from East Africa’s leading inclusive safari operator.",
-        "isPartOf": {
-          "@id": "https://www.jaetravel.co.ke/#website"
-        },
-        "breadcrumb": {
-          "@id": "https://www.jaetravel.co.ke/blog/#breadcrumb"
-        },
-        "primaryImageOfPage": {
-          "@type": "ImageObject",
-          "url": "https://www.jaetravel.co.ke/blog/blog-hero.jpg",
-          "width": 1200,
-          "height": 630
-        },
-        "mainEntity": {
-          "@id": "https://www.jaetravel.co.ke/blog/#blog"
-        }
-      },
-
-      // 4. BreadcrumbList
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.jaetravel.co.ke/blog/#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.jaetravel.co.ke"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Blog",
-            "item": "https://www.jaetravel.co.ke/blog"
-          }
-        ]
-      },
-
-      // 5. Blog (main entity with BlogPosting items)
-      {
-        "@type": "Blog",
-        "@id": "https://www.jaetravel.co.ke/blog/#blog",
-        "url": "https://www.jaetravel.co.ke/blog",
-        "name": "Jae Travel Safari Blog",
-        "description": "Weekly insights, safari tips, wildlife stories, and accessible travel guides from East Africa.",
-        "blogPost": posts.slice(0, 10).map(post => ({
-          "@type": "BlogPosting",
-          "@id": `https://www.jaetravel.co.ke/blog/${post.slug}#post`,
-          "headline": post.title,
-          "image": {
-            "@type": "ImageObject",
-            "url": post.image?.startsWith('http') ? post.image : (post.image ? `https://www.jaetravel.co.ke${post.image}` : "https://www.jaetravel.co.ke/blog/blog-hero.jpg"),
-            "width": 1200,
-            "height": 630
-          },
-          "url": `https://www.jaetravel.co.ke/blog/${post.slug}`,
-          "datePublished": post.publishedAt,
-          "dateModified": post.publishedAt,
-          "author": {
-            "@type": "Person",
-            "name": post.author
-          },
-          "publisher": {
-            "@id": "https://www.jaetravel.co.ke/#organization"
-          },
-          "description": post.excerpt,
-          "keywords": post.keywords?.join(", ") || "safari, East Africa, wildlife, travel tips, accessible travel"
-        }))
-      },
-
-      // 6. FAQPage – 5 optimized questions for rich FAQ carousel
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.jaetravel.co.ke/blog/#faqpage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How often do you publish new blog posts?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We publish fresh safari tips, destination guides, and wildlife stories every week to keep our readers inspired and informed."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I request specific topics for your blog?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes! We love reader suggestions. Feel free to contact us with any safari, wildlife, accessibility, or sustainable travel topic you’d like covered."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you share personal safari experiences?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Absolutely — many of our posts feature real stories and insights from our expert guides and past guests for authentic East African perspectives."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are your blog posts suitable for first-time safari travelers?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes! We offer beginner-friendly guides on packing, safari etiquette, photography tips, accessibility considerations, and more to help first-timers plan confidently."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I share your blog posts on social media?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Please do! Every post includes easy social share buttons. Sharing helps us inspire more travelers to explore East Africa responsibly."
-            }
-          }
-        ]
-      }
-    ]
-  }
+function estimateReadingTime(content: string): string {
+  const words = content.trim().split(/\s+/).length
+  const mins = Math.max(2, Math.ceil(words / 210))
+  return `${mins} min read`
 }
 
-export const metadata: Metadata = {
-  title: "Safari Travel Blog | Tips, Guides & Stories",
-  description:
-  "Read safari tips, destination guides, wildlife stories, and accessible travel advice for East Africa.",
-  keywords: [
-    "Safari Blog",
-    "Travel Tips",
-    "East Africa Travel",
-    "Safari Guide",
-    "Wildlife Stories",
-    "Accessible Travel Blog",
-    "Kenya Travel Tips",
-    "Tanzania Safari Guide",
-  ],
-  alternates: {
-    canonical: "https://www.jaetravel.co.ke/blog",
-    languages: {
-      "en": "https://www.jaetravel.co.ke/blog",
-      "x-default": "https://www.jaetravel.co.ke/blog",
-    }
-  },
+export default function BlogPage() {
+  const sortedPosts = [...blogPosts].sort(
+    (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+  )
 
-  openGraph: {
-    title: "Safari Travel Blog | Tips, Guides & Stories",
+  const items: BlogListItem[] = sortedPosts.map((post) => {
+    const author = getAuthorProfile(post.authorSlug || post.author)
+    return {
+      id: post.id,
+      slug: post.slug,
+      title: post.title,
+      excerpt: post.excerpt,
+      image: blogOgImage(post),
+      publishedAt: post.publishedAt,
+      author: author.name,
+      authorRole: author.role,
+      category: post.category,
+      readingTime: estimateReadingTime(post.content),
+    }
+  })
+
+  const schema = buildSchemaGraph({
+    path: "/blog",
+    pageType: "Blog",
+    title: "East Africa Safari Blog & Field Guides",
     description:
-      "Explore East Africa safari tips, travel guides, wildlife stories, and accessible travel advice.",
-    url: "https://www.jaetravel.co.ke/blog",
-    siteName: "JaeTravel Expeditions",
-    type: "website",
-    locale: "en_KE",
-    images: [
+      "First-hand safari guides, wheelchair accessibility audits, and wildlife notes written by JaeTravel Expeditions specialists.",
+    image: blogOgImage(blogPosts[0]),
+    datePublished: "2024-01-15",
+    dateModified: "2026-12-09",
+    breadcrumbs: [{ name: "Blog", url: "/blog" }],
+    faqs: blogFaqs,
+    extraNodes: [
+      ...Object.values(AUTHORS).map((author) => buildAuthorPersonNode(author)),
       {
-        url: "https://www.jaetravel.co.ke/blog.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Safari Travel Blog - JaeTravel Expeditions",
+        "@type": "ItemList",
+        "@id": `${BASE}/blog#itemlist`,
+        name: "JaeTravel Safari Field Guides",
+        itemListOrder: "https://schema.org/ItemListOrderDescending",
+        numberOfItems: sortedPosts.length,
+        itemListElement: sortedPosts.slice(0, 15).map((post, idx) => {
+          const absImg = blogOgImage(post)
+          const author = getAuthorProfile(post.authorSlug || post.author)
+          return {
+            "@type": "ListItem",
+            position: idx + 1,
+            item: {
+              "@type": "BlogPosting",
+              "@id": `${BASE}/blog/${post.slug}#post`,
+              headline: post.title,
+              url: `${BASE}/blog/${post.slug}`,
+              image: absImg,
+              datePublished: post.publishedAt,
+              dateModified: post.updatedAt || post.publishedAt,
+              author: { "@id": `${BASE}/blog#author-${author.slug}` },
+            },
+          }
+        }),
       },
     ],
-  },
-}
-
-export default async function BlogPage() {
-  const blogPosts = await getAllBlogPosts()
-  const blogPageSchema = buildBlogPageSchema(blogPosts)
+  })
 
   return (
-    <>
-      {/* FULL RICH RESULTS SCHEMA */}
-      <JsonLd data={blogPageSchema} />
+    <main id="main-content" className="min-h-screen bg-background">
+      <JsonLd data={schema} id="blog-index-schema" />
 
-      <BlogClient
-        blogPosts={blogPosts.map((p) => ({
-          id: p.id,
-          slug: p.slug,
-          title: p.title,
-          excerpt: p.excerpt,
-          image: p.image,
-          publishedAt: p.publishedAt,
-          author: p.author,
-          category: p.category,
-        }))}
-        faqs={faqs}
-      />
-    </>
+      <section className="border-b border-border bg-secondary/40">
+        <div className="container mx-auto max-w-7xl px-4 py-12 md:px-6 lg:px-8">
+          <Breadcrumbs schema={false} items={[{ name: "Blog", url: "/blog" }]} />
+
+          <div className="mt-4 max-w-3xl">
+            <PageDate publishedAt="2024-01-15" updatedAt="2026-12-09" />
+            <h1 className="mt-3 font-serif text-4xl font-bold tracking-tight text-foreground md:text-5xl">
+              East Africa Safari Field Journal
+            </h1>
+            <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
+              Practical planning guides, transparent 2026 park cost breakdowns, and audited wheelchair accessibility
+              reports written by our Nairobi guides and safari specialists.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div className="container mx-auto max-w-7xl px-4 py-10 md:px-6 lg:px-8">
+        <AnswerSummary>
+          {`Browse ${blogPosts.length} field-verified safari guides written by JaeTravel Expeditions' Nairobi team, covering Kenya, Tanzania, Rwanda, and Uganda migration seasons, park costs, gorilla permits, and wheelchair-accessible 4x4 safari logistics.`}
+        </AnswerSummary>
+
+        <BlogClient posts={items} />
+
+        {/* Editorial Team Strip */}
+        <section aria-labelledby="editorial-team-heading" className="my-14 border-t border-border pt-12">
+          <h2 id="editorial-team-heading" className="font-serif text-3xl font-bold text-foreground mb-2">
+            Meet Our Field Contributors
+          </h2>
+          <p className="mb-8 max-w-2xl text-sm text-muted-foreground">
+            Every article is authored or field-checked by active East African guides, vehicle engineers, and lodge auditors.
+          </p>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {Object.values(AUTHORS).map((author) => (
+              <div key={author.slug} className="rounded-2xl border border-border bg-card p-6">
+                <p className="font-serif text-xl font-bold text-foreground">{author.name}</p>
+                <p className="text-xs font-semibold uppercase tracking-wider text-primary mt-0.5">
+                  {author.role}
+                </p>
+                <p className="mt-1 text-xs text-muted-foreground">
+                  {author.location} · {author.yearsExperience}+ years in field
+                </p>
+                <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{author.bio}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <FaqBlock faqs={blogFaqs} heading="Safari Field Journal FAQs" />
+      </div>
+    </main>
   )
 }

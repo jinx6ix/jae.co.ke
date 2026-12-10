@@ -1,9 +1,9 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 // app/serengeti-safaris/page.tsx
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { CmsPage } from "@/app/(marketing)/_components/CmsPage"
 import { 
   Calendar, 
   Star, 
@@ -63,9 +63,12 @@ const fallbackImages = [
   "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?q=80&w=2000",
 ]
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
+  path: "/serengeti-safaris",
+  image: "/og/serengeti-safaris-2026.jpg",
+  imageAlt: "Serengeti Great Migration Safari",
   keywords: [
     "serengeti safaris 2026",
     "great migration river crossings",
@@ -80,60 +83,7 @@ export const metadata: Metadata = {
     "serengeti wildebeest migration",
     "serengeti luxury camps",
   ],
-  authors: [{ name: "Jae Travel Expeditions" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  formatDetection: {
-    email: false,
-    address: false,
-    telephone: false,
-  },
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "/serengeti-safaris",
-    languages: {
-      "en-US": "/en-us/serengeti-safaris",
-      "en-GB": "/en-gb/serengeti-safaris",
-      "en-AU": "/en-au/serengeti-safaris",
-    },
-  },
-  openGraph: {
-    title: "Serengeti Safaris 2026 | Great Migration & Big Five | Jae Travel Expeditions",
-    description: "Book your dream Serengeti safari. Witness the Great Migration river crossings, track the Big Five, and stay in luxury camps. Kenya-based expert operators since 2015.",
-    images: [{
-      url: "/og/serengeti-safaris-2026.jpg",
-      width: 1200,
-      height: 630,
-      alt: "Serengeti Great Migration Safari",
-    }],
-    locale: "en_US",
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Serengeti Safaris 2026 | Great Migration & Big Five",
-    description: "Expert-guided Serengeti safaris from Kenya & Tanzania. Track the Great Migration river crossings.",
-    images: ["/twitter/serengeti-safaris.jpg"],
-    creator: "@jaetravel",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-  verification: {
-    google: "your-google-site-verification",
-    yandex: "your-yandex-verification",
-  },
-}
-
+})
 // JSON-LD Schema for global audience
 const jsonLd = {
   "@context": "https://schema.org",
@@ -272,15 +222,6 @@ const jsonLd = {
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function SerengetiSafarisPage() {
   return (
     <>
@@ -297,7 +238,7 @@ const jsonLd = {
       {/* JSON-LD Script */}
       <JsonLd data={jsonLd} id={"serengeti-schema"} />
 
-      <CmsPage slug="serengeti-safaris" fallback={<>
+      <>
 
       <div className="min-h-screen bg-white">
         <div className="container mx-auto px-6 md:px-8 lg:px-12 py-8 md:py-16 max-w-7xl">
@@ -415,7 +356,7 @@ const jsonLd = {
                 size="lg" 
                 className="text-base px-10 py-6 bg-amber-600 hover:bg-amber-700 shadow-lg rounded-full w-full sm:w-auto min-w-[240px]"
               >
-                <Link href="/tours/serengeti-migration-safari">
+                <Link href="/tours/serengeti-migration-tour">
                   <Calendar className="mr-3 h-5 w-5" /> 
                   View 2026 Packages
                 </Link>
@@ -721,7 +662,7 @@ const jsonLd = {
           </section>
         </div>
       </div>
-      </>} />
+      </>
     </>
   )
 }

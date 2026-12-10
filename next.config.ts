@@ -1,23 +1,4 @@
-// next.config.ts
-//
-// One config for the whole merged app. Order of what came from where:
-//   - images / headers / redirects / compiler / typescript: website
-//   - serverExternalPackages: jaedb (Prisma + bcrypt need this to run
-//     as real Node modules rather than being bundled)
-//   - sassOptions / webpack / turbopack / images.localPatterns: Payload
-//     — REQUIRED for the admin UI at /admin to build and run at all
-//   - the whole thing is wrapped in withPayload(), which is also
-//     required — Payload hooks into the Next.js build step itself, not
-//     just individual routes.
-//
-// Dropped: Payload's stock "IE incompatible" redirect. It pointed at
-// /ie-incompatible.html, which doesn't exist anywhere in this project
-// (the template ships the redirect rule but not the page) — including
-// it as-is would have sent any legacy-Trident visitor to a 404. If you
-// want it back, add public/ie-incompatible.html and the rule can be
-// restored from the original payload-cms/redirects.ts you were given.
-
-import { withPayload } from '@payloadcms/next/withPayload';
+// next.config.ts — Jaetravel Expeditions standalone website (Payload removed)
 import type { NextConfig } from 'next';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -25,49 +6,22 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(__filename);
 
-const NEXT_PUBLIC_SERVER_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : process.env.__NEXT_PRIVATE_ORIGIN || 'http://localhost:3000';
-
 const nextConfig: NextConfig = {
   trailingSlash: false,
 
   // Required for Cloudflare Pages + OpenNext deployment: next build must
   // emit .next/standalone so @opennextjs/cloudflare can bundle it.
-  // Without this, OpenNext's bundle step dies on
-  // .next/standalone/.next/server/pages-manifest.json (ENOENT).
   output: 'standalone',
 
   images: {
-    // Was `unoptimized: true` — that skipped Next's image optimizer
-    // entirely, which hurts Core Web Vitals (LCP) once real photos
-    // flow through /admin. Now optimized; every external domain
-    // actually used in the codebase (checked via grep, not assumed)
-    // is listed below — add to this list if a new external image
-    // source gets used somewhere.
+    loader: "custom",
+    loaderFile: "./lib/image-loader.ts",
     remotePatterns: [
       { protocol: 'https', hostname: 'www.jaetravel.co.ke', pathname: '/**' },
-      { protocol: 'https', hostname: 'images.unsplash.com', pathname: '/**' }, // stock photos used in several specialty landing pages
-      { protocol: 'https', hostname: 'i.ytimg.com', pathname: '/**' }, // YouTube video thumbnails (components/YouTubeEmbed.tsx)
-      { protocol: 'https', hostname: 'ik.imagekit.io', pathname: '/**' }, // ImageKit (Vehicle/Tour images)
-      // Media collection uses local staticDir storage (see
-      // cms/collections/Media.ts) — served at /media/*, not through
-      // the /cms-api prefix. Covers whatever origin this deploys to.
-      (() => {
-        const url = new URL(NEXT_PUBLIC_SERVER_URL);
-        return { hostname: url.hostname, protocol: url.protocol.replace(':', '') as 'http' | 'https', pathname: '/media/**' };
-      })(),
+      { protocol: 'https', hostname: 'images.unsplash.com', pathname: '/**' },
+      { protocol: 'https', hostname: 'i.ytimg.com', pathname: '/**' },
     ],
     localPatterns: [
-      { pathname: '/media/**' },
-      // Image files can live anywhere in /public — root (logo, hero
-      // images, hash-named avif/webp fallbacks) and any subdirectory
-      // (/team/, /awards/, /destinations/, etc.). Both root-level and
-      // recursive patterns are listed because some glob implementations
-      // treat `**` as "one or more segments" and won't match a
-      // single-segment path like /logo.png. .avif is included because
-      // Next's image optimizer emits AVIF files in /public even when
-      // the source was a .jpg or .png.
       { pathname: '/*.png' },
       { pathname: '/*.jpg' },
       { pathname: '/*.jpeg' },
@@ -97,19 +51,8 @@ const nextConfig: NextConfig = {
   generateEtags: true,
   reactStrictMode: true,
 
-  serverExternalPackages: ['@prisma/client', 'bcryptjs', 'sharp'],
+  serverExternalPackages: ['@prisma/client', 'bcryptjs'],
 
-  // Payload's sass entry points — paths updated from the original
-  // template's ./src to ./cms, matching where Payload's code actually
-  // lives in this merged project.
-  sassOptions: {
-    includePaths: [
-      './cms',
-      './cms/scss',
-      './cms/styles',
-      path.join(process.cwd(), 'node_modules/@payloadcms/ui/dist/scss'),
-    ],
-  },
 
   webpack: (webpackConfig) => {
     webpackConfig.resolve.extensionAlias = {
@@ -126,24 +69,13 @@ const nextConfig: NextConfig = {
 
   async headers() {
     return [
-      // ── Language-specific cache headers (website) ──
-      {
-        source: '/(fr|de|it|hi|ar|zh)/:path*',
-        headers: [
-          { key: 'Cache-Control', value: 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800' },
-          { key: 'Vary', value: 'Accept-Language' },
-        ],
-      },
       // ── Font caching (website) ──
       {
         source: '/(.*).(woff2|woff|ttf|otf)',
         headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
       },
       // ── Block private paths from indexing (website + extended for ops/cms) ──
-      { source: '/admin/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] },
-      { source: '/dashboard/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] },
       { source: '/api/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex' }] },
-      { source: '/cms-api/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex' }] },
       // ── Security headers (website, global) ──
       {
         source: '/:path*',
@@ -169,12 +101,53 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       // ── Legacy query-param redirects (website) ──
-      { source: '/:path*', has: [{ type: 'query', key: 'p', value: '2056' }], destination: 'https://www.jaetravel.co.ke/tour/kenya-cultural-tour', permanent: true },
-      { source: '/:path*', has: [{ type: 'query', key: 'p', value: '2121' }], destination: 'https://www.jaetravel.co.ke/tour/tanzania-wildlife-adventure', permanent: true },
-      { source: '/:path*', has: [{ type: 'query', key: 'p', value: '2092' }], destination: 'https://www.jaetravel.co.ke/tour/rwanda-gorilla-trekking', permanent: true },
-      // ── Old French routes (website) ──
-      { source: '/fr/author/:path*', destination: '/fr', permanent: true },
-      { source: '/fr/produit/:path*', destination: '/fr/vehicle-hire', permanent: true },
+      { source: '/:path*', has: [{ type: 'query', key: 'p', value: '2056' }], destination: 'https://www.jaetravel.co.ke/tours/maasai-cultural-experience', permanent: true },
+      { source: '/:path*', has: [{ type: 'query', key: 'p', value: '2121' }], destination: 'https://www.jaetravel.co.ke/tours/serengeti-wildlife-safari', permanent: true },
+      { source: '/:path*', has: [{ type: 'query', key: 'p', value: '2092' }], destination: 'https://www.jaetravel.co.ke/tours/gorilla-trekking-experience', permanent: true },
+
+      // ── Consolidated Tour Routes (301 -> /tours) ──
+      { source: '/tour', destination: '/tours', permanent: true },
+      { source: '/tour/serengeti-migration-safari', destination: '/tours/serengeti-migration-tour', permanent: true },
+      { source: '/tour/masai-mara-migration', destination: '/tours/masai-mara-luxury-safari', permanent: true },
+      { source: '/tour/lake-nakuru', destination: '/tours/lake-nakuru-flamingo-spectacle', permanent: true },
+      { source: '/tour/lake-nakuru-flamingo-safari', destination: '/tours/lake-nakuru-flamingo-spectacle', permanent: true },
+      { source: '/tour/big-five-masai-mara', destination: '/tours/masai-mara-safari-adventure', permanent: true },
+      { source: '/tour/birdwatching-packages', destination: '/birdwatching-safaris-east-africa', permanent: true },
+      { source: '/tour/popular', destination: '/tours', permanent: true },
+      { source: '/tour/:slug', destination: '/tours/:slug', permanent: true },
+      { source: '/safari/1-day-maasai-mara', destination: '/tours/from-nairobi-maasai-mara-1-day-safari', permanent: true },
+      { source: '/safari/7-days-luxury-kenya', destination: '/tours/masai-mara-luxury-safari', permanent: true },
+      { source: '/safari/:slug', destination: '/tours', permanent: true },
+
+      // ── Consolidated Destination Routes (301 -> /destinations) ──
+      { source: '/destination', destination: '/destinations', permanent: true },
+      { source: '/destination/:country', destination: '/destinations/:country', permanent: true },
+
+      // ── Consolidated Vehicle Hire Routes (301 -> /vehicle-hire) ──
+      { source: '/vehicles', destination: '/vehicle-hire', permanent: true },
+      { source: '/vehicles/safari-land-cruiser', destination: '/vehicle-hire/toyota-landcruiser', permanent: true },
+      { source: '/vehicles/premium-land-cruiser', destination: '/vehicle-hire/toyota-landcruiser', permanent: true },
+      { source: '/vehicles/safari-accessible', destination: '/vehicle-hire/wheelchair-accessible-vehicle', permanent: true },
+      { source: '/vehicles/premium-accessible', destination: '/vehicle-hire/wheelchair-accessible-vehicle', permanent: true },
+      { source: '/vehicles/:slug', destination: '/vehicle-hire/:slug', permanent: true },
+      { source: '/toyota-landcruiser', destination: '/vehicle-hire/toyota-landcruiser', permanent: true },
+      { source: '/toyota-prado', destination: '/vehicle-hire/toyota-prado', permanent: true },
+      { source: '/wheelchair-vehicle', destination: '/vehicle-hire/wheelchair-accessible-vehicle', permanent: true },
+      { source: '/wheelchair-accessible-safari-landcruiser', destination: '/vehicle-hire/wheelchair-accessible-vehicle', permanent: true },
+      { source: '/luxury-roof-top-camping', destination: '/vehicle-hire/luxury-roof-top-camping', permanent: true },
+
+      // ── Consolidated Blog Routes (301 -> /blog) ──
+      { source: '/blog-2', destination: '/blog', permanent: true },
+      { source: '/6-sustainable-travel-tips-2', destination: '/blog/6-sustainable-travel-tips', permanent: true },
+
+      // ── Consolidated Legacy WooCommerce Product Routes ──
+      { source: '/product/toyota-prado', destination: '/vehicle-hire/toyota-prado', permanent: true },
+      { source: '/product/luxury-roof-top-camping', destination: '/vehicle-hire/luxury-roof-top-camping', permanent: true },
+      { source: '/product/6-sustainable-travel-tips', destination: '/blog/6-sustainable-travel-tips', permanent: true },
+      { source: '/product/rwanda-accessible-gorilla-safari', destination: '/tours/gorilla-trekking-experience', permanent: true },
+      { source: '/product/golden-monkey-gorilla-trekking-safari', destination: '/tours/golden-monkey-tracking', permanent: true },
+      { source: '/product/best-of-kenya-tanzania', destination: '/tours/east-africa-grand-accessible-safari', permanent: true },
+      { source: '/product/:slug', destination: '/tours', permanent: true },
     ];
   },
 
@@ -196,4 +169,4 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default withPayload(nextConfig, { devBundleServerPackages: false });
+export default nextConfig;

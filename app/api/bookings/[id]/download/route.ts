@@ -35,14 +35,14 @@ export async function GET(
     
     const chunks: Uint8Array[] = [];
 
-    return new Promise((resolve, reject) => {
+    return new Promise<NextResponse>((resolve, reject) => {
       doc.on('data', (chunk: Uint8Array) => chunks.push(chunk));
       doc.on('end', () => {
         const pdfBuffer = Buffer.concat(chunks);
         
         const headers = new Headers();
         headers.set('Content-Type', 'application/pdf');
-        headers.set('Content-Disposition', `attachment; filename="Booking_Confirmation_${params.id}.pdf"`);
+        headers.set('Content-Disposition', `attachment; filename="Booking_Confirmation_${id}.pdf"`);
         headers.set('Content-Length', pdfBuffer.length.toString());
         headers.set('Cache-Control', 'no-store, no-cache, must-revalidate');
 
@@ -97,7 +97,7 @@ export async function GET(
         .text('Booking ID:', 50, yPosition);
       doc.fontSize(14)
         .fillColor('#b91c1c')
-        .text(params.id, 120, yPosition);
+        .text(id, 120, yPosition);
       
       yPosition += 40;
 
@@ -150,13 +150,13 @@ export async function GET(
       if (isAdmin) {
         // Admin PDF: Link to client's number
         whatsappNumber = extractPhoneNumber(phone);
-        whatsappMessage = `Hi, this is regarding ${name}'s booking (${params.id}) for ${service}`;
+        whatsappMessage = `Hi, this is regarding ${name}'s booking (${id}) for ${service}`;
         whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
         doc.text(phone, whatsappTextX, whatsappTextY); // Show client's number
       } else {
         // Client PDF: Link to admin's number
         whatsappNumber = '+254726485228';
-        whatsappMessage = `Hi, this is ${name} regarding my booking (${params.id}) for ${service}`;
+        whatsappMessage = `Hi, this is ${name} regarding my booking (${id}) for ${service}`;
         whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
         doc.text('+254 726 485 228', whatsappTextX, whatsappTextY); // Show admin's number
       }

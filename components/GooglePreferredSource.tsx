@@ -34,11 +34,9 @@ export function GooglePreferredSource({
   // sits at bottom-right (right-5 bottom-24) and would overlap the
   // banner's action buttons.
   const consent = useConsent();
-  const buttonRef = useRef<HTMLButtonElement>(null);
+  const preferredSourceRef = useRef<PreferredSourceClient | null>(null);
 
   useEffect(() => {
-    let connected = false;
-
     const register = (
       preferredSource: PreferredSourceClient
     ) => {
@@ -46,24 +44,7 @@ export function GooglePreferredSource({
         theme,
         lang,
       });
-
-      const button = buttonRef.current;
-
-      if (!button || connected) {
-        return;
-      }
-
-      connected = true;
-
-      const handleClick = () => {
-        preferredSource.addPreferredSource();
-      };
-
-      button.addEventListener("click", handleClick);
-
-      return () => {
-        button.removeEventListener("click", handleClick);
-      };
+      preferredSourceRef.current = preferredSource;
     };
 
     /*
@@ -77,31 +58,15 @@ export function GooglePreferredSource({
     }
 
     window.PREFERRED_SOURCE.push(register);
-
-    /*
-     * Safety fallback:
-     *
-     * If Google's library loaded before this component mounted,
-     * keep the callback queue available.
-     */
-    const interval = window.setInterval(() => {
-      if (window.PREFERRED_SOURCE) {
-        // Google handles the queue.
-      }
-    }, 500);
-
-    return () => {
-      window.clearInterval(interval);
-    };
   }, [theme, lang]);
 
   if (consent === null) return null;
 
   return (
     <button
-      ref={buttonRef}
       id="google-preferred-source-button"
       type="button"
+      onClick={() => preferredSourceRef.current?.addPreferredSource()}
       aria-label="Add JaeTravel Expeditions as a Preferred Source"
       title="Add JaeTravel Expeditions as a Preferred Source"
       className="

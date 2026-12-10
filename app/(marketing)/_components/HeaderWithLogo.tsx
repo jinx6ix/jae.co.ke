@@ -14,12 +14,10 @@
 
 import Link from "next/link"
 import Image from "next/image"
-import { getBrandUrl } from "@/lib/brand-media"
-
-const BASE = "https://www.jaetravel.co.ke"
+import { getImageUrl } from "@/lib/image-loader"
 
 export async function HeaderWithLogo() {
-  const logoUrl = await getBrandUrl("logo", BASE)
+  const logoUrl = getImageUrl("/logos/logo.jpg")
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-gray-200 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60">

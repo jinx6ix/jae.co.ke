@@ -235,7 +235,9 @@ export default function BookingForm({
               setFormData({
                 name: "",
                 email: "",
+                countryCode: "+1",
                 phone: "",
+                country: "",
                 travelers: "2",
                 date: "",
                 message: "",

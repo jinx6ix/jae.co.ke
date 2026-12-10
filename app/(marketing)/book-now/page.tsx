@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { buildPageMetadata } from "@/lib/page-seo";
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ArrowLeft, Phone, Mail, Clock, MapPin } from 'lucide-react';
@@ -266,22 +267,15 @@ const vehicleHireSchema = {
   ]
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: 'Book Now | Vehicle Rental & Transfers | JaeTravel Expeditions',
   description: 'Book luxury vehicle rentals, airport transfers, and private transportation across East Africa. 24/7 service with professional drivers.',
+  path: "/book-now",
   keywords: 'vehicle rental, airport transfer, private driver, East Africa transport, luxury cars, Nairobi transfers',
-};
+});
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
+        
     export default function BookNowPage() {
   const services = [
     {

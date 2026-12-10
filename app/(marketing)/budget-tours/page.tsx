@@ -3,6 +3,7 @@ import { buildReviewsArraySchema, buildAggregateRatingSchema } from "@/lib/revie
 import { ReviewsSlider } from "@/components/ReviewsSlider"
 import { buildPageMetadata } from "@/lib/page-seo"
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
+import { getLiveReviews } from "@/lib/reviews-live"
 // app/budget-tours/page.tsx
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -319,6 +320,8 @@ const schema = {
 // MAIN PAGE COMPONENT
 // ============================================
 export default async function BudgetToursPage() {
+  const { reviews: allReviews, sourceRatings, overall } = await getLiveReviews()
+
   return (
     <div className="pb-16">
       {/* Structured Data - Now includes real tour cards */}
@@ -784,7 +787,12 @@ export default async function BudgetToursPage() {
       </section>
 
       {/* Real reviews from SafariBookings, TripAdvisor and Google. */}
-      <ReviewsSlider title="Traveller reviews of our budget safaris" />
+      <ReviewsSlider
+        title="Traveller reviews of our budget safaris"
+        reviews={allReviews}
+        sourceRatings={sourceRatings}
+        overall={overall}
+      />
 
     </div>
   );

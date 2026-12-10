@@ -1,6 +1,7 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 // app/birdwatching-safaris-east-africa/page.tsx
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { 
@@ -76,9 +77,12 @@ const fallbackImages = [
   "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?q=80&w=2000",
 ]
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
+  path: "/birdwatching-safaris-east-africa",
+  image: "/og/birdwatching-east-africa-2026.jpg",
+  imageAlt: "Birdwatching Safari East Africa - Flamingos at Lake Nakuru",
   keywords: [
     "birdwatching safaris east africa 2026",
     "birding kenya tanzania uganda 2026",
@@ -91,51 +95,7 @@ export const metadata: Metadata = {
     "Jae Travel birdwatching safaris",
     "rift valley birding safari",
   ],
-  authors: [{ name: "Jae Travel Expeditions" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "/birdwatching-safaris-east-africa",
-    languages: {
-      "en-US": "/en-us/birdwatching-safaris-east-africa",
-      "en-GB": "/en-gb/birdwatching-safaris-east-africa",
-      "en-AU": "/en-au/birdwatching-safaris-east-africa",
-    },
-  },
-  openGraph: {
-    title: "Birdwatching Safaris East Africa 2026 | 1,400+ Species | Jae Travel Expeditions",
-    description: "Premier birdwatching safaris in Kenya, Tanzania & Uganda. Flamingos, shoebills, rollers, and 1,400+ species. Expert guides, photography focused.",
-    images: [{
-      url: "/og/birdwatching-east-africa-2026.jpg",
-      width: 1200,
-      height: 630,
-      alt: "Birdwatching Safari East Africa - Flamingos at Lake Nakuru",
-    }],
-    locale: "en_US",
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Birdwatching Safaris East Africa 2026 | 1,400+ Species",
-    description: "Premier birding in Kenya, Tanzania & Uganda. Flamingos, shoebills, rollers. Book your 2026 safari.",
-    images: ["/twitter/birdwatching-east-africa.jpg"],
-    creator: "@jaetravel",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-}
-
+})
 // JSON-LD Schema
 const jsonLd = {
   "@context": "https://schema.org",
@@ -204,15 +164,6 @@ const jsonLd = {
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function BirdwatchingSafarisPage() {
   return (
     <>
@@ -345,7 +296,7 @@ const jsonLd = {
                 size="lg" 
                 className="text-base px-10 py-6 bg-emerald-600 hover:bg-emerald-700 shadow-lg rounded-full w-full sm:w-auto min-w-[240px]"
               >
-                <Link href="/tours/birdwatching-packages">
+                <Link href="/tours">
                   <Calendar className="mr-3 h-5 w-5" /> 
                   View 2026 Packages
                 </Link>

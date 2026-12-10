@@ -1,6 +1,7 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 // app/cultural-tours/page.tsx
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { 
@@ -79,51 +80,11 @@ const fallbackImages = [
   "https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=2000",
 ]
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
-  keywords: [
-    "cultural tours east africa",
-    "maasai village visit",
-    "stone town zanzibar tour",
-    "kigali city tour rwanda",
-    "carnivore restaurant nairobi",
-    "nyamirambo women's center",
-    "thousand hills distillery",
-    "arusha cultural tour",
-    "east african culture experiences",
-  ],
-  authors: [{ name: "Jae Travel Expeditions" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "/cultural-tours",
-    languages: {
-      "en-US": "/en-us/cultural-tours",
-      "en-GB": "/en-gb/cultural-tours",
-      "en-AU": "/en-au/cultural-tours",
-    },
-  },
-  openGraph: {
-    title: "Cultural & City Tours 2026 | Maasai, Stone Town & Kigali",
-    description: "Immerse yourself in East Africa's rich cultures. Village visits, historic sites, and local traditions.",
-    images: [{
-      url: "/media/safari-guides-with-tourists-in-africa.webp", width: 1024, height: 1024,
-      alt: "Maasai Cultural Experience",
-    }],
-    locale: "en_US",
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Cultural & City Tours 2026 | East Africa Experiences",
-    description: "Immerse yourself in East Africa's rich cultural heritage.",
-    images: ["/twitter/cultural-2026.jpg"],
-    creator: "@jaetravel",
-  },
-}
+  path: "/cultural-tours",
+})
 
 // JSON-LD Schema
 const jsonLd = {
@@ -171,15 +132,7 @@ const jsonLd = {
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
+        
     export default function CulturalToursPage() {
   return (
     <>

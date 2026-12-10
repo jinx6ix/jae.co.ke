@@ -4,6 +4,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
+import { getImageUrl } from "@/lib/image-loader"
 
 type Destination = {
   slug: string
@@ -21,12 +22,12 @@ export default function DestinationCard({ destination }: { destination: Destinat
       className="group relative aspect-[16/10] overflow-hidden rounded-2xl shadow-lg transition-all hover:shadow-xl"
     >
       <Image
-        src={destination.heroImage}
-        alt={`${destination.name} - East Africa safari destination with ${destination.bestFor.join(", ")}`}
+        src={getImageUrl(destination.heroImage)}
+        alt={`${destination.name} — East Africa safari destination with ${destination.bestFor.join(", ")}`}
         fill
         sizes="(max-width: 768px) 100vw, 50vw"
         className="object-cover transition-transform duration-700 group-hover:scale-105"
-        priority
+        loading="lazy"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
       

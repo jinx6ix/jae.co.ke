@@ -1,6 +1,7 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 // app/kenya-circuit-safaris/page.tsx
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { 
@@ -76,53 +77,11 @@ const fallbackImages = [
   "https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=2000",
 ]
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
-  keywords: [
-    "kenya safari circuit",
-    "masai mara migration safari",
-    "amboseli elephant safari",
-    "tsavo red elephants",
-    "lake nakuru flamingos",
-    "samburu special five",
-    "laikipia conservancy",
-    "great migration kenya",
-    "multi-park kenya safari",
-  ],
-  authors: [{ name: "Jae Travel Expeditions" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "/kenya-circuit-safaris",
-    languages: {
-      "en-US": "/en-us/kenya-circuit-safaris",
-      "en-GB": "/en-gb/kenya-circuit-safaris",
-      "en-AU": "/en-au/kenya-circuit-safaris",
-    },
-  },
-  openGraph: {
-    title: "Kenya Circuit Safaris 2026 | Masai Mara, Amboseli & Tsavo",
-    description: "Explore Kenya's legendary safari circuit. Great Migration, Kilimanjaro views, and red elephants. Multi-park safaris.",
-    images: [{
-      url: "/og/kenya-circuit-2026.jpg",
-      width: 1200,
-      height: 630,
-      alt: "Kenya Safari - Masai Mara",
-    }],
-    locale: "en_US",
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Kenya Circuit Safaris 2026 | Masai Mara & Amboseli",
-    description: "Experience Kenya's legendary safari circuit. Multi-park adventures.",
-    images: ["/twitter/kenya-circuit.jpg"],
-    creator: "@jaetravel",
-  },
-}
+  path: "/kenya-circuit-safaris",
+})
 
 // JSON-LD Schema
 const jsonLd = {
@@ -170,15 +129,7 @@ const jsonLd = {
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
+        
     export default function KenyaCircuitSafarisPage() {
   return (
     <>

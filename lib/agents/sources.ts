@@ -70,24 +70,9 @@ export async function extractUrl(rawUrl: string, fetchOpts: RequestInit = {}): P
   return { title, description, text: txt, meta: { words: String(words), url }, ogImage };
 }
 
-/** Extract plain text from a PDF buffer (uses unpdf). */
+/** Extract plain text from a PDF buffer — not available (unpdf removed). */
 export async function extractPdf(buf: Uint8Array): Promise<ExtractedDoc> {
-  const { extractText, getDocumentProxy } = await import('unpdf');
-  const pdf = await getDocumentProxy(new Uint8Array(buf));
-  let text = '';
-  let pages = 0;
-  // unpdf v1 returns { totalPages, text: string|[] } depending on mergePages.
-  // We pin mergePages:true so text is a single string + we get totalPages.
-  const out: any = await extractText(pdf, { mergePages: true });
-  pages = Number(out?.totalPages) || 0;
-  text = typeof out?.text === 'string' ? out.text : Array.isArray(out?.text) ? out.text.join('\n') : '';
-  text = String(text || '')
-    .replace(/\u0000/g, '')
-    .replace(/[ \t]+\n/g, '\n')
-    .replace(/\n{3,}/g, '\n\n')
-    .trim();
-  if (text.length > 50_000) text = text.slice(0, 50_000);
-  return { title: 'PDF document', description: '', text, meta: { pages: String(pages || 0) }, pages: pages || undefined };
+  throw new Error("PDF extraction not available — unpdf dependency removed")
 }
 
 function pick(x?: string | null): string | undefined {

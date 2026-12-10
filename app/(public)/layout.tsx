@@ -1,10 +1,9 @@
 // app/(public)/layout.tsx
 // Root layout for the public research tree (/accessible-tourism-research, ...).
-// Provides <html> and <body> tags required by Next.js, plus shared chrome.
+// Unified with the Editorial East African Safari palette & chrome.
 
 import type React from "react"
-import type { Viewport } from "next"
-import type { Metadata } from "next"
+import type { Viewport, Metadata } from "next"
 import { Playfair_Display, Inter } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import Script from "next/script"
@@ -26,8 +25,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f97316" },
-    { media: "(prefers-color-scheme: dark)", color: "#ea580c" },
+    { media: "(prefers-color-scheme: light)", color: "#faf7f2" },
+    { media: "(prefers-color-scheme: dark)", color: "#1c1917" },
   ],
 }
 
@@ -37,6 +36,7 @@ const playfair = Playfair_Display({
   display: "swap",
   preload: true,
 })
+
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
@@ -47,14 +47,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.jaetravel.co.ke"),
   title: {
-    default: "JaeTravel Expeditions | Accessible Tourism Research",
+    default: "Accessible Tourism Research | JaeTravel Expeditions",
     template: "%s | JaeTravel Expeditions",
   },
   description:
-    "Evidence-based research on wheelchair access in the Kenya safari ecosystem. Verified accessibility data for national parks, lodges, vehicles, and tour operators.",
-  alternates: {
-    canonical: "https://www.jaetravel.co.ke",
-  },
+    "Field-verified research on wheelchair accessibility across Kenya national parks, safari lodges, adapted vehicles, and operators.",
 }
 
 export default async function PublicLayout({
@@ -69,24 +66,17 @@ export default async function PublicLayout({
       suppressHydrationWarning
     >
       <head>
-        <link rel="sitemap" href="/sitemap.xml" />
+        <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
         <link rel="icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
 
         <Script
           id="google-preferred-source"
           strategy="lazyOnload"
           src="https://news.google.com/swg/js/v1/publisher.js"
-          {...{
-            "preferred-sources-control": "manual",
-          }}
+          {...{ "preferred-sources-control": "manual" }}
         />
 
         <Suspense fallback={null}>
@@ -106,10 +96,10 @@ export default async function PublicLayout({
         />
       </head>
 
-      <body className="font-sans antialiased bg-background text-foreground">
+      <body className="font-sans antialiased bg-background text-foreground selection:bg-primary/15 selection:text-foreground">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-primary focus:text-white focus:rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2"
         >
           Skip to main content
         </a>
@@ -117,15 +107,13 @@ export default async function PublicLayout({
         <OrderProvider>
           <Suspense
             fallback={
-              <div className="min-h-screen flex items-center justify-center">
-                <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-orange-500" />
+              <div className="min-h-screen flex items-center justify-center bg-background">
+                <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-primary" />
               </div>
             }
           >
-            <div className="header-wrapper">
-              <Header />
-            </div>
-            <main id="main-content" className="min-h-screen">
+            <Header />
+            <main id="main-content" className="min-h-screen flex justify-center">
               <div className="w-full max-w-7xl">{children}</div>
             </main>
             <Footer sourceRatings={sourceRatings} />

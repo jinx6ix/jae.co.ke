@@ -240,7 +240,7 @@ export default function BookingForm({
             onClick={() => {
               setSubmitted(false)
               setBookingResult(null)
-              setFormData({ name: "", email: "", phone: "", travelers: "2", date: "", message: "" })
+              setFormData({ name: "", email: "", phone: "", country: "", travelers: "2", date: "", message: "" })
             }}
           >
             Book Another Tour

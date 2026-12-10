@@ -1,10 +1,12 @@
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
 import Link from "next/link"
-import { CmsPage } from "@/app/(marketing)/_components/CmsPage"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Terms and Conditions | Jae Travel Expeditions - Transportation & Safari Services Kenya & East Africa",
-  description: "Read the terms and conditions for booking transportation, vehicle hire, airport transfers, and safari tours with Jae Travel Expeditions in Kenya, Tanzania, Rwanda, and Uganda.",
+  description:
+    "Read the terms and conditions for booking transportation, vehicle hire, airport transfers, and safari tours with Jae Travel Expeditions in Kenya, Tanzania, Rwanda, and Uganda.",
+  path: "/terms",
   keywords: [
     "terms and conditions Jae Travel",
     "booking terms Kenya safari",
@@ -13,33 +15,13 @@ export const metadata: Metadata = {
     "safari tour conditions East Africa",
     "car rental agreement Kenya",
   ],
-  alternates: {
-    canonical: "https://www.jaetravel.co.ke/terms",
-    languages: {
-      'en': 'https://www.jaetravel.co.ke/terms',           // Main English/global
-      'en-US': 'https://www.jaetravel.co.ke/terms',       // US
-      'en-GB': 'https://www.jaetravel.co.ke/terms',       // UK (optional)
-      'en-AU': 'https://www.jaetravel.co.ke/terms',       // Australia (optional)
-      'en-CA': 'https://www.jaetravel.co.ke/terms',       // Canada (optional)
-      'x-default': 'https://www.jaetravel.co.ke/terms',   // Fallback
-    },
-  },
-}
+})
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function TermsAndConditionsPage() {
   return (
     <>
-      <CmsPage slug="terms" fallback={
+      
         <div className="container mx-auto px-4 py-16 max-w-4xl">
         {/* Header */}
         <div className="mb-16 text-center">
@@ -183,7 +165,6 @@ export const metadata: Metadata = {
           </Link>
         </div>
       </div>
-      } />
     </>
   )
 }

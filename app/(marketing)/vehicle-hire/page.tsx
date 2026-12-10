@@ -8,8 +8,9 @@
 import { buildReviewsArraySchema, buildAggregateRatingSchema } from "@/lib/reviews-schema"
 import { AnswerSummary } from "@/components/AnswerSummary"
 import { Breadcrumbs } from "@/components/Breadcrumbs"
-import { buildVehicleHireMetadata } from "./faq"
 import { ReviewsSlider } from "@/components/ReviewsSlider"
+import { getLiveReviews } from "@/lib/reviews-live"
+import { buildVehicleHireMetadata } from "./faq"
 import { buildPageMetadata } from "@/lib/page-seo"
 import type { Metadata } from "next"
 import Link from "next/link"
@@ -254,7 +255,9 @@ const faqItems = vehicleHireFAQs
       }]
     };
     
-    export default function VehicleHirePage() {
+    export default async function VehicleHirePage() {
+  const { reviews: allReviews, sourceRatings, overall } = await getLiveReviews()
+
   return (
     <>
       <StructuredData />
@@ -333,7 +336,7 @@ const faqItems = vehicleHireFAQs
               equipped fleet of <strong className="text-foreground">4x4 safari Land Cruisers</strong>{" "}
               and <strong className="text-foreground">pop-up roof tour vans</strong>, and{" "}
               <Link
-                href="/wheelchair-vehicle"
+                href="/vehicle-hire/wheelchair-accessible-vehicle"
                 className="text-primary underline-offset-4 hover:underline"
               >
                 wheelchair-accessible safari vehicles
@@ -361,7 +364,7 @@ const faqItems = vehicleHireFAQs
               $120/day), or our budget-friendly{" "}
               <strong className="text-foreground">Toyota Hiace Safari Van</strong> (from $80/day), or our{" "}
               <Link
-                href="/wheelchair-vehicle"
+                href="/vehicle-hire/wheelchair-accessible-vehicle"
                 className="text-primary underline-offset-4 hover:underline"
               >
                 wheelchair accessible van
@@ -616,7 +619,12 @@ const faqItems = vehicleHireFAQs
 
       {/* Real reviews from SafariBookings, TripAdvisor and Google —
           rendered server-side with no third-party JavaScript. */}
-      <ReviewsSlider title="Traveller reviews of our safari vehicles" />
+      <ReviewsSlider
+        title="Traveller reviews of our safari vehicles"
+        reviews={allReviews}
+        sourceRatings={sourceRatings}
+        overall={overall}
+      />
     </>
   )
 }

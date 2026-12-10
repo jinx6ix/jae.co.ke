@@ -1,9 +1,9 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 // app/gorilla-trekking-tours/page.tsx
 import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { CmsPage } from "@/app/(marketing)/_components/CmsPage";
 import { 
   Calendar, Star, Shield, Award, Zap, Mountain, Camera, Info, 
   CheckCircle, Heart, Compass, Sunrise, Sunset, Leaf, Footprints, 
@@ -46,50 +46,25 @@ const fallbackImages = [
   "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?q=80&w=2000",
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
+  path: "/gorilla-trekking-tours",
+  image: "/media/gorilla-trekking-difficulty-1200x630.webp",
+  imageAlt: "Mountain Gorilla Trekking in Uganda",
   keywords: [
-    "gorilla trekking tours 2026", "mountain gorilla safari Uganda Rwanda", 
-    "Bwindi gorilla trek permit 2026", "Volcanoes National Park gorilla Rwanda 2026",
-    "gorilla trekking prices 2026", "best time gorilla trekking dry season",
-    "gorilla habituation experience Uganda", "gorilla permit booking 2026",
-    "Jae Travel gorilla safaris", "east africa gorilla trekking"
+    "gorilla trekking tours 2026",
+    "mountain gorilla safari Uganda Rwanda",
+    "Bwindi gorilla trek permit 2026",
+    "Volcanoes National Park gorilla Rwanda 2026",
+    "gorilla trekking prices 2026",
+    "best time gorilla trekking dry season",
+    "gorilla habituation experience Uganda",
+    "gorilla permit booking 2026",
+    "Jae Travel gorilla safaris",
+    "east africa gorilla trekking",
   ],
-  authors: [{ name: "Jae Travel Expeditions" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "https://www.jaetravel.co.ke/gorilla-trekking-tours",
-    languages: {
-      "en-US": "/en-us/gorilla-trekking-tours",
-      "en-GB": "/en-gb/gorilla-trekking-tours",
-      "en-AU": "/en-au/gorilla-trekking-tours",
-    },
-  },
-  openGraph: {
-    title: "Gorilla Trekking Tours 2026 | Rwanda & Uganda | Jae Travel Expeditions",
-    description: "Trek endangered mountain gorillas in Rwanda's Volcanoes NP & Uganda's Bwindi. Guaranteed permits, expert trackers. Kenya-based operator since 2015.",
-    images: [{ url: "/media/gorilla-trekking-difficulty-1200x630.webp", width: 1200, height: 630, alt: "Mountain Gorilla Trekking in Uganda" }],
-    locale: "en_US",
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Gorilla Trekking Tours & Safaris 2026 | Rwanda & Uganda",
-    description: "Trek endangered mountain gorillas. Guaranteed permits. Book your 2026 adventure.",
-    images: ["/twitter/gorilla-trekking.jpg"],
-    creator: "@jaetravel",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
-  },
-};
-
+})
 // ==================== OPTIMIZED SCHEMA ====================
 const jsonLd = {
   "@context": "https://schema.org",
@@ -202,15 +177,6 @@ const jsonLd = {
 };
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function GorillaTrekkingToursPage() {
   return (
     <>
@@ -226,7 +192,7 @@ const jsonLd = {
       />
       {/* Optimized JSON-LD */}
       <JsonLd id="gorilla-trekking-schema" data={jsonLd} />
-      <CmsPage slug="gorilla-trekking-tours" fallback={<>
+      <>
 
 
       <div className="min-h-screen bg-white">
@@ -567,7 +533,7 @@ const jsonLd = {
           </section>
         </div>
       </div>
-      </>} />
+      </>
     </>
   )
 }

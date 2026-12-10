@@ -22,15 +22,14 @@ import { useEffect, useState } from 'react'
 import { getConsent, type ConsentSelection } from './consent'
 
 export function useConsent(): ConsentSelection | null {
-  // On the server, localStorage doesn't exist — report "no consent
-  // yet" so the first client render shows the banner, then the
-  // hydration pass decides whether to hide it.
-  const [consent, setConsent] = useState<ConsentSelection | null>(() =>
-    typeof window === 'undefined' ? null : getConsent(),
-  )
+  // Start with `null` on both the server and the initial client
+  // hydration render so SSR HTML and hydrated markup match; read
+  // localStorage inside useEffect right after mount.
+  const [consent, setConsent] = useState<ConsentSelection | null>(null)
 
   useEffect(() => {
     const sync = () => setConsent(getConsent())
+    sync()
     window.addEventListener('consentchange', sync)
     window.addEventListener('storage', sync)
     return () => {

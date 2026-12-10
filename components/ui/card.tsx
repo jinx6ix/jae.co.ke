@@ -7,7 +7,10 @@ function Card({ className, ...props }: React.ComponentProps<'div'>) {
     <div
       data-slot="card"
       className={cn(
-        'bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm',
+        // Human card: paper-on-stone feel. Directional shadow pulls down-right
+        // (gravity), asymmetric border heavier at the base, warm tinted border
+        // instead of neutral gray. Hover lifts + deepens the shadow.
+        "relative bg-card text-card-foreground overflow-hidden rounded-xl border border-t-border/50 border-r-border/60 border-b-[2px] border-b-border/90 shadow-lg [shadow:0_12px_28px_-10px_rgba(28,25,23,0.07)] py-6 flex flex-col gap-6",
         className,
       )}
       {...props}
@@ -20,7 +23,7 @@ function CardHeader({ className, ...props }: React.ComponentProps<'div'>) {
     <div
       data-slot="card-header"
       className={cn(
-        '@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6',
+        '@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-0 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6',
         className,
       )}
       {...props}

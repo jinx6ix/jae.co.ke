@@ -237,5 +237,129 @@ export function buildWebsiteNode() {
 }
 
 /** Reference the canonical Organization (never re-declare the type). */
-/** Reference the canonical WebSite (never re-declare the type). */
 export const WEBSITE_REF = { "@id": WEBSITE_ID }
+
+export interface SchemaBreadcrumbItem {
+  name: string
+  url: string
+}
+
+export interface SchemaFaqItem {
+  question: string
+  answer: string
+}
+
+export interface BuildSchemaGraphOptions {
+  path: string
+  pageType?: "WebPage" | "CollectionPage" | "AboutPage" | "ContactPage" | "Blog" | "ItemPage"
+  title: string
+  description: string
+  image?: string
+  datePublished?: string
+  dateModified?: string
+  breadcrumbs?: SchemaBreadcrumbItem[]
+  faqs?: SchemaFaqItem[]
+  speakableSelectors?: string[]
+  extraNodes?: Record<string, unknown>[]
+  includeOrgAndWebsite?: boolean
+  reviews?: {
+    rating: number
+    reviewCount: number
+    samples: { author: string; date: string; body: string; rating: number }[]
+  }
+}
+
+/**
+ * Build a unified JSON-LD @graph for a public page with stable @ids and zero
+ * duplicate Organization / WebSite / BreadcrumbList / FAQPage nodes.
+ */
+export function buildSchemaGraph(opts: BuildSchemaGraphOptions) {
+  const cleanPath = opts.path === "/" ? "" : opts.path.startsWith("/") ? opts.path : `/${opts.path}`
+  const pageUrl = `${BASE}${cleanPath}` || BASE
+  const breadcrumbId = `${pageUrl}#breadcrumb`
+  const imageId = `${pageUrl}#primaryimage`
+
+  const graph: Record<string, unknown>[] = []
+
+  if (opts.includeOrgAndWebsite) {
+    graph.push(
+      buildOrganizationNode(`${BASE}/logos/logo.jpg`, `${BASE}/api/og`, opts.reviews),
+      buildWebsiteNode(),
+    )
+  }
+
+  if (opts.image) {
+    graph.push({
+      "@type": "ImageObject",
+      "@id": imageId,
+      url: opts.image.startsWith("http") ? opts.image : `${BASE}${opts.image.startsWith("/") ? opts.image : `/${opts.image}`}`,
+      width: 1200,
+      height: 630,
+      caption: opts.title,
+    })
+  }
+
+  const crumbList = opts.breadcrumbs && opts.breadcrumbs.length > 0
+    ? [
+        { name: "Home", url: BASE },
+        ...opts.breadcrumbs.map((b) => ({
+          name: b.name,
+          url: b.url.startsWith("http") ? b.url : `${BASE}${b.url.startsWith("/") ? b.url : `/${b.url}`}`,
+        })),
+      ]
+    : [{ name: "Home", url: BASE }]
+
+  graph.push({
+    "@type": "BreadcrumbList",
+    "@id": breadcrumbId,
+    itemListElement: crumbList.map((item, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: item.name,
+      item: item.url,
+    })),
+  })
+
+  graph.push({
+    "@type": opts.pageType ?? "WebPage",
+    "@id": `${pageUrl}#webpage`,
+    url: pageUrl,
+    name: opts.title,
+    description: opts.description,
+    inLanguage: "en",
+    isPartOf: WEBSITE_REF,
+    about: ORGANIZATION_REF,
+    breadcrumb: { "@id": breadcrumbId },
+    ...(opts.image ? { primaryImageOfPage: { "@id": imageId } } : {}),
+    datePublished: opts.datePublished ?? "2024-01-15",
+    dateModified: opts.dateModified ?? "2026-12-09",
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: opts.speakableSelectors ?? ["h1", "#answer-summary", ".answer-summary-text"],
+    },
+  })
+
+  if (opts.faqs && opts.faqs.length > 0) {
+    graph.push({
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      mainEntity: opts.faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.answer,
+        },
+      })),
+    })
+  }
+
+  if (opts.extraNodes?.length) {
+    graph.push(...opts.extraNodes)
+  }
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": graph,
+  }
+}

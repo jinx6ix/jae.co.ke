@@ -4,12 +4,12 @@ import { buildReviewsArraySchema, buildAggregateRatingSchema } from "@/lib/revie
 import { buildPageMetadata } from "@/lib/page-seo"
 import { ReviewsSlider } from "@/components/ReviewsSlider"
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
+import { getLiveReviews } from "@/lib/reviews-live"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import Image from "next/image"
 import Link from "next/link"
 import { destinations, getDestinationBySlug } from "@/lib/destinations-data"
-import { getCmsDestinationBySlug } from "@/lib/cms-destinations"
 import { toursByCountry } from "@/lib/tours-data"
 import { TourCard } from "@/components/tour-card"
 import { Button } from "@/components/ui/button"
@@ -30,40 +30,8 @@ interface DestinationPageProps {
 // highlights, bestFor, wildlife, meta) wins; everything else still
 // hydrates from the static record.
 async function loadDestination(slug: string) {
-  const cms = await getCmsDestinationBySlug(slug)
   const staticDest = getDestinationBySlug(slug)
-  if (cms) {
-    const synth = {
-      ...(staticDest ?? {
-        name: cms.title || slug,
-        slug,
-        country: cms.country || cms.title || slug,
-        description: '',
-        longDescription: '',
-        highlights: [] as string[],
-        bestTimeToVisit: '',
-        metaTitle: '',
-        metaDescription: '',
-        keywords: [] as string[],
-        heroImage: '',
-        bestFor: [] as string[],
-        popularTours: 0,
-        wildlifeHighlights: '',
-      }),
-      name: cms.title || staticDest?.name || slug,
-      description: cms.description || staticDest?.description || '',
-      longDescription: (staticDest as any)?.longDescription || '',
-      wildlifeHighlights: cms.wildlifeHighlights || staticDest?.wildlifeHighlights || '',
-      highlights: cms.highlights?.map((h: any) => h.text).filter(Boolean) || staticDest?.highlights || [],
-      bestFor: cms.bestFor?.map((b: any) => b.text).filter(Boolean) || staticDest?.bestFor || [],
-      bestTimeToVisit: cms.bestTimeToVisit || staticDest?.bestTimeToVisit || '',
-      metaTitle: cms.meta?.title || staticDest?.metaTitle || `${slug} Safari`,
-      metaDescription: cms.meta?.description || staticDest?.metaDescription || '',
-      keywords: cms.keywords?.map((k: any) => k.text).filter(Boolean) || staticDest?.keywords || [],
-      popularTours: cms.popularTours ?? staticDest?.popularTours ?? 0,
-    }
-    return synth
-  }
+  if (!staticDest) return null
   return staticDest
 }
 
@@ -337,6 +305,8 @@ export default async function DestinationPage({ params }: DestinationPageProps) 
 
   const countryTours = toursByCountry[destination.name as keyof typeof toursByCountry] || []
 
+  const { reviews: allReviews, sourceRatings, overall } = await getLiveReviews()
+
   return (
     <>
       <AllPageSEOSchema type="destination" data={destination} slug={country} />
@@ -597,7 +567,12 @@ export default async function DestinationPage({ params }: DestinationPageProps) 
       </div>
 
       {/* Real reviews from SafariBookings, TripAdvisor and Google. */}
-      <ReviewsSlider title="Traveller reviews of our safaris" />
+      <ReviewsSlider
+        title="Traveller reviews of our safaris"
+        reviews={allReviews}
+        sourceRatings={sourceRatings}
+        overall={overall}
+      />
 
     </>
   )

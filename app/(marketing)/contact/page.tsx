@@ -1,13 +1,16 @@
 // app/contact/page.tsx
 import { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
 import ContactPageClient from "./ContactPageClient";
 import JsonLd from "@/components/JsonLd";
-import { CmsPage } from "@/app/(marketing)/_components/CmsPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Contact Us | East Africa Accessible Safari Experts",
   description:
     "Contact East Africa's leading wheelchair-accessible safari operator. Book Kenya, Tanzania, Rwanda & Uganda safaris via WhatsApp, email or phone.",
+  path: "/contact",
+  image: "/contact-hero.jpg",
+  imageAlt: "Jae Travel Expeditions - Contact Us for Accessible Safaris",
   keywords: [
     "contact Jae Travel",
     "accessible safari Kenya",
@@ -16,31 +19,7 @@ export const metadata: Metadata = {
     "Rwanda gorilla trekking contact",
     "Tanzania safari inquiry",
   ],
-  openGraph: {
-    title: "Contact Jae Travel Expeditions - Accessible Safaris East Africa",
-    description:
-      "Ready for your dream safari? Our team responds within 24 hours. Specializing in wheelchair-accessible tours across Kenya, Tanzania, Rwanda & Uganda.",
-    images: [
-      {
-        url: "https://www.jaetravel.co.ke/contact-hero.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Jae Travel Expeditions - Contact Us for Accessible Safaris",
-      },
-    ],
-  },
-  alternates: {
-    canonical: "https://www.jaetravel.co.ke/contact",
-    languages: {
-      'en': 'https://www.jaetravel.co.ke/contact',
-      'en-US': 'https://www.jaetravel.co.ke/contact',
-      'en-GB': 'https://www.jaetravel.co.ke/contact',
-      'en-AU': 'https://www.jaetravel.co.ke/contact',
-      'en-CA': 'https://www.jaetravel.co.ke/contact',
-      'x-default': 'https://www.jaetravel.co.ke/contact',
-    },
-  },
-};
+});
 
 const contactPageSchema = {
   "@context": "https://schema.org",
@@ -70,20 +49,11 @@ const contactPageSchema = {
 };
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function ContactPage() {
   return (
     <>
       <JsonLd data={contactPageSchema} />
-      <CmsPage slug="contact" fallback={<ContactPageClient />} />
+      <ContactPageClient />
     </>
   );
 }

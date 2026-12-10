@@ -20,12 +20,9 @@ interface TableOfContentsProps {
 export function TableOfContents({ items, className = "" }: TableOfContentsProps) {
   const [activeId, setActiveId] = useState<string>('')
 
-  // Don't render if fewer than 4 items
-  if (!items || items.length < 4) {
-    return null
-  }
-
   useEffect(() => {
+    if (!items || items.length < 4) return
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -46,6 +43,10 @@ export function TableOfContents({ items, className = "" }: TableOfContentsProps)
 
     return () => observer.disconnect()
   }, [items])
+
+  if (!items || items.length < 4) {
+    return null
+  }
 
   return (
     <nav

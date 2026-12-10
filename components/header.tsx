@@ -1,349 +1,321 @@
 "use client"
-import { LanguageSwitcher } from "@/components/LanguageSwitcher"
-import { FileText } from "lucide-react"
 
 import Link from "next/link"
 import Image from "next/image"
 import { useState } from "react"
+import { usePathname } from "next/navigation"
 import { Button } from "@/components/ui/button"
-import { Menu, X, ChevronDown, Globe, Phone } from "lucide-react"
-import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu"
+import { Menu, X, ChevronDown, Compass, Phone } from "lucide-react"
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu"
+import { getImageUrl } from "@/lib/image-loader"
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [toursOpen, setToursOpen] = useState(false)
   const [destinationsOpen, setDestinationsOpen] = useState(false)
   const [blogOpen, setBlogOpen] = useState(false)
+  const pathname = usePathname()
+
+  const isActive = (href: string) =>
+    href === "/" ? pathname === "/" : pathname?.startsWith(href)
+
+  const linkClass = (href: string) =>
+    `px-2.5 xl:px-3 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap ${
+      isActive(href)
+        ? "text-primary bg-secondary/70"
+        : "text-foreground/80 hover:text-primary hover:bg-secondary/40"
+    }`
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-gray-200 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60">
+    <header className="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/85">
       <div className="container mx-auto flex h-16 md:h-20 items-center justify-between px-4 md:px-6 lg:px-8 max-w-7xl">
-        
-        {/* Logo - Left */}
-        <Link href="/" className="flex items-center gap-2 md:gap-3 group flex-shrink-0">
-          <div className="relative h-10 w-10 md:h-12 md:w-12 overflow-hidden rounded-full bg-amber-100 flex items-center justify-center group-hover:bg-amber-200 transition-colors">
-            <Image 
-              src="/logo.png" 
-              alt="JaeTravel Expeditions" 
-              width={48} 
-              height={48} 
-              className="object-contain"
+        {/* Wordmark & Crest */}
+        <Link href="/" className="flex items-center gap-3 group flex-shrink-0">
+          <div className="relative h-10 w-10 md:h-11 md:w-11 overflow-hidden rounded-lg border border-border bg-secondary flex items-center justify-center">
+            <Image
+              src={getImageUrl("/logos/logo.jpg")}
+              alt="JaeTravel Expeditions crest"
+              width={44}
+              height={44}
+              className="object-cover"
+              loading="eager"
             />
           </div>
-          <div className="flex flex-col leading-tight">
-            <span className="text-base md:text-xl font-bold text-gray-900">
+          <div className="flex flex-col leading-none">
+            <span className="font-serif text-lg md:text-xl font-bold tracking-tight text-foreground group-hover:text-primary transition-colors">
               JaeTravel
             </span>
-            <span className="text-[10px] md:text-xs font-medium text-amber-600 tracking-wider">
-              EXPEDITIONS
+            <span className="mt-0.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+              Expeditions · Nairobi
             </span>
           </div>
         </Link>
 
-        {/* Desktop Navigation - Visible from lg breakpoint */}
-        <nav className="hidden lg:flex flex-1 items-center justify-center gap-1 xl:gap-2">
-          <Link href="/" className="px-2 xl:px-3 py-2 text-sm font-medium text-gray-700 hover:text-amber-600 rounded-md transition-colors whitespace-nowrap">
+        {/* Single Primary Navigation Landmark */}
+        <nav aria-label="Primary" className="hidden lg:flex flex-1 items-center justify-center gap-0.5 xl:gap-1">
+          <Link href="/" className={linkClass("/")}>
             Home
           </Link>
-          
+
           <DropdownMenu>
-            <DropdownMenuTrigger className="flex items-center gap-1 px-2 xl:px-3 py-2 text-sm font-medium text-gray-700 hover:text-amber-600 rounded-md transition-colors whitespace-nowrap">
-              Tours <ChevronDown className="h-4 w-4" />
+            <DropdownMenuTrigger
+              className={`flex items-center gap-1 ${linkClass("/tours")}`}
+            >
+              Safaris <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
             </DropdownMenuTrigger>
-            <DropdownMenuContent className="w-48">
+            <DropdownMenuContent className="w-56 border-border bg-card">
               <DropdownMenuItem asChild>
-                <Link href="/tours">All Tours</Link>
+                <Link href="/tours">All Safari Packages</Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link href="/budget-tours">Budget Tours</Link>
+                <Link href="/disability-tours">Wheelchair Accessible Safaris</Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link href="/disability-tours">Disability Tours</Link>
+                <Link href="/budget-tours">Budget &amp; Shared Safaris</Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link href="/vehicle-hire">Vehicle Hire</Link>
+                <Link href="/vehicle-hire">4x4 Safari Vehicle Hire</Link>
+              </DropdownMenuItem>
+              <DropdownMenuItem asChild>
+                <Link href="/accessible-tourism-research">Accessibility Research</Link>
               </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>
 
           <DropdownMenu>
-            <DropdownMenuTrigger className="flex items-center gap-1 px-2 xl:px-3 py-2 text-sm font-medium text-gray-700 hover:text-amber-600 rounded-md transition-colors whitespace-nowrap">
-              Destinations <ChevronDown className="h-4 w-4" />
+            <DropdownMenuTrigger
+              className={`flex items-center gap-1 ${linkClass("/destinations")}`}
+            >
+              Destinations <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
             </DropdownMenuTrigger>
-            <DropdownMenuContent className="w-48">
+            <DropdownMenuContent className="w-52 border-border bg-card">
               <DropdownMenuItem asChild>
-                <Link href="/destinations/kenya">🇰🇪 Kenya</Link>
+                <Link href="/destinations">All East Africa</Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link href="/destinations/tanzania">🇹🇿 Tanzania</Link>
+                <Link href="/destinations/kenya">Kenya Safaris</Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link href="/destinations/rwanda">🇷🇼 Rwanda</Link>
+                <Link href="/destinations/tanzania">Tanzania &amp; Serengeti</Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link href="/destinations/uganda">🇺🇬 Uganda</Link>
+                <Link href="/destinations/rwanda">Rwanda Gorilla Trekking</Link>
+              </DropdownMenuItem>
+              <DropdownMenuItem asChild>
+                <Link href="/destinations/uganda">Uganda Primate &amp; Nile</Link>
               </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>
 
-          <Link href="/about" className="px-2 xl:px-3 py-2 text-sm font-medium text-gray-700 hover:text-amber-600 rounded-md transition-colors whitespace-nowrap">
-            About
+          <Link href="/vehicle-hire" className={linkClass("/vehicle-hire")}>
+            Fleet
           </Link>
 
           <DropdownMenu>
-            <DropdownMenuTrigger className="flex items-center gap-1 px-2 xl:px-3 py-2 text-sm font-medium text-gray-700 hover:text-amber-600 rounded-md transition-colors whitespace-nowrap">
-              Blog <ChevronDown className="h-4 w-4" />
+            <DropdownMenuTrigger
+              className={`flex items-center gap-1 ${linkClass("/blog")}`}
+            >
+              Journal <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
             </DropdownMenuTrigger>
-            <DropdownMenuContent className="w-48">
+            <DropdownMenuContent className="w-52 border-border bg-card">
               <DropdownMenuItem asChild>
-                <Link href="/blog">Blog Posts</Link>
+                <Link href="/blog">Field Notes &amp; Guides</Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link href="/blog/blog-gallery">Photo & Video Gallery</Link>
+                <Link href="/blog/blog-gallery">Photo &amp; Video Gallery</Link>
               </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>
 
-          <Link href="/contact" className="px-2 xl:px-3 py-2 text-sm font-medium text-gray-700 hover:text-amber-600 rounded-md transition-colors whitespace-nowrap">
+          <Link href="/about" className={linkClass("/about")}>
+            About
+          </Link>
+          <Link href="/contact" className={linkClass("/contact")}>
             Contact
           </Link>
         </nav>
 
-        {/* Desktop Right Section - Visible from lg breakpoint */}
-        <div className="hidden lg:flex items-center justify-end gap-2 xl:gap-4 flex-shrink-0 min-w-[200px] xl:min-w-[240px]">
-          {/* Build My Safari Button */}
-          <Link
-            href="/itinerary-builder"
-            className="flex items-center gap-2 rounded-full bg-orange-500 px-4 py-2 text-sm font-semibold text-white shadow-sm ring-1 ring-black/5 transition hover:bg-orange-600 whitespace-nowrap"
+        {/* Desktop Actions */}
+        <div className="hidden lg:flex items-center justify-end gap-3 flex-shrink-0">
+          <a
+            href="tel:+254726485228"
+            className="hidden xl:inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-primary transition-colors whitespace-nowrap"
           >
-            <FileText className="h-4 w-4" />
-            Build my safari
-          </Link>
-
-          {/* Language Selector */}
-          <DropdownMenu>
-            <DropdownMenuTrigger className="flex items-center gap-1 px-2 xl:px-3 py-2 text-sm font-medium text-gray-700 hover:text-amber-600 rounded-md transition-colors border border-gray-200">
-              <Globe className="h-4 w-4" />
-              <span className="hidden xl:inline">EN</span>
-              <ChevronDown className="h-4 w-4" />
-            </DropdownMenuTrigger>
-            <DropdownMenuContent align="end">
-              <DropdownMenuItem className="gap-2">
-                <span>🇺🇸</span> English
-              </DropdownMenuItem>
-              <DropdownMenuItem className="gap-2">
-                <span>🇫🇷</span> Français
-              </DropdownMenuItem>
-              <DropdownMenuItem className="gap-2">
-                <span>🇪🇸</span> Español
-              </DropdownMenuItem>
-            </DropdownMenuContent>
-          </DropdownMenu>
-
-          {/* WhatsApp Button */}
-          <Button asChild size="sm" className="bg-[#25D366] hover:bg-[#20BA5A] text-white font-medium px-3 xl:px-4 py-2 rounded-full text-xs xl:text-sm whitespace-nowrap">
-            <a href="https://wa.me/+254726485228" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 xl:gap-2">
-              <Phone className="h-3 w-3 xl:h-4 xl:w-4" />
-              <span className="hidden xl:inline">WhatsApp</span>
-              <span className="xl:hidden">Chat</span>
-            </a>
-          </Button>
-
-          {/* Phone Number */}
-          <a href="tel:+254726485228" className="text-sm font-medium text-gray-700 hover:text-amber-600 transition-colors whitespace-nowrap">
+            <Phone className="h-3.5 w-3.5" aria-hidden="true" />
             +254 726 485 228
           </a>
+
+          <Link
+            href="/itinerary-builder"
+            className="tactile-btn inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground whitespace-nowrap"
+          >
+            <Compass className="h-4 w-4" aria-hidden="true" />
+            Plan a Safari
+          </Link>
+
+          <Button
+            asChild
+            size="sm"
+            variant="outline"
+            className="border-accent/40 text-accent hover:bg-accent hover:text-accent-foreground rounded-md text-xs font-semibold whitespace-nowrap"
+          >
+            <a
+              href="https://wa.me/254726485228"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp
+            </a>
+          </Button>
         </div>
 
-        {/* Mobile Menu Button - Hidden from lg upwards */}
-        <button 
-          className="lg:hidden flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition-colors" 
-          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          aria-label="Toggle menu"
+        {/* Mobile Menu Trigger */}
+        <button
+          type="button"
+          className="lg:hidden flex items-center justify-center w-10 h-10 rounded-md border border-border bg-card text-foreground hover:bg-secondary transition-colors"
+          onClick={() => setMobileMenuOpen((prev) => !prev)}
+          aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={mobileMenuOpen}
         >
-          {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          {mobileMenuOpen ? <X className="h-5 w-5" aria-hidden="true" /> : <Menu className="h-5 w-5" aria-hidden="true" />}
         </button>
       </div>
 
-      {/* Mobile Navigation - Only shown when menu is open and screen is below lg */}
+      {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-t border-gray-200 bg-white">
-          <div className="container mx-auto px-4 py-4 max-w-7xl">
-            <nav className="flex flex-col gap-3">
-              {/* Main Links */}
-              <Link
-                href="/"
-                className="text-base font-medium text-gray-900 hover:text-amber-600 py-2 border-b border-gray-100"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                Home
-              </Link>
+        <div className="lg:hidden border-t border-border bg-background">
+          <div className="container mx-auto px-4 py-5 max-w-7xl flex flex-col gap-2">
+            <Link
+              href="/"
+              className="text-base font-medium text-foreground hover:text-primary py-2 border-b border-border/60"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Home
+            </Link>
 
+            <div className="border-b border-border/60">
+              <button
+                type="button"
+                onClick={() => setToursOpen((prev) => !prev)}
+                aria-expanded={toursOpen}
+                className="flex items-center justify-between w-full text-base font-medium text-foreground hover:text-primary py-2"
+              >
+                <span>Safaris &amp; Fleet</span>
+                <ChevronDown className={`h-4 w-4 transition-transform ${toursOpen ? "rotate-180" : ""}`} aria-hidden="true" />
+              </button>
+              {toursOpen && (
+                <div className="pl-4 pb-3 space-y-2">
+                  <Link href="/tours" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    All Safari Packages
+                  </Link>
+                  <Link href="/disability-tours" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Wheelchair Accessible Safaris
+                  </Link>
+                  <Link href="/budget-tours" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Budget &amp; Shared Safaris
+                  </Link>
+                  <Link href="/vehicle-hire" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    4x4 Safari Vehicle Hire
+                  </Link>
+                  <Link href="/accessible-tourism-research" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Accessibility Research
+                  </Link>
+                </div>
+              )}
+            </div>
+
+            <div className="border-b border-border/60">
+              <button
+                type="button"
+                onClick={() => setDestinationsOpen((prev) => !prev)}
+                aria-expanded={destinationsOpen}
+                className="flex items-center justify-between w-full text-base font-medium text-foreground hover:text-primary py-2"
+              >
+                <span>Destinations</span>
+                <ChevronDown className={`h-4 w-4 transition-transform ${destinationsOpen ? "rotate-180" : ""}`} aria-hidden="true" />
+              </button>
+              {destinationsOpen && (
+                <div className="pl-4 pb-3 space-y-2">
+                  <Link href="/destinations" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    All East Africa
+                  </Link>
+                  <Link href="/destinations/kenya" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Kenya Safaris
+                  </Link>
+                  <Link href="/destinations/tanzania" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Tanzania &amp; Serengeti
+                  </Link>
+                  <Link href="/destinations/rwanda" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Rwanda Gorilla Trekking
+                  </Link>
+                  <Link href="/destinations/uganda" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Uganda Primate &amp; Nile
+                  </Link>
+                </div>
+              )}
+            </div>
+
+            <div className="border-b border-border/60">
+              <button
+                type="button"
+                onClick={() => setBlogOpen((prev) => !prev)}
+                aria-expanded={blogOpen}
+                className="flex items-center justify-between w-full text-base font-medium text-foreground hover:text-primary py-2"
+              >
+                <span>Journal</span>
+                <ChevronDown className={`h-4 w-4 transition-transform ${blogOpen ? "rotate-180" : ""}`} aria-hidden="true" />
+              </button>
+              {blogOpen && (
+                <div className="pl-4 pb-3 space-y-2">
+                  <Link href="/blog" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Field Notes &amp; Guides
+                  </Link>
+                  <Link href="/blog/blog-gallery" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Photo &amp; Video Gallery
+                  </Link>
+                </div>
+              )}
+            </div>
+
+            <Link
+              href="/about"
+              className="text-base font-medium text-foreground hover:text-primary py-2 border-b border-border/60"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              About Us
+            </Link>
+            <Link
+              href="/contact"
+              className="text-base font-medium text-foreground hover:text-primary py-2 border-b border-border/60"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Contact
+            </Link>
+
+            <div className="pt-3 flex flex-col gap-2.5">
               <Link
                 href="/itinerary-builder"
-                className="flex items-center gap-2 text-base font-medium text-orange-600 hover:text-orange-700 py-2 border-b border-gray-100"
                 onClick={() => setMobileMenuOpen(false)}
+                className="tactile-btn flex items-center justify-center gap-2 rounded-md bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground"
               >
-                <FileText className="h-5 w-5" />
-                Build my safari
+                <Compass className="h-4 w-4" aria-hidden="true" />
+                Plan a Custom Safari
               </Link>
-
-              {/* Tours Section */}
-              <div className="border-b border-gray-100">
-                <button 
-                  onClick={() => setToursOpen(!toursOpen)}
-                  className="flex items-center justify-between w-full text-base font-medium text-gray-900 hover:text-amber-600 py-2"
-                >
-                  <span>Tours</span>
-                  <ChevronDown className={`h-5 w-5 transition-transform ${toursOpen ? 'rotate-180' : ''}`} />
-                </button>
-                {toursOpen && (
-                  <div className="pl-4 pb-2 space-y-2">
-                    <Link 
-                      href="/tours" 
-                      className="block text-sm text-gray-600 hover:text-amber-600 py-1"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      All Tours
-                    </Link>
-                    <Link 
-                      href="/budget-tours" 
-                      className="block text-sm text-gray-600 hover:text-amber-600 py-1"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      Budget Tours
-                    </Link>
-                    <Link 
-                      href="/disability-tours" 
-                      className="block text-sm text-gray-600 hover:text-amber-600 py-1"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      Disability Tours
-                    </Link>
-                    <Link 
-                      href="/vehicle-hire" 
-                      className="block text-sm text-gray-600 hover:text-amber-600 py-1"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      Vehicle Hire
-                    </Link>
-                  </div>
-                )}
-              </div>
-
-              {/* Destinations Section */}
-              <div className="border-b border-gray-100">
-                <button 
-                  onClick={() => setDestinationsOpen(!destinationsOpen)}
-                  className="flex items-center justify-between w-full text-base font-medium text-gray-900 hover:text-amber-600 py-2"
-                >
-                  <span>Destinations</span>
-                  <ChevronDown className={`h-5 w-5 transition-transform ${destinationsOpen ? 'rotate-180' : ''}`} />
-                </button>
-                {destinationsOpen && (
-                  <div className="pl-4 pb-2 space-y-2">
-                    <Link 
-                      href="/destinations/kenya" 
-                      className="block text-sm text-gray-600 hover:text-amber-600 py-1"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      🇰🇪 Kenya
-                    </Link>
-                    <Link 
-                      href="/destinations/tanzania" 
-                      className="block text-sm text-gray-600 hover:text-amber-600 py-1"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      🇹🇿 Tanzania
-                    </Link>
-                    <Link 
-                      href="/destinations/rwanda" 
-                      className="block text-sm text-gray-600 hover:text-amber-600 py-1"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      🇷🇼 Rwanda
-                    </Link>
-                    <Link 
-                      href="/destinations/uganda" 
-                      className="block text-sm text-gray-600 hover:text-amber-600 py-1"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      🇺🇬 Uganda
-                    </Link>
-                  </div>
-                )}
-              </div>
-
-              <Link 
-                href="/about" 
-                className="text-base font-medium text-gray-900 hover:text-amber-600 py-2 border-b border-gray-100"
-                onClick={() => setMobileMenuOpen(false)}
+              <a
+                href="https://wa.me/254726485228"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 rounded-md border border-border bg-card py-2.5 text-sm font-medium text-foreground hover:bg-secondary"
               >
-                About
-              </Link>
-
-              {/* Blog Section */}
-              <div className="border-b border-gray-100">
-                <button 
-                  onClick={() => setBlogOpen(!blogOpen)}
-                  className="flex items-center justify-between w-full text-base font-medium text-gray-900 hover:text-amber-600 py-2"
-                >
-                  <span>Blog</span>
-                  <ChevronDown className={`h-5 w-5 transition-transform ${blogOpen ? 'rotate-180' : ''}`} />
-                </button>
-                {blogOpen && (
-                  <div className="pl-4 pb-2 space-y-2">
-                    <Link 
-                      href="/blog" 
-                      className="block text-sm text-gray-600 hover:text-amber-600 py-1"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      Blog Posts
-                    </Link>
-                    <Link 
-                      href="/blog/blog-gallery" 
-                      className="block text-sm text-gray-600 hover:text-amber-600 py-1"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      Photo & Video Gallery
-                    </Link>
-                  </div>
-                )}
-              </div>
-
-              <Link 
-                href="/contact" 
-                className="text-base font-medium text-gray-900 hover:text-amber-600 py-2 border-b border-gray-100"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                Contact
-              </Link>
-
-              {/* Mobile Contact Section */}
-              <div className="mt-4 space-y-3">
-                <Button asChild size="lg" className="bg-[#25D366] hover:bg-[#20BA5A] text-white font-medium w-full rounded-full">
-                  <a href="https://wa.me/+254726485228" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2">
-                    <Phone className="h-5 w-5" />
-                    WhatsApp Us
-                  </a>
-                </Button>
-                
-                <a 
-                  href="tel:+254726485228" 
-                  className="flex items-center justify-center gap-2 text-base font-medium text-gray-700 hover:text-amber-600 py-3 border border-gray-200 rounded-full"
-                >
-                  <Phone className="h-5 w-5" />
-                  +254 726 485 228
-                </a>
-
-                {/* Mobile Language Options */}
-                <div className="flex items-center justify-center gap-6 pt-2">
-                  <button className="text-sm font-medium text-amber-600 border-b-2 border-amber-600 pb-1">EN</button>
-                  <button className="text-sm font-medium text-gray-400 hover:text-gray-600 pb-1">FR</button>
-                  <button className="text-sm font-medium text-gray-400 hover:text-gray-600 pb-1">ES</button>
-                </div>
-              </div>
-            </nav>
+                <Phone className="h-4 w-4" aria-hidden="true" />
+                WhatsApp +254 726 485 228
+              </a>
+            </div>
           </div>
         </div>
       )}

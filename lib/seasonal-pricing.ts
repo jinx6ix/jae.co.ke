@@ -29,46 +29,32 @@ function parseDateOnly(dateStr: string): Date {
   return new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
 }
 
-/**
- * Determines the season name for a given date based on the official JaeTravel calendar rules:
- * - High: 15 June – 31 October
- * - High: 22 December – 1 January
- * - Mid: 2 January – 31 March
- * - Mid: 1 June – 14 June
- * - Mid: 1 November – 21 December
- * - Green: 1 April – 31 May
+/** Determines the season name for a given date based on the official JaeTravel calendar rules:
+ * - LOW:  1 April – 31 May (green/low season)
+ * - MID:  2 Jan – 31 Mar, 1–14 Jun, 1 Nov – 21 Dec (shoulder)
+ * - PEAK: 15 Jun – 31 Oct (migration peak)
+ * - HIGH: 22 Dec – 1 Jan (holiday peak)
  */
-export function getSeasonForDate(date: Date): string {
-  const month = date.getUTCMonth() + 1; // 1-12
-  const day = date.getUTCDate();
+export function getSeasonForDate(date: Date): 'LOW' | 'MID' | 'PEAK' | 'HIGH' {
+  const month = date.getUTCMonth() + 1 // 1-12
+  const day = date.getUTCDate()
 
-  // High: 15 June – 31 October
-  if ((month > 6 && month < 10) || (month === 6 && day >= 15) || (month === 10 && day <= 31)) {
-    return 'HIGH';
-  }
-  // High: 22 December – 1 January
-  if ((month === 12 && day >= 22) || (month === 1 && day <= 1)) {
-    return 'HIGH';
-  }
-  // Green: 1 April – 31 May
+  // LOW: 1 April – 31 May
   if (month === 4 || month === 5) {
-    return 'GREEN';
+    return 'LOW'
   }
-  // Mid: 2 January – 31 March
-  if ((month === 1 && day >= 2) || (month >= 2 && month <= 3)) {
-    return 'MID';
+  // PEAK: 15 Jun – 31 October
+  if ((month > 6 && month < 10) || (month === 6 && day >= 15) || (month === 10 && day <= 31)) {
+    return 'PEAK'
   }
-  // Mid: 1 June – 14 June
-  if (month === 6 && day <= 14) {
-    return 'MID';
+  // HIGH: 22 December – 1 January
+  if ((month === 12 && day >= 22) || (month === 1 && day <= 1)) {
+    return 'HIGH'
   }
-  // Mid: 1 November – 21 December
-  if ((month === 11) || (month === 12 && day <= 21)) {
-    return 'MID';
-  }
-
-  return 'MID';
+  // MID: shoulder (everything else)
+  return 'MID'
 }
+
 
 /**
  * Resolves the active seasonal rate card and price for a tour package on a given start date and pax count.
@@ -127,10 +113,10 @@ export async function resolveTourPricing(
     };
   }
 
-  const normalizedTargetSeason = calculatedSeason === 'GREEN' ? ['GREEN', 'LOW'] : [calculatedSeason];
+  const normalizedTargetSeason = [calculatedSeason];
 
   // 1. Strict match: date falls within validFrom/validTo AND season matches
-  let matchedRateCard = tourPackage.rateCards.find((rc) => {
+  let matchedRateCard = tourPackage.rateCards.find((rc: any) => {
     if (!rc.validFrom || !rc.validTo) return false;
     const from = parseDateOnly(rc.validFrom.toISOString());
     const to = parseDateOnly(rc.validTo.toISOString());
@@ -141,7 +127,7 @@ export async function resolveTourPricing(
 
   // 2. Fallback match: date falls within validFrom/validTo boundaries
   if (!matchedRateCard) {
-    matchedRateCard = tourPackage.rateCards.find((rc) => {
+    matchedRateCard = tourPackage.rateCards.find((rc: any) => {
       if (!rc.validFrom || !rc.validTo) return false;
       const from = parseDateOnly(rc.validFrom.toISOString());
       const to = parseDateOnly(rc.validTo.toISOString());
@@ -151,7 +137,7 @@ export async function resolveTourPricing(
 
   // 3. Fallback match: match strictly by season name
   if (!matchedRateCard) {
-    matchedRateCard = tourPackage.rateCards.find((rc) => {
+    matchedRateCard = tourPackage.rateCards.find((rc: any) => {
       const rcSeason = (rc.season || '').toUpperCase();
       return normalizedTargetSeason.includes(rcSeason);
     });

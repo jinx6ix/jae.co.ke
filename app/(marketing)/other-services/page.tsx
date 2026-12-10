@@ -1,10 +1,10 @@
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Car, Map, Plane, Building, Mountain, Palmtree } from "lucide-react"
 import JsonLd from "@/components/JsonLd"
-import { CmsPage } from "@/app/(marketing)/_components/CmsPage"
 
 // ENHANCED SEO-OPTIMIZED TRANSPORTATION SCHEMA — FULL RICH RESULTS + IMAGEOBJECT + UPDATED URLS
 const transportSchema = {
@@ -281,10 +281,11 @@ const transportSchema = {
   ]
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Transport Services Kenya | Car Hire & Transfers",
   description:
     "Vehicle hire and transport in Kenya, Tanzania, Rwanda & Uganda. Airport transfers, 4x4 safari Land Cruisers, chauffeur & self-drive services.",
+  path: "/other-services",
   keywords: [
     "car hire Kenya",
     "airport transfers Nairobi",
@@ -307,32 +308,7 @@ export const metadata: Metadata = {
     "Bwindi transport services",
     "East Africa transportation services",
   ],
-  alternates: {
-    canonical: "https://www.jaetravel.co.ke/other-services",
-    languages: {
-      'en': 'https://www.jaetravel.co.ke/other-services',           // Main English/global
-      'en-US': 'https://www.jaetravel.co.ke/other-services',       // US
-      'en-GB': 'https://www.jaetravel.co.ke/other-services',       // UK (optional)
-      'en-AU': 'https://www.jaetravel.co.ke/other-services',       // Australia (optional)
-      'en-CA': 'https://www.jaetravel.co.ke/other-services',       // Canada (optional)
-      'x-default': 'https://www.jaetravel.co.ke/other-services',   // Fallback
-    },
-  },
-  openGraph: {
-    title: "Transportation Services Kenya & East Africa | Jae Travel Expeditions",
-    description: "Reliable car hire, airport transfers and safari transport across Kenya, Tanzania, Rwanda & Uganda.",
-    url: "https://www.jaetravel.co.ke/other-services",
-    type: "website",
-    images: [
-      {
-        url: "https://www.jaetravel.co.ke/14.jpeg",
-        width: 1200,
-        height: 800,
-        alt: "Safari Land Cruiser in Maasai Mara Kenya",
-      },
-    ],
-  },
-}
+})
 
 const services = [
   {
@@ -401,22 +377,12 @@ const destinations = [
 ]
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function OtherServicesPage() {
   return (
     <>
       {/* ENHANCED RICH RESULTS SCHEMA */}
       <JsonLd id="enhanced-rich-results" data={transportSchema} />
-      <CmsPage slug="other-services" fallback={
-        <div className="container mx-auto px-4 py-16">
+      <div className="container mx-auto px-4 py-16">
         {/* Header */}
         <div className="mb-16 text-center">
           <h1  className="mb-4 font-serif text-5xl font-bold text-balance" id="transportation-services-across-east-africa">Transportation Services Across East Africa</h1>
@@ -592,13 +558,12 @@ const destinations = [
               <Link href="/contact">Book Transportation</Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="border-primary-foreground text-primary-foreground">
-              <Link href="/wheelchair-vehicle">View Accessible Vehicles</Link>
+              <Link href="/vehicle-hire/wheelchair-accessible-vehicle">View Accessible Vehicles</Link>
             </Button>
           </div>
         </div>
       </div>
-      } />
-   </>
+    </>
   )
 }
 
@@ -611,8 +576,7 @@ function ServiceCard({ service }: { service: any }) {
           alt={`${service.title} in East Africa - ${service.description}`}
           fill
           className="object-cover transition-transform duration-500 group-hover:scale-105"
-          priority={service.id === "airport-transfers"}
-        />
+          priority={service.id === "airport-transfers"} />
         <div className="absolute right-4 top-4 rounded-full bg-background/90 px-3 py-1 text-sm font-medium backdrop-blur-sm">
           {service.price}
         </div>

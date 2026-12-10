@@ -46,6 +46,7 @@ __pycache__/
 *.ear
 *.pid
 *.seed
+*.md
 
 # --- Package manager & lock files (optional) ---
 # Uncomment if you want to keep lock files in repo; otherwise ignore them:

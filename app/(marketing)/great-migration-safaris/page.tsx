@@ -1,6 +1,7 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 // app/great-migration-safaris/page.tsx
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { 
@@ -69,9 +70,12 @@ const fallbackImages = [
   "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?q=80&w=2000",
 ]
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
+  path: "/great-migration-safaris",
+  image: "/media/1-day-maasai-mara-1200x630.webp",
+  imageAlt: "Great Migration Wildebeest Crossing Mara River",
   keywords: [
     "great migration safaris 2026",
     "masai mara river crossings 2026",
@@ -84,49 +88,7 @@ export const metadata: Metadata = {
     "Jae Travel migration safaris",
     "east africa safari tours",
   ],
-  authors: [{ name: "Jae Travel Expeditions" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "/great-migration-safaris",
-    languages: {
-      "en-US": "/en-us/great-migration-safaris",
-      "en-GB": "/en-gb/great-migration-safaris",
-      "en-AU": "/en-au/great-migration-safaris",
-    },
-  },
-  openGraph: {
-    title: "Great Migration Safaris 2026 | Masai Mara & Serengeti | Jae Travel Expeditions",
-    description: "Witness the greatest wildlife spectacle on earth. Mara River crossings, calving season, predator action. Kenya-based expert operators since 2015.",
-    images: [{
-      url: "/media/1-day-maasai-mara-1200x630.webp", width: 1200, height: 630,
-      alt: "Great Migration Wildebeest Crossing Mara River",
-    }],
-    locale: "en_US",
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Great Migration Safaris 2026 | Masai Mara & Serengeti",
-    description: "Witness the greatest wildlife spectacle on earth. Book your 2026 migration safari.",
-    images: ["/twitter/great-migration.jpg"],
-    creator: "@jaetravel",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-}
-
+})
 // JSON-LD Schema
 const jsonLd = {
   "@context": "https://schema.org",
@@ -195,15 +157,6 @@ const jsonLd = {
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function GreatMigrationSafarisPage() {
   return (
     <>
@@ -336,7 +289,7 @@ const jsonLd = {
                 size="lg" 
                 className="text-base px-10 py-6 bg-amber-600 hover:bg-amber-700 shadow-lg rounded-full w-full sm:w-auto min-w-[240px]"
               >
-                <Link href="/tours/masai-mara-migration">
+                <Link href="/tours/masai-mara-luxury-safari">
                   <Calendar className="mr-3 h-5 w-5" /> 
                   View 2026 Packages
                 </Link>

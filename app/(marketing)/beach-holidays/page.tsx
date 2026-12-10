@@ -1,6 +1,7 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 // app/beach-holidays/page.tsx
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { 
@@ -85,51 +86,11 @@ const fallbackImages = [
   "https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=2000",
 ]
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
-  keywords: [
-    "zanzibar beach holidays 2026",
-    "diani beach kenya",
-    "mombasa coastal safari",
-    "pemba island diving",
-    "ssese islands uganda",
-    "lake bunyonyi relaxation",
-    "lake kivu rwanda",
-    "east africa beach resorts",
-    "indian ocean beach holidays",
-  ],
-  authors: [{ name: "Jae Travel Expeditions" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "/beach-holidays",
-    languages: {
-      "en-US": "/en-us/beach-holidays",
-      "en-GB": "/en-gb/beach-holidays",
-      "en-AU": "/en-au/beach-holidays",
-    },
-  },
-  openGraph: {
-    title: "Beach & Island Holidays 2026 | Zanzibar, Diani & Mombasa",
-    description: "Relax on East Africa's pristine beaches. White sands, turquoise waters, and luxury resorts.",
-    images: [{
-      url: "/media/Mombasa-beach-2-1960x800-1200x630.webp", width: 1200, height: 630,
-      alt: "Zanzibar Beach Paradise",
-    }],
-    locale: "en_US",
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Beach & Island Holidays 2026 | East Africa Coast",
-    description: "Paradise found on East Africa's pristine beaches.",
-    images: ["/twitter/beach-2026.jpg"],
-    creator: "@jaetravel",
-  },
-}
+  path: "/beach-holidays",
+})
 
 // JSON-LD Schema
 const jsonLd = {
@@ -177,15 +138,7 @@ const jsonLd = {
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
+        
     export default function BeachHolidaysPage() {
   return (
     <>

@@ -185,7 +185,7 @@ export function InternationalPhoneInput({
 
     // Pass formatted/normalized E.164 if valid or raw full number
     const parsed = parsePhoneNumberFromString(fullNumber, selectedCountry.code as any)
-    const output = parsed ? parsed.formatIntl() : fullNumber
+    const output = parsed ? parsed.formatInternational() : fullNumber
     onChange(output, isValid)
   }
 
@@ -198,7 +198,7 @@ export function InternationalPhoneInput({
     const fullNumber = `${country.dialCode}${nationalNumber.replace(/\D/g, "")}`
     const isValid = isValidPhoneNumber(fullNumber, country.code as any)
     const parsed = parsePhoneNumberFromString(fullNumber, country.code as any)
-    const output = parsed ? parsed.formatIntl() : fullNumber
+    const output = parsed ? parsed.formatInternational() : fullNumber
     onChange(output, isValid)
   }
 

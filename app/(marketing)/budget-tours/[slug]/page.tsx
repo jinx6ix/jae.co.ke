@@ -6,11 +6,11 @@ import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 import type { Metadata, ResolvingMetadata } from "next";
 import Script from "next/script";
 import { budgetTours, getTourBySlug } from "@/lib/budget-tours-data";
-import { getCmsBudgetTourBySlug } from "@/lib/cms-budget-tours";
 import { notFound } from "next/navigation";
-import { TourSeasonalPricing } from "@/components/TourSeasonalPricing";
-import { TourSectionNav } from "@/components/TourSectionNav";
-import { prisma } from "@/lib/prisma";
+import { TourSeasonalPricing } from "@/components/TourSeasonalPricing"
+import { TourSectionNav } from "@/components/TourSectionNav"
+import { prisma } from "@/lib/prisma"
+import { getLiveReviews } from "@/lib/reviews-live"
 
 // Server Components
 import TourHero from "./components/TourHero";
@@ -40,30 +40,7 @@ type Props = {
 };
 
 async function loadTour(slug: string) {
-  const cms = await getCmsBudgetTourBySlug(slug)
-  const staticTour = getTourBySlug(slug)
-  if (cms) {
-    return {
-      ...(staticTour ?? {}),
-      title: cms.title,
-      description: cms.description || staticTour?.description || '',
-      shortDescription: cms.shortDescription || staticTour?.shortDescription || '',
-      price: cms.price ?? staticTour?.price ?? 0,
-      originalPrice: cms.originalPrice ?? staticTour?.originalPrice,
-      duration: cms.duration || staticTour?.duration || '',
-      groupSize: cms.groupSize || staticTour?.groupSize || '',
-      country: cms.country || staticTour?.country || '',
-      rating: cms.rating ?? staticTour?.rating ?? 0,
-      reviewCount: cms.reviewCount ?? staticTour?.reviewCount ?? 0,
-      highlights: cms.highlights?.map((h: any) => h.text).filter(Boolean) || staticTour?.highlights || [],
-      included: cms.included?.map((h: any) => h.text).filter(Boolean) || staticTour?.included || [],
-      excluded: cms.excluded?.map((h: any) => h.text).filter(Boolean) || staticTour?.excluded || [],
-      itinerary: cms.itinerary?.map((it: any) => ({ day: it.day, title: it.title, content: it.content, meals: (it as any).meals })) || staticTour?.itinerary || [],
-      faqs: cms.faqs?.map((f: any) => ({ question: f.question, answer: f.answer })) || staticTour?.faqs || [],
-      metaDescription: cms.meta?.description || staticTour?.metaDescription || '',
-    }
-  }
-  return staticTour
+  return getTourBySlug(slug)
 }
 
 export async function generateMetadata(
@@ -120,6 +97,8 @@ export default async function TourDetailPage(props: Props) {
   } catch (e) {
     console.error('Failed to fetch rate cards:', e)
   }
+
+  const { reviews: allReviews, sourceRatings, overall } = await getLiveReviews()
 
   const absoluteUrl = `https://www.jaetravel.co.ke${tour.url}`;
   const absoluteImageUrl = `https://www.jaetravel.co.ke${tour.image.startsWith('/') ? tour.image : `/${tour.image}`}`;
@@ -374,7 +353,7 @@ export default async function TourDetailPage(props: Props) {
                             {/* Optional: Add meal icons or accommodation info */}
                             {day.meals && (
                               <div className="mt-4 flex flex-wrap gap-2">
-                                {day.meals.split(',').map((meal) => (
+                                {String(day.meals).split(',').map((meal: string) => (
                                   <span key={meal} className="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-full">
                                     {meal.trim()}
                                   </span>
@@ -497,7 +476,12 @@ export default async function TourDetailPage(props: Props) {
       <div className="h-20 lg:h-24" />
 
       {/* Real reviews from SafariBookings, TripAdvisor and Google. */}
-      <ReviewsSlider title="Traveller reviews of this safari" />
+      <ReviewsSlider
+        title="Traveller reviews of this safari"
+        reviews={allReviews}
+        sourceRatings={sourceRatings}
+        overall={overall}
+      />
 
     </div>
   );

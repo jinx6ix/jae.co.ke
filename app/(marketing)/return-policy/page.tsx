@@ -1,35 +1,25 @@
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
 import Link from "next/link"
-import { CmsPage } from "@/app/(marketing)/_components/CmsPage"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Return and Refund Policy | Jae Travel Expeditions",
-  description: "Read our return, refund, and cancellation policies for bookings with Jae Travel Expeditions in East Africa.",
+  description:
+    "Read our return, refund, and cancellation policies for bookings with Jae Travel Expeditions in East Africa.",
+  path: "/return-policy",
   keywords: [
     "return policy Jae Travel",
     "refund policy Kenya safari",
     "cancellation policy East Africa tours",
     "Jae Travel refund",
   ],
-  alternates: {
-    canonical: "https://www.jaetravel.co.ke/return-policy",
-  },
-}
+})
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function ReturnPolicyPage() {
   return (
     <>
-      <CmsPage slug="return-policy" fallback={
+      
         <div className="container mx-auto px-4 py-16 max-w-4xl">
         {/* Header */}
         <div className="mb-16 text-center">
@@ -114,7 +104,6 @@ export const metadata: Metadata = {
           </Link>
         </div>
       </div>
-      } />
     </>
   )
 }

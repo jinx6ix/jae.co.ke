@@ -1,72 +1,71 @@
-import { buildReviewsArraySchema, buildAggregateRatingSchema } from "@/lib/reviews-schema"
-import { buildPageMetadata } from "@/lib/page-seo"
-import { ReviewsSlider } from "@/components/ReviewsSlider"
 import type { Metadata } from "next"
 import GalleryP from "./gallery"
-import JsonLd from "@/components/JsonLd";
-import { getAllVideos } from "@/lib/videos"
+import JsonLd from "@/components/JsonLd"
+import { ReviewsSlider } from "@/components/ReviewsSlider"
+import { Breadcrumbs } from "@/components/Breadcrumbs"
+import { PageDate } from "@/components/PageDate"
+import { buildPageMetadata } from "@/lib/page-seo"
+import { buildSchemaGraph } from "@/lib/schema"
+import { getLiveReviews } from "@/lib/reviews-live"
 import { GalleryItem } from "@/lib/gallery-data"
 
-const gallerySchema = {
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": "https://www.jaetravel.co.ke/blog/blog-gallery",
-  "name": "Safari Photo & Video Gallery",
-  "description": "Immerse yourself in the beauty of East Africa through our curated collection of safari photos and videos.",
-  "url": "https://www.jaetravel.co.ke/blog/blog-gallery"
-}
+const HERO_IMAGE =
+  "/serengeti-sunset-safari-witness-breathtaking-african-landscape-tanzanias-national-park-experience-awe-inspiring-beauty-382016699.webp"
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Safari Photo & Video Gallery | East Africa Wildlife Photos",
+  title: "Safari Photo & Video Gallery | East Africa Wildlife",
   description:
-    "Immerse yourself in the beauty of East Africa through our curated collection of safari photos and videos from Kenya, Tanzania, Rwanda and Uganda.",
+    "Browse verified East Africa safari photography and adapted 4x4 vehicle field clips across Kenya, Tanzania, Rwanda, and Uganda.",
   path: "/blog/blog-gallery",
-  image:
-    "/serengeti-sunset-safari-witness-breathtaking-african-landscape-tanzanias-national-park-experience-awe-inspiring-beauty-382016699.webp",
-  imageAlt:
-    "Serengeti sunset safari - breathtaking African landscape in Tanzania's national park",
-  availableLocales: [],
+  image: HERO_IMAGE,
+  imageAlt: "Serengeti sunset safari landscape in Tanzania",
+  badge: "Field Photo Archive",
 })
 
 export default async function GalleryPage() {
-  const cmsVideos = await getAllVideos()
-  const extraItems: GalleryItem[] = cmsVideos.map(v => ({
-    id: String(v.id),
-    type: "video",
-    title: v.title || "Untitled",
-    description: v.description || "",
-    url: v.url,
-    thumbnailUrl: v.thumbnailUrl || undefined,
-    category: "Video",
-    country: "Unknown",
-    tags: [],
-    alt: v.title || "Video",
-    date: v.publishedAt || v.syncedAt || new Date().toISOString(),
-    provider: (v.provider as 'youtube' | 'instagram') || undefined,
-    externalId: v.externalId || undefined,
-  }))
+  const extraItems: GalleryItem[] = []
+  const { reviews: allReviews, sourceRatings, overall } = await getLiveReviews()
+
+  const schema = buildSchemaGraph({
+    path: "/blog/blog-gallery",
+    pageType: "CollectionPage",
+    title: "Safari Photo & Video Gallery | East Africa Wildlife",
+    description:
+      "Curated safari photography and field footage across Kenya, Tanzania, Rwanda, and Uganda.",
+    image: HERO_IMAGE,
+    datePublished: "2024-03-01",
+    dateModified: "2026-12-09",
+    breadcrumbs: [
+      { name: "Blog", url: "/blog" },
+      { name: "Gallery", url: "/blog/blog-gallery" },
+    ],
+  })
 
   return (
-    <>
-      {/* FULL RICH RESULTS SCHEMA */}
-      <JsonLd data={gallerySchema} id={"gallery-schema"} />
-      <JsonLd
-        id="gallery-reviews-schema"
-        data={{
-          "@context": "https://schema.org",
-          "@graph": [
-            ...(await buildReviewsArraySchema("https://www.jaetravel.co.ke/blog/blog-gallery")),
-            ...((await buildAggregateRatingSchema("https://www.jaetravel.co.ke/blog/blog-gallery"))
-              ? [(await buildAggregateRatingSchema("https://www.jaetravel.co.ke/blog/blog-gallery"))!]
-              : []),
-          ],
-        }}
-      />
+    <main id="main-content" className="min-h-screen bg-background">
+      <JsonLd data={schema} id="gallery-schema" />
+      <div className="border-b border-border bg-secondary/40">
+        <div className="container mx-auto max-w-7xl px-4 py-8 md:px-6 lg:px-8">
+          <Breadcrumbs
+            schema={false}
+            items={[
+              { name: "Blog", url: "/blog" },
+              { name: "Photo & Video Gallery", url: "/blog/blog-gallery" },
+            ]}
+          />
+          <div className="mt-3">
+            <PageDate publishedAt="2024-03-01" updatedAt="2026-12-09" />
+          </div>
+        </div>
+      </div>
+
       <GalleryP extraItems={extraItems} />
-
-      {/* Real reviews from SafariBookings, TripAdvisor and Google. */}
-      <ReviewsSlider title="Traveller reviews of our safaris" />
-
-    </>
+      <ReviewsSlider
+        title="Traveller reviews of our safaris"
+        reviews={allReviews}
+        sourceRatings={sourceRatings}
+        overall={overall}
+      />
+    </main>
   )
 }

@@ -1,44 +1,17 @@
-// components/ReviewsSlider.tsx
-//
-// ─────────────────────────────────────────────────────────────────────────────
-// A review slider that replaces the two third-party rating widgets.
-//
-// Why not the third-party widgets
-// ───────────────────────────────
-// The SafariBookings widget and the Google customer-review badge both
-// injected a Google star image as 16 alt-less `ssl.gstatic.com` <img>
-// elements on every page, plus RDFa rating markup that conflicted with
-// the site's own JSON-LD. SAGE flagged both ("16 images without
-// alt", "conflicting rating data"). This component renders the same
-// information server-side with accessible markup and no third-party
-// JavaScript.
-//
-// How it behaves
-// ──────────────
-// The first slide is visible without JavaScript; the slider controls are
-// progressively enhanced by a small inline script that scrolls a
-// horizontally scrollable track. The track is a real scroll container
-// with `scroll-snap`, so on touch devices it swipes natively and the
-// buttons are simply an extra affordance.
-//
-// No `useSearchParams`, no `useState` in a server component, and no
-// `use client` wrapper around the content — so the whole thing is
-// server-rendered HTML and does not opt the page into client rendering.
-// ─────────────────────────────────────────────────────────────────────────────
+"use client"
 
+import { useEffect, useRef } from "react"
 import { StarRating } from "@/components/StarRating"
-import { getLiveReviews } from "@/lib/reviews-live"
 import type { SiteReview, SourceRating } from "@/lib/reviews"
 
 interface ReviewsSliderProps {
-  /** Optional heading override. */
   title?: string
-  /** Optional supporting line under the heading. */
   subtitle?: string
-  /** Limit how many reviews are shown. */
   limit?: number
-  /** Render only these sources' badges. */
   className?: string
+  reviews?: SiteReview[]
+  sourceRatings?: SourceRating[]
+  overall?: { rating: number; reviewCount: number }
 }
 
 function ReviewCard({
@@ -90,8 +63,6 @@ function ReviewCard({
               })}
             </time>
           </p>
-          {/* Source attribution — required when publishing a platform's
-              review content. */}
           {review.source === "google" && (
             <p className="mt-1 text-xs text-muted-foreground">
               Posted on Google
@@ -103,20 +74,45 @@ function ReviewCard({
   )
 }
 
-export async function ReviewsSlider({
+export function ReviewsSlider({
   title = "What our travellers say",
   subtitle,
   limit = 9,
   className = "",
+  reviews = [],
+  sourceRatings = [],
+  overall = { rating: 0, reviewCount: 0 },
 }: ReviewsSliderProps) {
-  // Live data: SafariBookings review text plus the Google Business
-  // Profile (rating, count, and — when the Atmosphere SKU is enabled
-  // — the review text itself). Falls back to the static figures when
-  // no API key is configured.
-  const { reviews: allReviews, sourceRatings, overall } = await getLiveReviews()
-  const reviews = allReviews.slice(0, limit)
+  const displayReviews = reviews.slice(0, limit)
 
-  if (reviews.length === 0) return null
+  if (displayReviews.length === 0) return null
+
+  const trackRef = useRef<HTMLUListElement>(null)
+  const prevBtnRef = useRef<HTMLButtonElement>(null)
+  const nextBtnRef = useRef<HTMLButtonElement>(null)
+
+  useEffect(() => {
+    const track = trackRef.current
+    const prev = prevBtnRef.current
+    const next = nextBtnRef.current
+    if (!track || !prev || !next) return
+
+    const step = () => {
+      const card = track.querySelector("li")
+      return card ? card.getBoundingClientRect().width + 16 : 320
+    }
+
+    const onPrev = () => track.scrollBy({ left: -step(), behavior: "smooth" })
+    const onNext = () => track.scrollBy({ left: step(), behavior: "smooth" })
+
+    prev.addEventListener("click", onPrev)
+    next.addEventListener("click", onNext)
+
+    return () => {
+      prev.removeEventListener("click", onPrev)
+      next.removeEventListener("click", onNext)
+    }
+  }, [])
 
   return (
     <section
@@ -169,14 +165,12 @@ export async function ReviewsSlider({
             </div>
           </div>
 
-          {/* Slider track — a native scroll container with scroll-snap, so
-              it swipes on touch without any JavaScript. */}
           <ul
-            id="reviews-track"
+            ref={trackRef}
             className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-4"
             style={{ scrollbarWidth: "thin" }}
           >
-            {reviews.map((review) => (
+            {displayReviews.map((review) => (
               <ReviewCard
                 key={review.id}
                 review={review}
@@ -187,19 +181,19 @@ export async function ReviewsSlider({
 
           <div className="mt-4 flex items-center justify-center gap-3">
             <button
+              ref={prevBtnRef}
               type="button"
-              data-reviews-prev
               aria-label="Show previous reviews"
               className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border bg-card text-lg transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:opacity-40"
             >
               <span aria-hidden="true">‹</span>
             </button>
             <p className="text-sm text-muted-foreground">
-              Swipe or use the arrows to see all {reviews.length} reviews
+              Swipe or use the arrows to see all {displayReviews.length} reviews
             </p>
             <button
+              ref={nextBtnRef}
               type="button"
-              data-reviews-next
               aria-label="Show more reviews"
               className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border bg-card text-lg transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:opacity-40"
             >
@@ -208,33 +202,6 @@ export async function ReviewsSlider({
           </div>
         </div>
       </div>
-
-      {/* Progressive enhancement: the track already scrolls without JS;
-          this only wires the arrow buttons. */}
-      <script
-        dangerouslySetInnerHTML={{
-          __html: `
-(function () {
-  var track = document.getElementById('reviews-track');
-  if (!track) return;
-  var step = function () {
-    var card = track.querySelector('li');
-    return card ? card.getBoundingClientRect().width + 16 : 320;
-  };
-  var prev = document.querySelector('[data-reviews-prev]');
-  var next = document.querySelector('[data-reviews-next]');
-  if (prev) prev.addEventListener('click', function () {
-    track.scrollBy({ left: -step(), behavior: 'smooth' });
-  });
-  if (next) next.addEventListener('click', function () {
-    track.scrollBy({ left: step(), behavior: 'smooth' });
-  });
-})();
-`.trim(),
-        }}
-      />
     </section>
   )
 }
-
-export default ReviewsSlider

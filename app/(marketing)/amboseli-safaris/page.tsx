@@ -1,9 +1,9 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 // app/amboseli-safaris/page.tsx
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { CmsPage } from "@/app/(marketing)/_components/CmsPage"
 import {
   Calendar,
   Star,
@@ -71,9 +71,12 @@ const fallbackImages = [
   "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?q=80&w=2000",
 ]
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
+  path: "/amboseli-safaris",
+  image: "/media/Amboseli-National-Park-1200x630.webp",
+  imageAlt: "Elephants with Mount Kilimanjaro Amboseli Kenya",
   keywords: [
     "amboseli safaris 2026",
     "amboseli elephant baby boom 2026",
@@ -84,48 +87,7 @@ export const metadata: Metadata = {
     "kenya elephant safari",
     "mount kilimanjaro view safari",
   ],
-  authors: [{ name: "Jae Travel Expeditions" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "/amboseli-safaris",
-    languages: {
-      "en-US": "/en-us/amboseli-safaris",
-      "en-GB": "/en-gb/amboseli-safaris",
-      "en-AU": "/en-au/amboseli-safaris",
-    },
-  },
-  openGraph: {
-    title: "Amboseli Safaris 2026 | Elephant Baby Boom & Kilimanjaro | Jae Travel Expeditions",
-    description: "Witness 220+ new elephant calves against Mount Kilimanjaro. Private safaris from Nairobi. Kenya-based operator since 2015.",
-    images: [{
-      url: "/media/Amboseli-National-Park-1200x630.webp", width: 1200, height: 630,
-      alt: "Elephants with Mount Kilimanjaro Amboseli Kenya",
-    }],
-    locale: "en_US",
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Amboseli Safaris 2026 | Elephant Baby Boom & Kilimanjaro",
-    description: "Witness 220+ new elephant calves against Mount Kilimanjaro. Book your 2026 safari.",
-    images: ["/twitter/amboseli-2026.jpg"],
-    creator: "@jaetravel",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-}
+});
 
 // JSON-LD Schema
 const jsonLd = {
@@ -190,15 +152,6 @@ const jsonLd = {
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function AmboseliSafarisPage() {
   return (
     <>
@@ -215,7 +168,7 @@ const jsonLd = {
       {/* JSON-LD Script */}
       <JsonLd data={jsonLd} />
 
-      <CmsPage slug="amboseli-safaris" fallback={<>
+      <>
       <div className="min-h-screen bg-white">
         <div className="container mx-auto px-6 md:px-8 lg:px-12 py-8 md:py-16 max-w-7xl">
           
@@ -746,7 +699,7 @@ const jsonLd = {
           </section>
         </div>
       </div>
-      </>} />
+      </>
     </>
   )
 }

@@ -3,8 +3,9 @@
 // Server-rendered shell for the marketing layout. Emits the canonical
 // Organization + WebSite JSON-LD nodes for the whole site.
 //
+
 // IMPORTANT
-// ---------
+// ----------
 // This component deliberately does NOT emit <link rel="alternate">
 // hreflang tags. The layout metadata already emits exactly ONE
 // hreflang set per page (via `alternates.languages`), and the previous
@@ -18,20 +19,16 @@
 // incomplete inline copy (the source of "Organization: missing url"
 // and "WebSite: missing name, url").
 
-import { getBrandUrl } from "@/lib/brand-media"
 import { buildOrganizationNode, buildWebsiteNode, BASE as SITE_BASE } from "@/lib/schema"
 import { getLiveReviews } from "@/lib/reviews-live"
 
 const BASE = "https://www.jaetravel.co.ke"
+const LOGO_URL = `${BASE}/logo.png`
+const OG_URL = `${BASE}/og-image.jpg`
 
 export async function BrandShell() {
-  // Resolve the live logo + OG URLs. Falls back to the public
-  // media file route if a Media doc isn't found yet, so this
-  // never throws and the page still renders.
-  const [logoUrl, ogUrl] = await Promise.all([
-    getBrandUrl("logo", SITE_BASE),
-    getBrandUrl("ogImage", SITE_BASE),
-  ])
+  // Resolve the live logo + OG URLs.
+  const [logoUrl, ogUrl] = [LOGO_URL, OG_URL]
 
   // The published reviews, read live (the Google Business Profile
   // when GOOGLE_PLACES_API_KEY is set). The canonical Organization

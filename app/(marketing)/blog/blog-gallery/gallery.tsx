@@ -1,11 +1,11 @@
 "use client"
 
-import { Breadcrumbs } from "@/components/Breadcrumbs"
 import { useState, useMemo } from "react"
 import Image from "next/image"
 import { galleryItems, galleryCategories, galleryCountries, GalleryItem } from "@/lib/gallery-data"
 import { GalleryFilters } from "@/components/gallery-filters"
 import { MediaModal } from "@/components/media-modal"
+import { getImageUrl } from "@/lib/image-loader"
 import { Camera, Video, MapPin, Calendar, User } from "lucide-react"
 
 export default function GalleryP({ extraItems = [] }: { extraItems?: GalleryItem[] }) {
@@ -49,28 +49,16 @@ export default function GalleryP({ extraItems = [] }: { extraItems?: GalleryItem
 
   return (
     <>
-      {/* Breadcrumb - <nav aria-label="Breadcrumb"> so crawlers and
-          screen readers can identify the hierarchy. */}
-      <div className="border-b border-border bg-muted/30 py-4">
-        <div className="container mx-auto px-4">
-          <Breadcrumbs
-            items={[
-              { name: "Blog", url: "/blog" },
-              { name: "Gallery", url: "/blog/blog-gallery" },
-            ]}
-          />
-        </div>
-      </div>
-
       {/* Hero Section */}
       <section className="relative flex min-h-[50vh] items-center justify-center overflow-hidden bg-muted/30">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/serengeti-sunset-safari-witness-breathtaking-african-landscape-tanzanias-national-park-experience-awe-inspiring-beauty-382016699.webp"
+            src={getImageUrl("/serengeti-sunset-safari-witness-breathtaking-african-landscape-tanzanias-national-park-experience-awe-inspiring-beauty-382016699.webp")}
             alt="Safari Photography"
             fill
             className="object-cover brightness-50"
-            priority
+            loading="eager"
+            fetchPriority="high"
           />
         </div>
         <div className="container relative z-10 mx-auto px-4 text-center text-white">
@@ -135,9 +123,10 @@ export default function GalleryP({ extraItems = [] }: { extraItems?: GalleryItem
                     >
                       <div className="relative aspect-[4/3] overflow-hidden">
                         <Image
-                          src={item.type === "video" ? item.thumbnailUrl! : item.url}
+                          src={getImageUrl(item.type === "video" ? item.thumbnailUrl! : item.url)}
                           alt={item.alt}
                           fill
+                          loading="lazy"
                           className="object-cover transition-transform duration-300 group-hover:scale-110"
                           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                         />

@@ -85,41 +85,55 @@ export function calculateCost(input: CostInput): CostBreakdown {
   };
 }
 
+/** Gets per-person rate from a rate card based on pax count. */
+export interface RateCardPaxRates {
+  basedOn2: number
+  basedOn3?: number | null
+  basedOn4: number
+  basedOn5?: number | null
+  basedOn6: number
+  basedOn8?: number | null
+  basedOn10?: number | null
+  basedOn12?: number | null
+  markupPercent: number
+}
+
+/** Interpolate between two rates (0.0 = lower, 1.0 = upper). */
+function interp(a: number | null | undefined, b: number | null | undefined, t: number): number {
+  if (a == null && b == null) return 0
+  if (a == null) return b ?? 0
+  if (b == null) return a ?? 0
+  return a + (b - a) * t
+}
+
 /**
  * Gets per-person rate from a rate card based on pax count.
+ * Supports exact per-person rates for 2–6 travellers per season:
+ *   2 → basedOn2, 3 → basedOn3 (interpolated 2↔4 if absent),
+ *   4 → basedOn4, 5 → basedOn5 (interpolated 4↔6 if absent),
+ *   6 → basedOn6, 7+ → basedOn8 / basedOn6 fallback.
  */
 export function getRateForPax(
-  rateCard: {
-    basedOn2: number;
-    basedOn4: number;
-    basedOn6: number;
-    basedOn8: number;
-    basedOn9?: number | null;
-    basedOn10?: number | null;
-    basedOn12?: number | null;
-    markupPercent: number;
-  },
+  rateCard: RateCardPaxRates,
   numPax: number
 ): number {
-  let baseRate: number;
-
-  if (numPax <= 2) baseRate = rateCard.basedOn2;
-  else if (numPax <= 4) baseRate = rateCard.basedOn4;
-  else if (numPax <= 6) baseRate = rateCard.basedOn6;
-  else if (numPax <= 8) baseRate = rateCard.basedOn8;
-  // 9 pax: use explicit basedOn9 if present, else interpolate 8→10
-  else if (numPax === 9) {
-    if (rateCard.basedOn9 != null) baseRate = rateCard.basedOn9;
-    else if (rateCard.basedOn10 != null) baseRate = rateCard.basedOn8 + (rateCard.basedOn10 - rateCard.basedOn8) / 2;
-    else baseRate = rateCard.basedOn8;
+  if (numPax <= 2) return rateCard.basedOn2 ?? 0
+  if (numPax === 3) {
+    if (rateCard.basedOn3 != null) return rateCard.basedOn3
+    return interp(rateCard.basedOn2, rateCard.basedOn4, 0.5)
   }
-  else if (numPax <= 10 && rateCard.basedOn10 != null) baseRate = rateCard.basedOn10;
-  else if (rateCard.basedOn12 != null) baseRate = rateCard.basedOn12;
-  else baseRate = rateCard.basedOn8; // fallback to 8-pax rate
-
-  // Rate card values are already per-person and include markup
-  return baseRate;
+  if (numPax === 4) return rateCard.basedOn4 ?? 0
+  if (numPax === 5) {
+    if (rateCard.basedOn5 != null) return rateCard.basedOn5
+    return interp(rateCard.basedOn4, rateCard.basedOn6, 0.5)
+  }
+  if (numPax === 6) return rateCard.basedOn6 ?? 0
+  if (numPax <= 8 && rateCard.basedOn8 != null) return rateCard.basedOn8
+  if (rateCard.basedOn12 != null) return rateCard.basedOn12
+  if (rateCard.basedOn10 != null) return rateCard.basedOn10
+  return rateCard.basedOn6 ?? 0
 }
+
 
 /** Returns a 4-digit hex string from crypto.randomBytes for collision-resistant IDs. */
 function cryptoSuffix(bytes = 2): string {

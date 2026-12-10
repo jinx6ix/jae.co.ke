@@ -1,6 +1,7 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 // app/big-five/page.tsx
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo";
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
@@ -88,7 +89,7 @@ const bigFiveSchema = {
       "image": "https://www.jaetravel.co.ke/Big-5.jpg",
       "offers": {
         "@type": "Offer",
-        "url": "https://www.jaetravel.co.ke/tours/big-five-masai-mara",
+        "url": "https://www.jaetravel.co.ke/tours/masai-mara-safari-adventure",
         "price": "2850",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
@@ -110,10 +111,13 @@ const bigFiveSchema = {
 };
 
 export const generateMetadata = async (): Promise<Metadata> => {
-  return {
+  return buildPageMetadata({
     title: "Big Five Safari Kenya | Maasai Mara, Amboseli & Tsavo",
     description:
-      "See lion, leopard, elephant, rhino & buffalo in Kenya’s top parks. Wheelchair-accessible safaris with expert guides. From $450.",
+      "See lion, leopard, elephant, rhino & buffalo in Kenya's top parks. Wheelchair-accessible safaris with expert guides. From $450.",
+    path: "/big-five",
+    image: "/big-five-hero.jpg",
+    imageAlt: "Big Five animals Kenya safari - lion leopard elephant rhino buffalo",
     keywords: [
       "big five safari",
       "big five kenya",
@@ -140,26 +144,8 @@ export const generateMetadata = async (): Promise<Metadata> => {
       "budget big five safari",
       "luxury big five safari kenya",
     ],
-    openGraph: {
-      title: "Big Five Safari Kenya | See the Iconic Lion, Leopard, Elephant, Rhino & Buffalo",
-      description: "Experience the thrill of spotting Africa's Big Five in Kenya with fully accessible safari options. Expert guides, adapted vehicles, unforgettable wildlife encounters in Masai Mara and beyond.",
-      images: ["/big-five-hero.jpg"],
-      type: "website",
-    },
-    alternates: {
-      canonical: "https://www.jaetravel.co.ke/big-five",
-      languages: {
-        'en': 'https://www.jaetravel.co.ke/big-five',
-        'en-US': 'https://www.jaetravel.co.ke/big-five',
-      },
-    },
-    robots: {
-      index: true,
-      follow: true,
-    },
-  }
+  })
 }
-
 // Big Five Card (unchanged)
 function BigFiveCard({
   name,
@@ -209,15 +195,6 @@ function BigFiveCard({
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
     export default function BigFivePage() {
   // Mock featured Big Five tours - filter from tours data or hardcode
   const featuredBigFiveTours = tours.filter(t => t.tags?.includes('big-five')).slice(0, 3) || [
@@ -263,7 +240,7 @@ function BigFiveCard({
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" asChild>
-              <Link href="/tours/big-five-masai-mara">Book Your Big Five Safari</Link>
+              <Link href="/tours/masai-mara-safari-adventure">Book Your Big Five Safari</Link>
             </Button>
             <Button size="lg" variant="outline" className="bg-white/10 backdrop-blur-sm border-white text-white hover:bg-white/20" asChild>
               <Link href="/disability-tours">Explore Accessible Options</Link>
@@ -414,7 +391,7 @@ function BigFiveCard({
                   <td className="border border-border p-4">Rugged but adaptable with our vehicles</td>
                 </tr>
                 <tr>
-                  <td className="border border-border p-4"><Link href="/tours/lake-nakuru" className="text-primary hover:underline">Lake Nakuru/Laikipia</Link></td>
+                  <td className="border border-border p-4"><Link href="/tours/lake-nakuru-flamingo-spectacle" className="text-primary hover:underline">Lake Nakuru/Laikipia</Link></td>
                   <td className="border border-border p-4">Rhino sanctuaries, lion, leopard</td>
                   <td className="border border-border p-4">Year-round; best Jan-Mar</td>
                   <td className="border border-border p-4">Excellent for wheelchair users</td>

@@ -41,8 +41,16 @@ export default function BudgetToursClient() {
           {tours.map((tour) => (
             <TourCard 
               key={tour.id} 
-              tour={tour}
-              //showOriginalPrice={true} // Uncomment if you want to show strikethrough original prices
+              tour={{
+                ...tour,
+                currency: "USD",
+                region: "East Africa",
+                metaTitle: tour.title,
+                location: tour.country,
+                checkInText: tour.departure,
+                tags: tour.keywords?.slice(0, 4) ?? [],
+                difficulty: "Moderate",
+              } as any}
             />
           ))}
         </div>

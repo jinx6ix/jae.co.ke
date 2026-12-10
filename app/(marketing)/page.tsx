@@ -1,5 +1,4 @@
 // app/page.tsx
-import { CmsPage } from "@/app/(marketing)/_components/CmsPage";
 import type { Metadata } from "next"
 import Link from "next/link"
 import { DynamicImage } from "@/app/(marketing)/_components/DynamicImage";
@@ -11,7 +10,7 @@ import { tours, toursOnOffer } from "@/lib/tours-data"
 import { destinations } from "@/lib/destinations-data"
 import { ArrowRight, Shield, Users, Award, Accessibility, Star, MapPin, Calendar, Users as UsersIcon, Globe, Heart, Zap } from "lucide-react"
 import { breadcrumbSchema } from "./breadcrumb-schema"
-import DestinationCard from "./destination/DestinationCard"
+import DestinationCard from "./destinations/DestinationCard"
 import { AnswerSummary } from "@/components/AnswerSummary"
 import { buildTitle, buildDescription, buildPageHreflang } from "@/lib/metadata"
 import { SpecList } from "@/components/SpecList"
@@ -126,7 +125,7 @@ const homepageSchema = {
       "image": "https://www.jaetravel.co.ke/accessible-masai-mara-safari.jpg",
       "offers": {
         "@type": "Offer",
-        "url": "https://www.jaetravel.co.ke/tours/7-day-wheelchair-accessible-masai-mara-safari",
+        "url": "https://www.jaetravel.co.ke/tour/7-day-wheelchair-accessible-masai-mara-safari",
         "price": "4850",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
@@ -241,9 +240,8 @@ export default function HomePage() {
         }}
       />
 
-      <CmsPage slug="home" fallback={
-        <>
-      {/* Hero Carousel */}
+      <>
+            {/* Hero Carousel */}
       <HeroCarousel />
 
       {/* Why Choose Us — single authoritative H1 + AnswerSummary */}
@@ -554,7 +552,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+          <div className="w-full">
             <AccessibilityCards />
           </div>
         </div>
@@ -839,7 +837,6 @@ export default function HomePage() {
         </div>
       </section>
         </>
-      } />
-    </>
-  )
-}
+      </>
+    )
+  }

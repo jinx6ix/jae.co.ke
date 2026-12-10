@@ -68,7 +68,6 @@ export function LanguageSwitcher() {
                     onClick={() => { router.push(getLocalizedPath(locale)); setOpen(false) }}
                     className={`w-full flex items-center gap-3 px-4 py-2.5 text-sm hover:bg-orange-50 transition-colors ${isActive ? "bg-orange-50 text-orange-600 font-medium" : "text-gray-700"}`}
                     lang={locale}
-                    hrefLang={locale}
                   >
                     <span className="text-lg leading-none">{config.flag}</span>
                     <div className="text-left">

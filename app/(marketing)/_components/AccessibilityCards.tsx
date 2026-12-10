@@ -1,61 +1,85 @@
 // app/(marketing)/_components/AccessibilityCards.tsx
 //
 // Server component used on the homepage to render the four
-// "wheelchair accessible safari" feature cards. The original hardcoded
-// image paths don't exist on disk in dev and aren't in the Media
-// collection, so each card falls back to a similar Media doc that
-// actually exists in MongoDB.
+// "wheelchair accessible safari" feature cards. Static hero images were
+// removed in the redo, so each card uses an icon badge instead of a
+// reserved (broken) image box — no tall empty rectangles, no distortion.
+// Cards run horizontally (icon left, text right) so each one is a
+// landscape block, not a standing rectangle.
 
-import { DynamicImage } from '@/app/(marketing)/_components/DynamicImage'
+import { Card } from '@/components/ui/card'
+import { CardContent } from '@/components/ui/card'
+import { CardTitle } from '@/components/ui/card'
+import { CardDescription } from '@/components/ui/card'
+import {
+  ArrowUp,
+  Shield,
+  Eye,
+  PlusCircle,
+} from 'lucide-react'
+
+const CARD_ICONS: Record<string, React.ElementType> = {
+  'German Hydraulic Lift System': ArrowUp,
+  'Four-Point Medical-Grade Securement': Shield,
+  'Panoramic & Spacious Interior': Eye,
+  'Onboard Medical & Safety Kit': PlusCircle,
+}
 
 const CARDS = [
   {
-    brokenSrc: '/accessible-vehicle-lift.jpg',
-    fallbackFilename: 'wheelchair-accessible-vehicle-ramp.jpg',
-    alt: 'German hydraulic lift on wheelchair accessible safari vehicle Kenya 2026',
     title: 'German Hydraulic Lift System',
-    body: '400kg capacity lift — enter and exit your wheelchair accessible safari vehicle without leaving your own chair.',
+    body:
+      '400kg capacity lift — enter and exit your wheelchair accessible safari vehicle without leaving your own chair.',
+    accent: 'bg-amber-50 border-amber-100 text-amber-700',
   },
   {
-    brokenSrc: '/wheelchair-securement.jpg',
-    fallbackFilename: 'wheelchair-restraints-header-mobile.jpg',
-    alt: 'Medical-grade wheelchair securement system wheelchair accessible safari Kenya',
     title: 'Four-Point Medical-Grade Securement',
-    body: 'ISO-certified restraints keep your wheelchair rock-solid during game drives.',
+    body:
+      'ISO-certified restraints keep your wheelchair rock-solid during game drives.',
+    accent: 'bg-emerald-50 border-emerald-100 text-emerald-700',
   },
   {
-    brokenSrc: '/accessible-safari-interior.jpg',
-    fallbackFilename: 'accessible-safari-vehicle-interior-wheelchair-spac.jpg',
-    alt: 'Spacious interior wheelchair accessible safari vehicle Masai Mara Kenya',
     title: 'Panoramic & Spacious Interior',
-    body: 'Removable seats and climate control for comfortable wheelchair accessible tours in Kenya.',
+    body:
+      'Removable seats and climate control for comfortable wheelchair accessible tours in Kenya.',
+    accent: 'bg-blue-50 border-blue-100 text-blue-700',
   },
   {
-    brokenSrc: '/medical-kit-safari.jpg',
-    fallbackFilename: 'masai-mara-wheelchair-height.jpg',
-    alt: 'Onboard medical facilities wheelchair accessible safari Kenya 2026',
     title: 'Onboard Medical & Safety Kit',
-    body: 'Full medical supplies and trained drivers for complete peace of mind.',
+    body:
+      'Full medical supplies and trained drivers for complete peace of mind.',
+    accent: 'bg-rose-50 border-rose-100 text-rose-700',
   },
 ] as const
 
 export async function AccessibilityCards() {
   return (
-    <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
-      {CARDS.map((card) => (
-        <div key={card.title} className="rounded-xl bg-card p-8 shadow-sm border">
-          <DynamicImage
-            src={card.brokenSrc}
-            alt={card.alt}
-            fallbackSrc={card.fallbackFilename}
-            width={400}
-            height={300}
-            className="w-full rounded-lg mb-6"
-          />
-          <h3 className="font-semibold text-xl mb-3">{card.title}</h3>
-          <p className="text-muted-foreground">{card.body}</p>
-        </div>
-      ))}
+    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {CARDS.map((card) => {
+        const Icon = CARD_ICONS[card.title]
+        return (
+          <Card
+            key={card.title}
+            className="w-full p-4 hover:border-primary/40 transition-border"
+          >
+            <div className="flex items-start gap-3 w-full">
+              <div
+                className={`rounded-xl p-2.5 flex items-center justify-center shrink-0 ${card.accent}`}
+              >
+                <Icon className="h-5 w-5" />
+              </div>
+              <CardContent className="pt-0 flex-1">
+                <CardTitle className="font-serif text-base font-bold mb-1">
+                  {card.title}
+                </CardTitle>
+                <CardDescription className="text-xs text-muted-foreground leading-relaxed">
+                  {card.body}
+                </CardDescription>
+              </CardContent>
+            </div>
+          </Card>
+        )
+      })}
     </div>
   )
 }

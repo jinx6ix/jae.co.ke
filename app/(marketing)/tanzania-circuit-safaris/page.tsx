@@ -1,6 +1,7 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 // app/tanzania-circuit-safaris/page.tsx
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { 
@@ -73,53 +74,11 @@ const fallbackImages = [
   "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?q=80&w=2000",
 ]
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
-  keywords: [
-    "tanzania safari circuit",
-    "serengeti migration safari",
-    "ngorongoro crater tour",
-    "kilimanjaro climbing",
-    "tarangire elephant safari",
-    "lake manyara tree lions",
-    "zanzibar beach holiday",
-    "northern circuit tanzania",
-    "multi-park tanzania safari",
-  ],
-  authors: [{ name: "Jae Travel Expeditions" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "/tanzania-circuit-safaris",
-    languages: {
-      "en-US": "/en-us/tanzania-circuit-safaris",
-      "en-GB": "/en-gb/tanzania-circuit-safaris",
-      "en-AU": "/en-au/tanzania-circuit-safaris",
-    },
-  },
-  openGraph: {
-    title: "Tanzania Circuit Safaris 2026 | Serengeti, Ngorongoro & Kilimanjaro",
-    description: "Witness the Great Migration, descend into Ngorongoro Crater, and climb Kilimanjaro. Multi-park Tanzania safaris.",
-    images: [{
-      url: "/og/tanzania-circuit-2026.jpg",
-      width: 1200,
-      height: 630,
-      alt: "Tanzania Safari - Serengeti Migration",
-    }],
-    locale: "en_US",
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Tanzania Circuit Safaris 2026 | Serengeti & Ngorongoro",
-    description: "Experience Tanzania's legendary northern circuit. Multi-park safaris.",
-    images: ["/twitter/tanzania-circuit.jpg"],
-    creator: "@jaetravel",
-  },
-}
+  path: "/tanzania-circuit-safaris",
+})
 
 // JSON-LD Schema
 const jsonLd = {
@@ -167,15 +126,7 @@ const jsonLd = {
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
+        
     export default function TanzaniaCircuitSafarisPage() {
   return (
     <>

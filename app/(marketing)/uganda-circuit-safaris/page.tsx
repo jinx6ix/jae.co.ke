@@ -1,6 +1,7 @@
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 // app/uganda-circuit-safaris/page.tsx
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { 
@@ -71,53 +72,11 @@ const fallbackImages = [
   "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?q=80&w=2000",
 ]
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
-  keywords: [
-    "uganda safari circuit",
-    "gorilla trekking uganda",
-    "bwindi gorilla safari",
-    "kibale chimpanzee tracking",
-    "queen elizabeth national park",
-    "murchison falls safari",
-    "uganda wildlife tours",
-    "pearl of africa safari",
-    "multi-park uganda itinerary",
-  ],
-  authors: [{ name: "Jae Travel Expeditions" }],
-  creator: "Jae Travel Expeditions",
-  publisher: "Jae Travel Expeditions",
-  metadataBase: new URL("https://www.jaetravel.co.ke"),
-  alternates: {
-    canonical: "/uganda-circuit-safaris",
-    languages: {
-      "en-US": "/en-us/uganda-circuit-safaris",
-      "en-GB": "/en-gb/uganda-circuit-safaris",
-      "en-AU": "/en-au/uganda-circuit-safaris",
-    },
-  },
-  openGraph: {
-    title: "Uganda Circuit Safaris 2026 | Gorillas, Chimps & Wildlife",
-    description: "Track mountain gorillas in Bwindi, chimpanzees in Kibale, and wildlife in Queen Elizabeth. Multi-park Uganda safaris.",
-    images: [{
-      url: "/og/uganda-circuit-2026.jpg",
-      width: 1200,
-      height: 630,
-      alt: "Uganda Safari - Mountain Gorilla",
-    }],
-    locale: "en_US",
-    type: "website",
-    siteName: "Jae Travel Expeditions",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Uganda Circuit Safaris 2026 | Gorillas & Wildlife",
-    description: "Track gorillas, chimps, and wildlife across Uganda's finest parks.",
-    images: ["/twitter/uganda-circuit.jpg"],
-    creator: "@jaetravel",
-  },
-}
+  path: "/uganda-circuit-safaris",
+})
 
 // JSON-LD Schema
 const jsonLd = {
@@ -165,15 +124,7 @@ const jsonLd = {
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
+        
     export default function UgandaCircuitSafarisPage() {
   return (
     <>

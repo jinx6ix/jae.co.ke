@@ -12,19 +12,16 @@
 //   - The data retention period changes for any system.
 // Last reviewed: 2026-09.
 
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/page-seo"
 import Link from "next/link"
 import JsonLd from "@/components/JsonLd"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Privacy Policy | JaeTravel Expeditions",
-  description:
-    "How JaeTravel Expeditions collects, uses, and protects your personal data — including our use of cookies, analytics, and third-party services.",
-  alternates: {
-    canonical: "https://www.jaetravel.co.ke/privacy",
-  },
-  robots: { index: true, follow: true },
-}
+  description: "How JaeTravel Expeditions collects, uses, and protects your personal data — including our use of cookies, analytics, and third-party services.",
+  path: "/privacy",
+})
 
 const lastUpdated = "2026-09-02"
 
@@ -42,15 +39,7 @@ const webPageSchema = {
 }
 
 
-    // Speakable Schema for Voice Readiness
-    const speakableSchema = {
-      "@context": "https://schema.org",
-      "@graph": [{
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", "h3", "#answer-summary", ".answer-text"]
-      }]
-    };
-    
+        
     export default function PrivacyPage() {
   return (
     <>

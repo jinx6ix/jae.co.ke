@@ -10,20 +10,10 @@ export async function GET() {
 User-agent: *
 Allow: /
 
-# ── Language subdirectories (all indexable) ──
-Allow: /fr/
-Allow: /de/
-Allow: /it/
-Allow: /hi/
-Allow: /ar/
-Allow: /zh/
-
 # ── Key content directories ──
 Allow: /tours/
-Allow: /tour/
 Allow: /budget-tours/
 Allow: /vehicle-hire/
-Allow: /vehicles/
 Allow: /destinations/
 Allow: /blog/
 Allow: /about/
@@ -58,7 +48,6 @@ Allow: /
 Sitemap: ${base}/sitemap-index.xml
 Sitemap: ${base}/sitemap.xml
 Sitemap: ${base}/sitemap-images.xml
-Sitemap: ${base}/sitemap-videos.xml
 Host: ${base}
 `
   return new Response(txt, {

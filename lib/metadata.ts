@@ -107,29 +107,44 @@ export const DESC_MIN = 120
  * that way deliberately); otherwise we append the brand and trim.
  */
 export function buildTitle(title: string, brand = "JaeTravel Expeditions"): string {
-  const clean = title.trim()
+  const clean = title.trim().replace(/\s+/g, " ")
   if (clean.length <= TITLE_MAX && clean.length >= TITLE_MIN) return clean
   if (clean.length > TITLE_MAX) {
-    // Prefer cutting at a word boundary.
     const cut = clean.slice(0, TITLE_MAX)
     const lastSpace = cut.lastIndexOf(" ")
     const trimmed = lastSpace > TITLE_MIN ? cut.slice(0, lastSpace) : cut
-    return trimmed.replace(/[\s\-–—|,]+$/, "")
+    return trimmed.replace(/[\s\-–—|,.:;]+$/, "")
   }
-  return `${clean} | ${brand}`
+  const hasBrand = /jaetravel/i.test(clean)
+  if (!hasBrand) {
+    const full = `${clean} | ${brand}`
+    if (full.length <= TITLE_MAX && full.length >= TITLE_MIN) return full
+    const shortBrand = `${clean} | JaeTravel`
+    if (shortBrand.length <= TITLE_MAX && shortBrand.length >= TITLE_MIN) return shortBrand
+    if (shortBrand.length > TITLE_MAX) {
+      const maxBase = TITLE_MAX - " | JaeTravel".length
+      const cut = clean.slice(0, maxBase)
+      const sp = cut.lastIndexOf(" ")
+      const base = (sp > 20 ? cut.slice(0, sp) : cut).replace(/[\s\-–—|,.:;]+$/, "")
+      return `${base} | JaeTravel`
+    }
+    return shortBrand
+  }
+  return clean
 }
 
 /** Build a meta description that fits the 120-155 character window. */
 export function buildDescription(description: string): string {
-  const clean = description.trim().replace(/\s+/g, " ")
-  if (clean.length <= DESC_MAX && clean.length >= DESC_MIN) return clean
-  if (clean.length > DESC_MAX) {
-    const cut = clean.slice(0, DESC_MAX)
-    const lastSpace = cut.lastIndexOf(" ")
-    const trimmed = lastSpace > DESC_MIN ? cut.slice(0, lastSpace) : cut
-    return `${trimmed.replace(/[\s\-–—|,]+$/, "")}.`
+  let clean = description.trim().replace(/\s+/g, " ")
+  if (clean.length < DESC_MIN) {
+    const suffix = " Plan your East Africa safari with Nairobi-based JaeTravel Expeditions today."
+    clean = `${clean.replace(/[.!?]+$/, "")}.${suffix}`
   }
-  return clean
+  if (clean.length <= DESC_MAX) return clean
+  const cut = clean.slice(0, DESC_MAX - 1)
+  const lastSpace = cut.lastIndexOf(" ")
+  const trimmed = lastSpace > DESC_MIN - 10 ? cut.slice(0, lastSpace) : cut
+  return `${trimmed.replace(/[\s\-–—|,.:;]+$/, "")}.`
 }
 
 /**
