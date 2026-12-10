@@ -32,7 +32,7 @@ export const vehicleHireFAQs: FAQItem[] = [
       acceptedAnswer: {
         "@type": "Answer",
         text: "Safari vehicle hire in Kenya starts from $80/day for a Toyota Hiace Safari Van (7 passengers) up to $180/day for a Range Rover Sport luxury 4x4. Our 4x4 Land Cruisers range from $95–$120/day. All rates include comprehensive insurance and 24/7 roadside assistance. Fuel is not included. A professional driver/guide is available for an additional $50–$80/day.",
-        dateCreated: "2026-01-01",
+        dateCreated: "2027-01-01",
         upvoteCount: 0,
       },
     },
@@ -45,7 +45,7 @@ export const vehicleHireFAQs: FAQItem[] = [
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes. All vehicles in our fleet are available with a professional, English-speaking safari driver/guide at an additional $50–$80/day depending on the vehicle. Our drivers are Kenya Professional Safari Guides Association (KPSGA) certified with 5–20 years' experience in wildlife guiding across Kenya, Tanzania, and Uganda.",
-        dateCreated: "2026-01-01",
+        dateCreated: "2027-01-01",
         upvoteCount: 0,
       },
     },
@@ -58,7 +58,7 @@ export const vehicleHireFAQs: FAQItem[] = [
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Toyota Land Cruiser Prado TX or 78 Series are the top choices for Masai Mara. Both feature pop-up roofs for 360° wildlife viewing, heavy-duty 4x4 systems for black-cotton soil and river crossings, and high ground clearance. For self-drive camping, our 4x4 Rooftop Tent Land Cruiser is ideal.",
-        dateCreated: "2026-01-01",
+        dateCreated: "2027-01-01",
         upvoteCount: 0,
       },
     },
@@ -71,7 +71,7 @@ export const vehicleHireFAQs: FAQItem[] = [
       acceptedAnswer: {
         "@type": "Answer",
         text: "Fuel is not included in the daily rate — vehicles are supplied with a full tank and must be returned full. Diesel is widely available across Kenya; we provide a refuelling map for remote areas. Our self-drive rooftop tent package includes a 130L long-range tank and spare jerry cans.",
-        dateCreated: "2026-01-01",
+        dateCreated: "2027-01-01",
         upvoteCount: 0,
       },
     },
@@ -84,7 +84,7 @@ export const vehicleHireFAQs: FAQItem[] = [
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes. All our vehicles are permitted for cross-border travel throughout East Africa. We handle COMESA insurance extensions, cross-border permits, and customs documentation. An additional cross-border fee applies; contact us for exact pricing for your itinerary.",
-        dateCreated: "2026-01-01",
+        dateCreated: "2027-01-01",
         upvoteCount: 0,
       },
     },
@@ -97,7 +97,7 @@ export const vehicleHireFAQs: FAQItem[] = [
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes. Our Wheelchair Accessible Safari Van is certified with a hydraulic folding ramp (500 kg SWL), 4-point wheelchair tie-down system, pop-up roof, and an accessibility-trained driver — ensuring fully inclusive game drives in Masai Mara, Amboseli, and Nairobi National Park.",
-        dateCreated: "2026-01-01",
+        dateCreated: "2027-01-01",
         upvoteCount: 0,
       },
     },
@@ -111,7 +111,7 @@ export const vehicleHireFAQs: FAQItem[] = [
       acceptedAnswer: {
         "@type": "Answer",
         text: "For self-drive safari vehicle hire you need: a valid driver's licence (an international driving permit is strongly recommended), your passport, and a credit or debit card for the refundable security deposit. The minimum age for self-drive is 23 years. For cross-border travel we assist with all additional permits. Guided hire (with driver) requires no licence — just your passport and payment.",
-        dateCreated: "2026-01-01",
+        dateCreated: "2027-01-01",
         upvoteCount: 0,
       },
     },
@@ -124,7 +124,7 @@ export const vehicleHireFAQs: FAQItem[] = [
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes. All of our 4x4 safari Land Cruisers and safari vans are fitted with full-length pop-up roofs for standing game viewing and wildlife photography. The pop-up roofs provide 360° panoramic views of wildlife — essential for spotting predators in tall grass. Even our Wheelchair Accessible Safari Van has a pop-up roof so that all passengers, regardless of mobility, can enjoy the full game-drive experience.",
-        dateCreated: "2026-01-01",
+        dateCreated: "2027-01-01",
         upvoteCount: 0,
       },
     },
@@ -154,5 +154,8 @@ export function buildVehicleHireMetadata(): Metadata {
     title: "Safari Vehicle Hire Kenya | 4x4 Safari Vehicle Rental",
     description:
       "Hire safari vehicles in Kenya from $80 per day. 4x4 Land Cruisers and tour vans for Masai Mara, Amboseli and Tsavo, with driver or self-drive.",
+    alternates: {
+      canonical: "https://www.jaetravel.co.ke/vehicle-hire",
+    },
   }
 }

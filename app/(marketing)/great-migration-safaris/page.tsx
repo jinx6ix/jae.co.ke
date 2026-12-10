@@ -47,10 +47,10 @@ import JsonLd from "@/components/JsonLd"
 
 const CONFIG = {
   slug: "great-migration-safaris",
-  title: "Great Migration Safaris 2026 | Masai Mara & Serengeti River Crossings | Jae Travel Expeditions",
-  description: "Witness the 2026 Great Wildebeest Migration – Mara River crossings peak Aug–Sep, calving Jan–Mar. Masai Mara & Serengeti private safaris from $1,200 USD. Kenya-based operator with local expertise.",
+  title: "Great Migration Safaris 2027 | Masai Mara & Serengeti River Crossings | Jae Travel Expeditions",
+  description: "Witness the 2027 Great Wildebeest Migration – Mara River crossings peak Aug–Sep, calving Jan–Mar. Masai Mara & Serengeti private safaris from $1,200 USD. Kenya-based operator with local expertise.",
   h1: "Great Migration",
-  h1Sub: "Safaris 2026",
+  h1Sub: "Safaris 2027",
   subtitle: "1.5+ Million Wildebeest – Epic River Crossings, Calving Drama & Predator Action Across Kenya & Tanzania",
   featuredToursTitle: "Great Migration Safari Packages",
   filterFn: (tour: any) => 
@@ -77,12 +77,12 @@ export const metadata: Metadata = buildPageMetadata({
   image: "/media/1-day-maasai-mara-1200x630.webp",
   imageAlt: "Great Migration Wildebeest Crossing Mara River",
   keywords: [
-    "great migration safaris 2026",
-    "masai mara river crossings 2026",
+    "great migration safaris 2027",
+    "masai mara river crossings 2027",
     "serengeti wildebeest migration august september",
     "great migration calving season january march",
     "masai mara serengeti migration packages",
-    "best time great migration 2026",
+    "best time great migration 2027",
     "mara river crossings safari kenya",
     "wildebeest migration tanzania kenya",
     "Jae Travel migration safaris",
@@ -114,7 +114,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/great-migration-safaris#product",
-      name: "Great Migration Safari Packages 2026",
+      name: "Great Migration Safari Packages 2027",
       description: "Private guided safaris tracking the Great Migration across Masai Mara and Serengeti.",
       brand: {
         "@type": "Brand",
@@ -126,8 +126,8 @@ const jsonLd = {
         highPrice: "8500",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: "18",
       },
     },
@@ -164,7 +164,7 @@ const jsonLd = {
         type="category"
         slug="great-migration-safaris"
         categoryOpts={{
-          title: "Great Migration Safaris East Africa 2026",
+          title: "Great Migration Safaris East Africa 2027",
           description: "Witness the greatest wildlife spectacle on Earth. Masai Mara and Serengeti packages.",
           image: "/media/1-day-maasai-mara-1200x630.webp",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("migration") || t.title?.toLowerCase().includes("migration") || t.description?.toLowerCase().includes("migration")) : [],
@@ -220,7 +220,7 @@ const jsonLd = {
               <li><span className="text-gray-300">/</span></li>
               <li><Link href="/kenya-tanzania" className="hover:text-amber-600 transition">Kenya & Tanzania</Link></li>
               <li><span className="text-gray-300">/</span></li>
-              <li className="text-gray-900 font-medium">Great Migration Safaris 2026</li>
+              <li className="text-gray-900 font-medium">Great Migration Safaris 2027</li>
             </ol>
           </nav>
           
@@ -291,7 +291,7 @@ const jsonLd = {
               >
                 <Link href="/tours/masai-mara-luxury-safari">
                   <Calendar className="mr-3 h-5 w-5" /> 
-                  View 2026 Packages
+                  View 2027 Packages
                 </Link>
               </Button>
               
@@ -361,7 +361,7 @@ const jsonLd = {
                 <div className="bg-white/5 backdrop-blur rounded-3xl p-8 border border-white/10">
                   <h3 className="text-2xl font-medium mb-6 flex items-center gap-3">
                     <Info className="h-5 w-5 text-amber-300" />
-                    2026 Migration Facts
+                    2027 Migration Facts
                   </h3>
                   
                   <div className="space-y-4">
@@ -398,7 +398,7 @@ const jsonLd = {
             <LiveWildlifeReport />
           </section>
           
-          {/* ========== MIGRATION FORECAST 2026 ========== */}
+          {/* ========== MIGRATION FORECAST 2027 ========== */}
           <section className="mb-40">
             <div className="text-center max-w-3xl mx-auto mb-16">
               <span className="inline-block text-xs uppercase tracking-wider text-amber-600 mb-4">
@@ -406,7 +406,7 @@ const jsonLd = {
               </span>
               
               <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
-                Migration Forecast 2026
+                Migration Forecast 2027
               </h2>
               
               <p className="text-lg text-gray-600 leading-relaxed">
@@ -475,7 +475,7 @@ const jsonLd = {
                   location="Masai Mara / Serengeti"
                   imageUrl={tour.image ? `https://www.jaetravel.co.ke${tour.image}` : fallbackImages[index % fallbackImages.length]}
                   checkInText="All park fees included"
-                  href={tour.url || `/tours/${tour.slug || "great-migration-2026"}`}
+                  href={tour.url || `/tours/${tour.slug || "great-migration-2027"}`}
                   badge={index === 0 ? "Best Seller" : index === 1 ? "Top Rated" : undefined}
                 />
               ))}
@@ -550,7 +550,7 @@ const jsonLd = {
             <div className="bg-gray-50 rounded-3xl p-12 md:p-16">
               <div className="text-center max-w-3xl mx-auto mb-12">
                 <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
-                  Pro Tips for 2026
+                  Pro Tips for 2027
                 </h2>
                 <p className="text-gray-600">Insider knowledge from guides who've spent decades following the herds.</p>
               </div>

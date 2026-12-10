@@ -159,7 +159,7 @@ const MigrationCalendar = () => {
       <div className="bg-gradient-to-r from-amber-600 to-amber-700 px-8 py-6 text-white">
         <div className="flex items-center gap-3 mb-2">
           <CalendarDays className="h-8 w-8" />
-          <h3 className="text-2xl font-bold">Great Migration Calendar 2026</h3>
+          <h3 className="text-2xl font-bold">Great Migration Calendar 2027</h3>
         </div>
         <p className="text-amber-100 max-w-3xl">
           Track the wildebeest herds month-by-month. Plan your safari for river crossings (Aug-Sep) or calving season (Jan-Mar).
@@ -195,7 +195,7 @@ const MigrationCalendar = () => {
         <table className="w-full">
           <thead>
             <tr className="bg-gray-50 border-b-2 border-gray-200">
-              <th className="text-left py-5 px-6 font-bold text-gray-900">Month 2026</th>
+              <th className="text-left py-5 px-6 font-bold text-gray-900">Month 2027</th>
               <th className="text-left py-5 px-6 font-bold text-gray-900">Primary Region</th>
               <th className="text-left py-5 px-6 font-bold text-gray-900">Key Event</th>
               <th className="text-left py-5 px-6 font-bold text-gray-900">Crowd Density</th>
@@ -299,7 +299,7 @@ const MigrationCalendar = () => {
         <div className="flex items-start gap-3 text-sm text-gray-700">
           <Info className="h-5 w-5 text-amber-600 flex-shrink-0 mt-0.5" />
           <div>
-            <p className="font-medium mb-1">Important Notes for 2026 Planning:</p>
+            <p className="font-medium mb-1">Important Notes for 2027 Planning:</p>
             <ul className="list-disc list-inside space-y-1 text-gray-600">
               <li>Migration patterns are natural and may vary slightly year-to-year based on rainfall</li>
               <li>Book peak months (July-October) 8-10 months in advance for best camp availability</li>

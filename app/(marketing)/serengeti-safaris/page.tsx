@@ -44,11 +44,11 @@ import JsonLd from "@/components/JsonLd"
 
 const CONFIG = {
   slug: "serengeti-safaris",
-  title: "Serengeti Safaris 2026 | Great Migration & Luxury Tours | Jae Travel Expeditions",
+  title: "Serengeti Safaris 2027 | Great Migration & Luxury Tours | Jae Travel Expeditions",
   description: "Expert-guided Serengeti safaris from Kenya & Tanzania. Track the Great Migration river crossings, witness the Big Five. Licensed East African operator based in Nairobi. Book direct for best rates.",
-  h1: "Serengeti Safaris 2026",
+  h1: "Serengeti Safaris 2027",
   subtitle: "Witness the Great Migration from Kenya & Tanzania – River Crossings, Big Five & Luxury Camps",
-  featuredToursTitle: "2026 Serengeti Safari Packages",
+  featuredToursTitle: "2027 Serengeti Safari Packages",
   filterFn: (tour: any) => 
     tour.destinations?.includes("serengeti") || 
     tour.tags?.includes("migration") && tour.destinations?.includes("tanzania"),
@@ -67,10 +67,10 @@ export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
   path: "/serengeti-safaris",
-  image: "/og/serengeti-safaris-2026.jpg",
+  image: "/og/serengeti-safaris-2027.jpg",
   imageAlt: "Serengeti Great Migration Safari",
   keywords: [
-    "serengeti safaris 2026",
+    "serengeti safaris 2027",
     "great migration river crossings",
     "serengeti luxury tours",
     "kenya to serengeti safari",
@@ -123,7 +123,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/serengeti-safaris#product",
-      name: "Serengeti Safari Packages 2026",
+      name: "Serengeti Safari Packages 2027",
       description: "Private guided Serengeti safaris tracking the Great Migration, Big Five, and river crossings.",
       brand: {
         "@type": "Brand",
@@ -135,8 +135,8 @@ const jsonLd = {
         highPrice: "8500",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: "15",
         offers: pageTours.map(tour => ({
           "@type": "Offer",
@@ -229,7 +229,7 @@ const jsonLd = {
         type="category"
         slug="serengeti-safaris"
         categoryOpts={{
-          title: "Serengeti Safari Tours Tanzania 2026",
+          title: "Serengeti Safari Tours Tanzania 2027",
           description: "Complete Serengeti safari packages. Great Migration, Big Five, and luxury tented camps.",
           image: "/tanzania-serengeti.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("serengeti") || t.title?.toLowerCase().includes("serengeti") || t.description?.toLowerCase().includes("serengeti")) : [],
@@ -287,7 +287,7 @@ const jsonLd = {
               <li><span className="text-gray-300">/</span></li>
               <li><Link href="/tanzania" className="hover:text-amber-600 transition">Tanzania</Link></li>
               <li><span className="text-gray-300">/</span></li>
-              <li className="text-gray-900 font-medium">Serengeti Safaris 2026</li>
+              <li className="text-gray-900 font-medium">Serengeti Safaris 2027</li>
             </ol>
           </nav>
           
@@ -313,7 +313,7 @@ const jsonLd = {
             <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-light leading-none mb-8 text-gray-900 tracking-tight">
               Serengeti
               <span className="block text-amber-600 text-4xl sm:text-5xl md:text-6xl mt-4 font-medium">
-                Safaris 2026
+                Safaris 2027
               </span>
             </h1>
 
@@ -358,7 +358,7 @@ const jsonLd = {
               >
                 <Link href="/tours/serengeti-migration-tour">
                   <Calendar className="mr-3 h-5 w-5" /> 
-                  View 2026 Packages
+                  View 2027 Packages
                 </Link>
               </Button>
               
@@ -474,7 +474,7 @@ const jsonLd = {
             <LiveWildlifeReport />
           </section>
           
-          {/* ========== MIGRATION FORECAST 2026 ========== */}
+          {/* ========== MIGRATION FORECAST 2027 ========== */}
           <section className="mb-40">
             <div className="text-center max-w-3xl mx-auto mb-16">
               <span className="inline-block text-xs uppercase tracking-wider text-amber-600 mb-4">
@@ -482,7 +482,7 @@ const jsonLd = {
               </span>
               
               <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
-                Migration Forecast 2026
+                Migration Forecast 2027
               </h2>
               
               <p className="text-lg text-gray-600 leading-relaxed">
@@ -551,7 +551,7 @@ const jsonLd = {
                   location="Serengeti National Park, Tanzania"
                   imageUrl={tour.image ? `https://www.jaetravel.co.ke${tour.image}` : fallbackImages[index % fallbackImages.length]}
                   checkInText="All park fees included"
-                  href={tour.url || `/tours/${tour.slug || "serengeti-2026"}`}
+                  href={tour.url || `/tours/${tour.slug || "serengeti-2027"}`}
                   badge={index === 0 ? "Best Seller" : index === 1 ? "Top Rated" : undefined}
                 />
               ))}

@@ -29,12 +29,12 @@ const posts = []
 // 1. "what are the best vacation packages for maasai mara in narok county, kenya?"
 posts.push({
   slug: 'best-vacation-packages-maasai-mara-narok-county-kenya',
-  title: 'Maasai Mara Vacation Packages Worth Booking in 2026',
+  title: 'Maasai Mara Vacation Packages Worth Booking in 2027',
   metaTitle: 'Best Vacation Packages for Maasai Mara in Narok County, Kenya',
-  metaDescription: 'What are the best vacation packages for Maasai Mara in Narok County, Kenya? Compare our 3-day to 7-day itineraries and price tiers for 2026.',
+  metaDescription: 'What are the best vacation packages for Maasai Mara in Narok County, Kenya? Compare our 3-day to 7-day itineraries and price tiers for 2027.',
   excerpt: 'Looking for vacation packages for Maasai Mara in Narok County? Here is how to pick between 3-day, 5-day, and 7-day itineraries based on season and budget.',
   category: 'Destinations',
-  keywords: ['vacation packages maasai mara', 'narok county safaris', 'maasai mara tours 2026', 'kenya vacation deals'],
+  keywords: ['vacation packages maasai mara', 'narok county safaris', 'maasai mara tours 2027', 'kenya vacation deals'],
   heroImage: null,
   relatedTours: ['tours/masai-mara-safari-adventure', 'tours/masai-mara-luxury-safari', 'budget-tours/3-day-masai-mara-budget-safari'],
   content: [
@@ -479,7 +479,7 @@ posts.push({
   relatedTours: ['tours/accessible-masai-mara-safari', 'tours/kenya-disability-safari', 'tours/wheelchair-accessible-safari-vehicle'],
   content: [
     '## Three Things That Matter',
-    'Whether a safari is wheelchair accessible depends on three things: the vehicle, the lodge, and the park road. A trip can be fully accessible in one and completely inaccessible in another. The good news is that, in 2026, all three can be made to work together with the right operator.',
+    'Whether a safari is wheelchair accessible depends on three things: the vehicle, the lodge, and the park road. A trip can be fully accessible in one and completely inaccessible in another. The good news is that, in 2027, all three can be made to work together with the right operator.',
     '## The Vehicle',
     `Custom-built accessible safari vehicles are the single most important piece of the puzzle. Our ${link('Wheelchair Accessible Safari Vehicle', '/tours/wheelchair-accessible-safari-vehicle')} has a hydraulic lift at the rear, an in-vehicle wheelchair lock, and a pop-top roof that opens at the same height as the wheelchair seat. The passenger does not need to transfer at any point during the game drive.`,
     '## The Lodge',
@@ -570,7 +570,7 @@ posts.push({
 posts.push({
   slug: 'safari-lodges-kenya-known-for-accessibility',
   title: 'Safari Lodges in Kenya Known for Accessibility',
-  metaTitle: 'Safari Lodges in Kenya Known for Accessibility (2026 List)',
+  metaTitle: 'Safari Lodges in Kenya Known for Accessibility (2027 List)',
   metaDescription: 'What safari lodges in Kenya are known for accessibility? A vetted list of fully accessible lodges in the Mara, Amboseli, Nakuru, and Laikipia, with package options.',
   excerpt: 'A vetted list of safari lodges in Kenya known for accessibility, with specific room numbers, ramp widths, and shower types for each property.',
   category: 'Accessibility',
@@ -597,7 +597,7 @@ posts.push({
 posts.push({
   slug: 'safari-lodges-kenya-recognized-for-accessibility',
   title: 'Safari Lodges in Kenya Recognized for Accessibility',
-  metaTitle: 'Safari Lodges Recognized for Accessibility (Kenya 2026)',
+  metaTitle: 'Safari Lodges Recognized for Accessibility (Kenya 2027)',
   metaDescription: 'Which safari lodges in Kenya are recognized for their accessibility? A curated list with room specs, ramp widths, and the safari packages built around each one.',
   excerpt: 'A curated list of safari lodges in Kenya recognized for accessibility, with the specific rooms, the ramp widths, and the safari packages that include them.',
   category: 'Accessibility',

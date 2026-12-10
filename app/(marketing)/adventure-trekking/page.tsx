@@ -48,11 +48,11 @@ import JsonLd from "@/components/JsonLd"
 
 const CONFIG = {
   slug: "adventure-trekking",
-  title: "Adventure Trekking 2026 | Kilimanjaro, Kenya & Rwenzori",
+  title: "Adventure Trekking 2027 | Kilimanjaro, Kenya & Rwenzori",
   description:
     "Climb Kilimanjaro, Mount Kenya & Rwenzori with expert guides. Safe, guided East Africa treks and summit experiences from $1,100.",
   h1: "Adventure & Trekking",
-  h1Sub: "2026",
+  h1Sub: "2027",
   subtitle: "Conquer Africa's Highest Peaks – Kilimanjaro, Mount Kenya & the Mountains of the Moon",
   featuredToursTitle: "Adventure & Trekking Packages",
   filterFn: (tour: any) => 
@@ -109,7 +109,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/adventure-trekking#product",
-      name: "Adventure & Trekking Packages 2026",
+      name: "Adventure & Trekking Packages 2027",
       description: "Guided treks to East Africa's highest peaks including Kilimanjaro, Mount Kenya, and Rwenzori.",
       brand: {
         "@type": "Brand",
@@ -121,8 +121,8 @@ const jsonLd = {
         highPrice: "3800",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: adventureTours.length.toString(),
       },
     },
@@ -192,7 +192,7 @@ const jsonLd = {
               <li><span className="text-gray-300">/</span></li>
               <li><Link href="/safari-types" className="hover:text-orange-600 transition">Safari Types</Link></li>
               <li><span className="text-gray-300">/</span></li>
-              <li className="text-gray-900 font-medium">Adventure & Trekking 2026</li>
+              <li className="text-gray-900 font-medium">Adventure & Trekking 2027</li>
             </ol>
           </nav>
           

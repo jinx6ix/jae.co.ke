@@ -49,11 +49,11 @@ import JsonLd from "@/components/JsonLd"
 
 const CONFIG = {
   slug: "amboseli-safaris",
-  title: "Amboseli Safari 2026 | Elephants & Kilimanjaro Views",
+  title: "Amboseli Safari 2027 | Elephants & Kilimanjaro Views",
   description:
-    "Amboseli 2026 safari: elephants, newborn calves & Mount Kilimanjaro views. Private 4x4 game drives from Nairobi. From $1,150 all-inclusive.",
+    "Amboseli 2027 safari: elephants, newborn calves & Mount Kilimanjaro views. Private 4x4 game drives from Nairobi. From $1,150 all-inclusive.",
   h1: "Amboseli Safaris",
-  h1Sub: "2026",
+  h1Sub: "2027",
   subtitle: "Where Massive Elephant Families Meet Africa's Tallest Mountain – Baby Boom Continues with 220+ New Calves",
   featuredToursTitle: "Amboseli Safari Packages",
   filterFn: (tour: any) => 
@@ -78,12 +78,12 @@ export const metadata: Metadata = buildPageMetadata({
   image: "/media/Amboseli-National-Park-1200x630.webp",
   imageAlt: "Elephants with Mount Kilimanjaro Amboseli Kenya",
   keywords: [
-    "amboseli safaris 2026",
-    "amboseli elephant baby boom 2026",
-    "best amboseli safari from nairobi 2026",
+    "amboseli safaris 2027",
+    "amboseli elephant baby boom 2027",
+    "best amboseli safari from nairobi 2027",
     "amboseli kilimanjaro safari package",
-    "private amboseli safari 2026",
-    "amboseli national park safari prices 2026",
+    "private amboseli safari 2027",
+    "amboseli national park safari prices 2027",
     "kenya elephant safari",
     "mount kilimanjaro view safari",
   ],
@@ -114,7 +114,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/amboseli-safaris#product",
-      name: "Amboseli Safari Packages 2026",
+      name: "Amboseli Safari Packages 2027",
       description: "Private guided safaris to Amboseli National Park featuring elephant families and Kilimanjaro views.",
       brand: {
         "@type": "Brand",
@@ -126,8 +126,8 @@ const jsonLd = {
         highPrice: "2800",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: "10",
       },
     },
@@ -139,7 +139,7 @@ const jsonLd = {
         {
           "@type": "TouristDestination",
           name: "Amboseli National Park",
-          description: "Home to over 2,000 elephants with 220+ new calves in 2025-2026",
+          description: "Home to over 2,000 elephants with 220+ new calves in 2025-2027",
         },
         {
           "@type": "TouristDestination",
@@ -216,7 +216,7 @@ const jsonLd = {
               <li><span className="text-gray-300">/</span></li>
               <li><Link href="/kenya" className="hover:text-green-600 transition">Kenya</Link></li>
               <li><span className="text-gray-300">/</span></li>
-              <li className="text-gray-900 font-medium">Amboseli Safaris 2026</li>
+              <li className="text-gray-900 font-medium">Amboseli Safaris 2027</li>
             </ol>
           </nav>
           
@@ -287,7 +287,7 @@ const jsonLd = {
               >
                 <Link href="/tours/amboseli-elephant-safari">
                   <Calendar className="mr-3 h-5 w-5" /> 
-                  View 2026 Packages
+                  View 2027 Packages
                 </Link>
               </Button>
               
@@ -342,7 +342,7 @@ const jsonLd = {
                   <div className="space-y-6">
                     {[
                       "Expert guides who know individual elephant families by name",
-                      "Track the 2025-2026 baby boom - 220+ new calves",
+                      "Track the 2025-2027 baby boom - 220+ new calves",
                       "Perfect timing for Kilimanjaro sunrise photography",
                     ].map((item, i) => (
                       <div key={i} className="flex items-start gap-4">
@@ -357,7 +357,7 @@ const jsonLd = {
                 <div className="bg-white/5 backdrop-blur rounded-3xl p-8 border border-white/10">
                   <h3 className="text-2xl font-medium mb-6 flex items-center gap-3">
                     <Info className="h-5 w-5 text-green-300" />
-                    2026 Amboseli Facts
+                    2027 Amboseli Facts
                   </h3>
                   
                   <div className="space-y-4">
@@ -432,7 +432,7 @@ const jsonLd = {
               </span>
               
               <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
-                The 2025-2026 Baby Boom
+                The 2025-2027 Baby Boom
               </h2>
               
               <p className="text-lg text-gray-600 leading-relaxed">
@@ -452,7 +452,7 @@ const jsonLd = {
                   </div>
                 </div>
                 <p className="text-gray-700">
-                  The boom continues into 2026 with fresh arrivals already recorded. Expect to see playful youngsters splashing in swamps, nursing, and learning from experienced matriarchs.
+                  The boom continues into 2027 with fresh arrivals already recorded. Expect to see playful youngsters splashing in swamps, nursing, and learning from experienced matriarchs.
                 </p>
               </div>
               
@@ -567,7 +567,7 @@ const jsonLd = {
             <div className="bg-gray-50 rounded-3xl p-12 md:p-16">
               <div className="text-center max-w-3xl mx-auto mb-12">
                 <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
-                  Pro Tips for 2026
+                  Pro Tips for 2027
                 </h2>
                 <p className="text-gray-600">Insider knowledge for the perfect Amboseli safari.</p>
               </div>
@@ -628,7 +628,7 @@ const jsonLd = {
                   location="Amboseli, Kenya"
                   imageUrl={tour.image ? `https://www.jaetravel.co.ke${tour.image}` : fallbackImages[index % fallbackImages.length]}
                   checkInText="All park fees included"
-                  href={tour.url || `/tours/${tour.slug || "amboseli-2026"}`}
+                  href={tour.url || `/tours/${tour.slug || "amboseli-2027"}`}
                   badge={index === 0 ? "Best Seller" : index === 1 ? "Top Rated" : undefined}
                 />
               ))}

@@ -45,11 +45,11 @@ import JsonLd from "@/components/JsonLd"
 
 const CONFIG = {
   slug: "ngorongoro-safaris",
-  title: "Ngorongoro Crater Safari 2026 | Tanzania Big Five Tour",
+  title: "Ngorongoro Crater Safari 2027 | Tanzania Big Five Tour",
   description:
-    "Explore Ngorongoro Crater in 2026. See the Big Five, black rhinos, lions & elephants. Luxury rim lodges & private 4x4 safaris from Arusha.",
+    "Explore Ngorongoro Crater in 2027. See the Big Five, black rhinos, lions & elephants. Luxury rim lodges & private 4x4 safaris from Arusha.",
   h1: "Ngorongoro Crater",
-  h1Sub: "Safaris 2026",
+  h1Sub: "Safaris 2027",
   subtitle: "UNESCO Caldera – Africa's Garden of Eden with Unmatched Wildlife Density & Black Rhino Sightings",
   featuredToursTitle: "Ngorongoro Crater Safari Packages",
   filterFn: (tour: any) => 
@@ -99,7 +99,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/ngorongoro-safaris#product",
-      name: "Ngorongoro Crater Safari Packages 2026",
+      name: "Ngorongoro Crater Safari Packages 2027",
       description: "Private guided safaris in Ngorongoro Crater, tracking black rhinos and the Big Five.",
       brand: {
         "@type": "Brand",
@@ -111,8 +111,8 @@ const jsonLd = {
         highPrice: "4500",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: "12",
       },
     },
@@ -201,7 +201,7 @@ const jsonLd = {
               <li><span className="text-gray-300">/</span></li>
               <li><Link href="/tanzania" className="hover:text-emerald-600 transition">Tanzania</Link></li>
               <li><span className="text-gray-300">/</span></li>
-              <li className="text-gray-900 font-medium">Ngorongoro Crater Safaris 2026</li>
+              <li className="text-gray-900 font-medium">Ngorongoro Crater Safaris 2027</li>
             </ol>
           </nav>
           
@@ -272,7 +272,7 @@ const jsonLd = {
               >
                 <Link href="/tours/ngorongoro-crater-safari">
                   <Calendar className="mr-3 h-5 w-5" /> 
-                  View 2026 Packages
+                  View 2027 Packages
                 </Link>
               </Button>
               
@@ -342,7 +342,7 @@ const jsonLd = {
                 <div className="bg-white/5 backdrop-blur rounded-3xl p-8 border border-white/10">
                   <h3 className="text-2xl font-medium mb-6 flex items-center gap-3">
                     <Info className="h-5 w-5 text-emerald-300" />
-                    Crater Facts 2026
+                    Crater Facts 2027
                   </h3>
                   
                   <div className="space-y-4">
@@ -437,7 +437,7 @@ const jsonLd = {
                   location="Ngorongoro Crater, Tanzania"
                   imageUrl={tour.image ? `https://www.jaetravel.co.ke${tour.image}` : fallbackImages[index % fallbackImages.length]}
                   checkInText="All park fees included"
-                  href={tour.url || `/tours/${tour.slug || "ngorongoro-2026"}`}
+                  href={tour.url || `/tours/${tour.slug || "ngorongoro-2027"}`}
                   badge={index === 0 ? "Best Seller" : index === 1 ? "Top Rated" : undefined}
                 />
               ))}

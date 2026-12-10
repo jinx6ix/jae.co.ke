@@ -1,7 +1,7 @@
 # SAGE SEO/AEO/GEO Report
 
 **URL:** https://www.jaetravel.co.ke/tours/masai-mara-luxury-safari
-**Date:** 11/11/2026, 11:57:51 AM
+**Date:** 11/11/2027, 11:57:51 AM
 **Overall Score:** 71/100 (Grade: B)
 
 ---

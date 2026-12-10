@@ -50,11 +50,11 @@ import JsonLd from "@/components/JsonLd"
 
 const CONFIG = {
   slug: "birdwatching-safaris-east-africa",
-  title: "Birdwatching Safaris Kenya 2026 | 1,400+ Bird Species",
+  title: "Birdwatching Safaris Kenya 2027 | 1,400+ Bird Species",
   description:
-    "2026 birdwatching safaris in Kenya, Tanzania & Uganda. See flamingos, shoebills & migratory birds. Expert guides. From $450.",
+    "2027 birdwatching safaris in Kenya, Tanzania & Uganda. See flamingos, shoebills & migratory birds. Expert guides. From $450.",
   h1: "Birdwatching Safaris",
-  h1Sub: "East Africa 2026",
+  h1Sub: "East Africa 2027",
   subtitle: "Over 1,400 Species – Migratory Wonders, Flamingo Spectacles & Rare Gems Across Kenya, Tanzania & Uganda",
   featuredToursTitle: "Birdwatching Safari Packages",
   filterFn: (tour: any) => 
@@ -81,16 +81,16 @@ export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
   path: "/birdwatching-safaris-east-africa",
-  image: "/og/birdwatching-east-africa-2026.jpg",
+  image: "/og/birdwatching-east-africa-2027.jpg",
   imageAlt: "Birdwatching Safari East Africa - Flamingos at Lake Nakuru",
   keywords: [
-    "birdwatching safaris east africa 2026",
-    "birding kenya tanzania uganda 2026",
-    "lake nakuru flamingos tour 2026",
+    "birdwatching safaris east africa 2027",
+    "birding kenya tanzania uganda 2027",
+    "lake nakuru flamingos tour 2027",
     "shoebill uganda birdwatching",
     "migratory birds east africa november april",
     "lilac breasted roller serengeti safari",
-    "best birdwatching east africa 2026",
+    "best birdwatching east africa 2027",
     "kibale forest birding uganda",
     "Jae Travel birdwatching safaris",
     "rift valley birding safari",
@@ -121,7 +121,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/birdwatching-safaris-east-africa#product",
-      name: "Birdwatching Safari Packages 2026",
+      name: "Birdwatching Safari Packages 2027",
       description: "Expert-guided birding safaris across Kenya, Tanzania and Uganda targeting 1,400+ species.",
       brand: {
         "@type": "Brand",
@@ -133,8 +133,8 @@ const jsonLd = {
         highPrice: "3500",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: "15",
       },
     },
@@ -227,7 +227,7 @@ const jsonLd = {
               <li><span className="text-gray-300">/</span></li>
               <li><Link href="/east-africa" className="hover:text-emerald-600 transition">East Africa</Link></li>
               <li><span className="text-gray-300">/</span></li>
-              <li className="text-gray-900 font-medium">Birdwatching Safaris 2026</li>
+              <li className="text-gray-900 font-medium">Birdwatching Safaris 2027</li>
             </ol>
           </nav>
           
@@ -298,7 +298,7 @@ const jsonLd = {
               >
                 <Link href="/tours">
                   <Calendar className="mr-3 h-5 w-5" /> 
-                  View 2026 Packages
+                  View 2027 Packages
                 </Link>
               </Button>
               
@@ -368,7 +368,7 @@ const jsonLd = {
                 <div className="bg-white/5 backdrop-blur rounded-3xl p-8 border border-white/10">
                   <h3 className="text-2xl font-medium mb-6 flex items-center gap-3">
                     <Info className="h-5 w-5 text-emerald-300" />
-                    2026 Birding Hotspots
+                    2027 Birding Hotspots
                   </h3>
                   
                   <div className="space-y-4">
@@ -577,7 +577,7 @@ const jsonLd = {
             <div className="bg-gray-50 rounded-3xl p-12 md:p-16">
               <div className="text-center max-w-3xl mx-auto mb-12">
                 <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
-                  Pro Tips for 2026
+                  Pro Tips for 2027
                 </h2>
                 <p className="text-gray-600">Insider knowledge from our ornithologist guides.</p>
               </div>
@@ -638,7 +638,7 @@ const jsonLd = {
                   location={tour.location || "East Africa"}
                   imageUrl={tour.image ? `https://www.jaetravel.co.ke${tour.image}` : fallbackImages[index % fallbackImages.length]}
                   checkInText="All park fees included"
-                  href={tour.url || `/tours/${tour.slug || "birdwatching-2026"}`}
+                  href={tour.url || `/tours/${tour.slug || "birdwatching-2027"}`}
                   badge={index === 0 ? "Best Seller" : index === 1 ? "Top Rated" : undefined}
                 />
               ))}

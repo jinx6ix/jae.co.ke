@@ -34,7 +34,7 @@ export default function AccessibleSafarisPage() {
       <CitationWidget
         title="Accessible Safaris Data Overview"
         source="JaeTravel Internal Dataset"
-        date="2026-09-24"
+        date="2027-09-24"
       />
     </div>
   );

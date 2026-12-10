@@ -45,11 +45,11 @@ import JsonLd from "@/components/JsonLd"
 
 const CONFIG = {
   slug: "uganda-circuit-safaris",
-  title: "Uganda Circuit Safaris 2026 | Gorillas & Wildlife Tours",
+  title: "Uganda Circuit Safaris 2027 | Gorillas & Wildlife Tours",
   description:
     "Explore Uganda safaris: gorilla trekking in Bwindi, chimp tracking in Kibale & wildlife in Queen Elizabeth. 5–12 day guided tours.",
   h1: "Uganda Circuit",
-  h1Sub: "Safaris 2026",
+  h1Sub: "Safaris 2027",
   subtitle: "The Pearl of Africa – Gorilla Trekking, Chimpanzee Tracking & Savanna Wildlife Across Uganda's Finest Parks",
   featuredToursTitle: "Uganda Circuit Packages",
   filterFn: (tour: any) => 
@@ -103,7 +103,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/uganda-circuit-safaris#product",
-      name: "Uganda Circuit Safari Packages 2026",
+      name: "Uganda Circuit Safari Packages 2027",
       description: "Multi-park guided safaris across Uganda's premier national parks.",
       brand: {
         "@type": "Brand",
@@ -115,8 +115,8 @@ const jsonLd = {
         highPrice: "5800",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: ugandaTours.length.toString(),
       },
     },
@@ -132,7 +132,7 @@ const jsonLd = {
         type="category"
         slug="uganda-circuit-safaris"
         categoryOpts={{
-          title: "Uganda Safari Tours 2026 — Gorillas & Wildlife",
+          title: "Uganda Safari Tours 2027 — Gorillas & Wildlife",
           description: "Uganda circuit safaris covering Bwindi gorillas, Kibale chimps, Queen Elizabeth, and Murchison Falls.",
           image: "/uganda-wildlife.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("uganda") || t.title?.toLowerCase().includes("uganda") || t.description?.toLowerCase().includes("uganda")) : [],
@@ -187,7 +187,7 @@ const jsonLd = {
               <li><span className="text-gray-300">/</span></li>
               <li><Link href="/uganda" className="hover:text-emerald-600 transition">Uganda</Link></li>
               <li><span className="text-gray-300">/</span></li>
-              <li className="text-gray-900 font-medium">Uganda Circuit Safaris 2026</li>
+              <li className="text-gray-900 font-medium">Uganda Circuit Safaris 2027</li>
             </ol>
           </nav>
           

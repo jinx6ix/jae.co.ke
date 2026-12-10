@@ -55,7 +55,7 @@ const homepageSchema = {
       "isPartOf": { "@id": "https://www.jaetravel.co.ke/#website" },
       "breadcrumb": { "@id": "https://www.jaetravel.co.ke/#breadcrumb" },
       "datePublished": "2024-01-01",
-      "dateModified": "2026-11-10",
+      "dateModified": "2027-11-10",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": ["h1", "#answer-summary", ".why-choose-us-content"]
@@ -90,7 +90,7 @@ const homepageSchema = {
         },
         {
           "@type": "Question",
-          "name": "How much does a wheelchair accessible safari in Kenya cost in 2026?",
+          "name": "How much does a wheelchair accessible safari in Kenya cost in 2027?",
           "acceptedAnswer": { "@type": "Answer", "text": "Prices start from $4,850 USD for a 7-day luxury accessible safari package. A custom quote includes the hydraulic lift vehicle, disability-friendly lodges, all game drives, park entry fees, and meals. Longer routes, private vehicle hire, and upgraded lodge categories are priced separately, and we always send a written quotation before any deposit is taken." }
         },
         {
@@ -120,7 +120,7 @@ const homepageSchema = {
     {
       "@type": "TouristTrip",
       "@id": "https://www.jaetravel.co.ke/#featured-tour",
-      "name": "7-Day Luxury Wheelchair Accessible Masai Mara Safari 2026",
+      "name": "7-Day Luxury Wheelchair Accessible Masai Mara Safari 2027",
       "description": "Experience the Masai Mara Great Migration in complete comfort with our hydraulic lift vehicle and expert guides.",
       "image": "https://www.jaetravel.co.ke/accessible-masai-mara-safari.jpg",
       "offers": {
@@ -130,7 +130,7 @@ const homepageSchema = {
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
         "validFrom": "2025-01-01",
-        "validThrough": "2026-12-31",
+        "validThrough": "2027-12-31",
         "seller": { "@id": "https://www.jaetravel.co.ke/#organization" }
       }
     },
@@ -138,10 +138,10 @@ const homepageSchema = {
     // 7. VideoObject — triggers Video rich results
     {
       "@type": "VideoObject",
-      "name": "Wheelchair User on Hydraulic Lift Accessible Safari Vehicle – Masai Mara Kenya 2026",
+      "name": "Wheelchair User on Hydraulic Lift Accessible Safari Vehicle – Masai Mara Kenya 2027",
       "description": "Real footage of a full wheelchair accessible safari Kenya game drive with German hydraulic lift vehicle and 400kg capacity.",
       "thumbnailUrl": "https://www.jaetravel.co.ke/video-thumbnail-accessible-safari.jpg",
-      "uploadDate": "2026-03-01",
+      "uploadDate": "2027-03-01",
       "duration": "PT60S",
       "contentUrl": "https://www.youtube.com/watch?v=jaetravel-accessible-safari-demo"
     }
@@ -166,7 +166,7 @@ export const generateMetadata = async (): Promise<Metadata> => {
     ),
     keywords: [
       "wheelchair accessible safari kenya",
-      "wheelchair accessible safari kenya 2026",
+      "wheelchair accessible safari kenya 2027",
       "accessible safari kenya",
       "wheelchair accessible tours in kenya",
       "wheelchair accessible safari vehicles kenya",
@@ -183,12 +183,12 @@ export const generateMetadata = async (): Promise<Metadata> => {
       "disability friendly lodges kenya",
       "african safari wheelchair",
       "kenya safari for wheelchair users",
-      "masai mara wheelchair accessible safari 2026",
+      "masai mara wheelchair accessible safari 2027",
       "wheelchair accessible tours and safaris kenya"
     ],
     openGraph: {
-      title: "Wheelchair Accessible Safari Kenya 2026 | Hydraulic Lift Vehicles + Inclusive Tours",
-      description: "East Africa's leading wheelchair accessible safari operator with German hydraulic lifts, disability-friendly lodges, and Masai Mara Great Migration 2026 packages.",
+      title: "Wheelchair Accessible Safari Kenya 2027 | Hydraulic Lift Vehicles + Inclusive Tours",
+      description: "East Africa's leading wheelchair accessible safari operator with German hydraulic lifts, disability-friendly lodges, and Masai Mara Great Migration 2027 packages.",
       images: [
         // The static /og-masai-mara-migration.jpg does not exist in
         // /public, so this preview rendered broken. The dynamic OG
@@ -248,11 +248,11 @@ export default function HomePage() {
       <section className="border-b border-border bg-muted/30 py-16">
         <div className="container mx-auto px-4">
           <div className="flex justify-center mb-3">
-            <time dateTime="2026-11-10" className="text-sm text-muted-foreground">
-              Last updated: November 10, 2026
+            <time dateTime="2027-11-10" className="text-sm text-muted-foreground">
+              Last updated: November 10, 2027
             </time>
           </div>
-          <h1 className="mb-6 text-center font-serif text-4xl md:text-5xl font-bold text-balance">
+          <h1 id="homepage-title" className="mb-6 text-center font-serif text-4xl md:text-5xl font-bold text-balance">
             Wheelchair Accessible Safaris in Kenya | JaeTravel Expeditions
           </h1>
 
@@ -317,10 +317,10 @@ export default function HomePage() {
       <section className="py-16">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
-              Limited-Time Safari Special Offers
-            </h2>
-            <div className="mb-8 max-w-5xl mx-auto text-center space-y-4">
+            <h2 id="special-offers" className="mb-4 font-serif text-4xl font-bold text-balance">
+                Limited-Time Safari Special Offers
+              </h2>
+              <div className="mb-8 max-w-5xl mx-auto text-center space-y-4">
               <p className="mx-auto max-w-2xl text-lg text-muted-foreground leading-relaxed text-pretty">
                 Save on <strong>Great Migration game drives</strong>, <strong>wheelchair accessible safari</strong> packages in Kenya, Tanzania, Rwanda &amp; Uganda.
               </p>
@@ -361,7 +361,7 @@ export default function HomePage() {
       <section className="py-16 bg-muted/10">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
+            <h2 id="featured-tours" className="mb-4 font-serif text-4xl font-bold text-balance">
               Featured East Africa Safari Experiences
             </h2>
             <div className="mb-8 max-w-5xl mx-auto text-center space-y-4">
@@ -396,7 +396,7 @@ export default function HomePage() {
       <section className="border-t border-border bg-muted/30 py-16">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold">Explore East Africa&apos;s Premier Safari Destinations</h2>
+          <h2 id="explore-destinations" className="mb-4 font-serif text-4xl font-bold">Explore East Africa&apos;s Premier Safari Destinations</h2>
             
             <div className="max-w-5xl mx-auto space-y-6">
               <p className="text-lg text-muted-foreground leading-relaxed">
@@ -499,7 +499,7 @@ export default function HomePage() {
       <section className="py-16 bg-primary/5">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
+            <h2 id="wheelchair-accessible-tours" className="mb-4 font-serif text-4xl font-bold text-balance">
               Wheelchair Accessible Tours in Kenya - Barrier-Free Safari Adventures
             </h2>
             <p className="mx-auto max-w-3xl text-lg text-muted-foreground leading-relaxed text-pretty">
@@ -543,8 +543,8 @@ export default function HomePage() {
       {/* NEW SECTION 1: Kenya&apos;s Most Advanced Accessible Fleet */}
       <section className="py-16 bg-muted/10">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl font-bold text-balance">
-            Kenya&apos;s Most Advanced Wheelchair Accessible Safari Vehicles 2026
+          <h2 id="accessible-fleet-2027" className="mb-12 text-center font-serif text-4xl font-bold text-balance">
+            Kenya&apos;s Most Advanced Wheelchair Accessible Safari Vehicles 2027
           </h2>
           <div className="max-w-4xl mx-auto text-center mb-12">
             <p className="text-lg text-muted-foreground">
@@ -561,7 +561,7 @@ export default function HomePage() {
       {/* NEW SECTION 2: Comparison Table */}
       <section className="py-16">
         <div className="container mx-auto px-4">
-          <h2 className="mb-8 text-center font-serif text-4xl font-bold text-balance">
+          <h2 id="why-choose-jaetravel" className="mb-8 text-center font-serif text-4xl font-bold text-balance">
             Why Travelers Choose JaeTravel for Wheelchair Accessible Safari Kenya
           </h2>
           <div className="max-w-4xl mx-auto overflow-x-auto">
@@ -577,7 +577,7 @@ export default function HomePage() {
                 <tr><td className="p-5 border-t font-medium">Lift Capacity</td><td className="p-5 border-t text-green-600 font-semibold">400kg German hydraulic</td><td className="p-5 border-t">Manual ramps (max 150kg)</td></tr>
                 <tr><td className="p-5 font-medium">Wheelchair Securement</td><td className="p-5 text-green-600 font-semibold">Medical-grade 4-point system</td><td className="p-5">Basic straps</td></tr>
                 <tr><td className="p-5 font-medium">Lodge Partnerships</td><td className="p-5 text-green-600 font-semibold">Fully audited disability-friendly lodges</td><td className="p-5">Standard lodges</td></tr>
-                <tr><td className="p-5 font-medium">2026 Availability</td><td className="p-5 text-green-600 font-semibold">Guaranteed Masai Mara &amp; gorilla slots</td><td className="p-5">Limited or none</td></tr>
+                <tr><td className="p-5 font-medium">2027 Availability</td><td className="p-5 text-green-600 font-semibold">Guaranteed Masai Mara &amp; gorilla slots</td><td className="p-5">Limited or none</td></tr>
                 <tr><td className="p-5 font-medium">Driver Training</td><td className="p-5 text-green-600 font-semibold">Accessibility-certified guides</td><td className="p-5">Standard drivers</td></tr>
                 <tr><td className="p-5 font-medium">Own Wheelchair Use</td><td className="p-5 text-green-600 font-semibold">Stay seated entire game drive</td><td className="p-5">Transfer required</td></tr>
               </tbody>
@@ -586,11 +586,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* NEW SECTION 3: 2026 Dates Table */}
+      {/* NEW SECTION 3: 2027 Dates Table */}
       <section className="py-16 bg-muted/10">
         <div className="container mx-auto px-4">
-          <h2 className="mb-8 text-center font-serif text-4xl font-bold text-balance">
-            2026 Wheelchair Accessible Safari Kenya Dates — Masai Mara Great Migration &amp; Gorilla Trekking
+          <h2 id="dates-table-homepage" className="mb-8 text-center font-serif text-4xl font-bold text-balance">
+            2027 Wheelchair Accessible Safari Kenya Dates — Masai Mara Great Migration &amp; Gorilla Trekking
           </h2>
           <div className="max-w-4xl mx-auto overflow-x-auto">
             <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
@@ -618,7 +618,7 @@ export default function HomePage() {
       <section className="py-16 bg-muted/10">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
+            <h2 id="affordable-safaris" className="mb-4 font-serif text-4xl font-bold text-balance">
               Affordable Safari Adventures Without Compromise
             </h2>
             <p className="mx-auto max-w-3xl text-lg text-muted-foreground leading-relaxed text-pretty">
@@ -677,7 +677,7 @@ export default function HomePage() {
               />
             </div>
             <div className="relative z-10 max-w-3xl">
-              <h2 className="mb-4 font-serif text-3xl font-bold md:text-4xl text-balance">
+              <h2 id="cta-heading-homepage" className="mb-4 font-serif text-3xl font-bold md:text-4xl text-balance">
                 Wheelchair Accessible Safari Adventures for Everyone
               </h2>
               <p className="mb-6 text-lg leading-relaxed text-primary-foreground/90 text-pretty">
@@ -714,7 +714,7 @@ export default function HomePage() {
       <section className="py-16 bg-muted/20">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
+            <h2 id="homepage-faq" className="mb-4 font-serif text-4xl font-bold text-balance">
               Frequently Asked Questions About Wheelchair Accessible Safari Kenya
             </h2>
           </div>
@@ -739,7 +739,7 @@ export default function HomePage() {
       {/* Testimonials & Final CTA — fully preserved */}
       <section className="border-t border-border bg-muted/30 py-16">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl font-bold text-balance">
+          <h2 id="testimonials-homepage" className="mb-12 text-center font-serif text-4xl font-bold text-balance">
             What Our Safari Guests Say
           </h2>
 
@@ -750,7 +750,7 @@ export default function HomePage() {
           </div>
 
           <section className="mb-8 scroll-mt-32">
-            <h2 className="font-serif text-3xl md:text-5xl font-bold mb-12 text-balance">
+            <h2 id="why-jae-travel" className="font-serif text-3xl md:text-5xl font-bold mb-12 text-balance">
               Why Jae Travel Offers the Kenya Best Safari Experience
             </h2>
             <div className="prose prose-lg max-w-none text-sm leading-relaxed text-muted-foreground space-y-6">
@@ -761,8 +761,8 @@ export default function HomePage() {
           </section>
 
           <section className="mb-8 scroll-mt-32">
-            <h2 className="font-serif text-3xl md:text-5xl font-bold mb-12 text-balance">
-              Discover the Best Safari in Africa for 2026
+            <h2 id="discover-best-safari" className="font-serif text-3xl md:text-5xl font-bold mb-12 text-balance">
+              Discover the Best Safari in Africa for 2027
             </h2>
             <div className="prose prose-lg max-w-none text-sm leading-relaxed text-muted-foreground space-y-6">
               <p>
@@ -811,7 +811,7 @@ export default function HomePage() {
 
       <section className="py-16">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
+          <h2 id="final-cta-homepage" className="mb-4 font-serif text-4xl font-bold text-balance">
             Ready for Your Unforgettable Safari Experience?
           </h2>
           <p className="mx-auto mb-8 max-w-2xl text-lg text-muted-foreground leading-relaxed text-pretty">

@@ -136,12 +136,12 @@ import {
 import JsonLd from "@/components/JsonLd"
 
 // ──────────────────────────────────────────────────────────────────────────────
-// METADATA — MAXIMUM KEYWORD DENSITY + 2026 TIMELINESS
+// METADATA — MAXIMUM KEYWORD DENSITY + 2027 TIMELINESS
 // ──────────────────────────────────────────────────────────────────────────────
 export const metadata: Metadata = buildPageMetadata({
-  title: "Wheelchair Accessible Safari Kenya 2026 | Accessible Tours",
+  title: "Wheelchair Accessible Safari Kenya 2027 | Accessible Tours",
   description:
-    "Wheelchair-accessible safaris in Kenya 2026. Lift-equipped 4x4 vehicles, barrier-free lodges and Masai Mara Great Migration tours across East Africa.",
+    "Wheelchair-accessible safaris in Kenya 2027. Lift-equipped 4x4 vehicles, barrier-free lodges and Masai Mara Great Migration tours across East Africa.",
   path: "/disability-tours",
   image:
     "/api/og?title=Wheelchair%20Accessible%20Safari%20Kenya&subtitle=Lift-equipped%204x4%20vehicles%2C%20barrier-free%20lodges%20and%20Masai%20Mara%20Great%20Migration%20tours",
@@ -149,7 +149,7 @@ export const metadata: Metadata = buildPageMetadata({
   availableLocales: [],
   keywords: [
     "wheelchair accessible safari kenya",
-    "wheelchair accessible safari kenya 2026",
+    "wheelchair accessible safari kenya 2027",
     "accessible safari kenya",
     "wheelchair accessible tours in kenya",
     "disability tours kenya",
@@ -165,11 +165,11 @@ export const metadata: Metadata = buildPageMetadata({
     "adapted safari vehicles kenya",
     "wheelchair safari tanzania",
     "kenya safari for wheelchair users",
-    "masai mara wheelchair accessible safari 2026",
+    "masai mara wheelchair accessible safari 2027",
     "wheelchair accessible tours and safaris kenya",
-    "disability tours in kenya 2026",
+    "disability tours in kenya 2027",
     "best wheelchair accessible safari kenya",
-    "accessible travel africa 2026",
+    "accessible travel africa 2027",
     "wheelchair friendly safari kenya",
     "mobility impaired safari kenya",
     "accessible game drives kenya",
@@ -190,11 +190,11 @@ const schema = {
     {
       "@type": ["Organization", "LocalBusiness"],
       "@id": "https://www.jaetravel.co.ke/#organization",
-      "name": "Jae Travel Expeditions – Wheelchair Accessible Safari Kenya 2026",
+      "name": "Jae Travel Expeditions – Wheelchair Accessible Safari Kenya 2027",
       "url": "https://www.jaetravel.co.ke",
       "logo": "https://www.jaetravel.co.ke/logo.png",
       "description":
-        "East Africa's #1 specialist in wheelchair accessible safaris Kenya 2026 – German hydraulic lift vehicles (400kg), barrier-free lodges, disability-trained guides for Masai Mara, Serengeti, and gorilla trekking.",
+        "East Africa's #1 specialist in wheelchair accessible safaris Kenya 2027 – German hydraulic lift vehicles (400kg), barrier-free lodges, disability-trained guides for Masai Mara, Serengeti, and gorilla trekking.",
       "telephone": "+254726485228",
       "email": "info@jaetravel.co.ke",
       "address": { "@type": "PostalAddress", "addressCountry": "KE" },
@@ -245,9 +245,9 @@ const schema = {
       "@id": "https://www.jaetravel.co.ke/disability-tours/#webpage",
       "url": "https://www.jaetravel.co.ke/disability-tours",
       "name":
-        "Wheelchair Accessible Safari Kenya 2026 | Disability Tours & Inclusive Safaris",
+        "Wheelchair Accessible Safari Kenya 2027 | Disability Tours & Inclusive Safaris",
       "description":
-        "Kenya's leading wheelchair accessible safari operator 2026 – hydraulic lift vehicles, barrier-free lodges, Masai Mara & gorilla trekking.",
+        "Kenya's leading wheelchair accessible safari operator 2027 – hydraulic lift vehicles, barrier-free lodges, Masai Mara & gorilla trekking.",
       "isPartOf": { "@id": "https://www.jaetravel.co.ke/#website" },
       "breadcrumb": {
         "@id": "https://www.jaetravel.co.ke/disability-tours/#breadcrumb",
@@ -274,7 +274,7 @@ const schema = {
     {
       "@type": "ImageGallery",
       "@id": "https://www.jaetravel.co.ke/disability-tours/#imagegallery",
-      "name": "Wheelchair Accessible Safari Kenya Photos 2026",
+      "name": "Wheelchair Accessible Safari Kenya Photos 2027",
       "description":
         "Hydraulic lift vehicles, barrier-free lodges, and wheelchair users enjoying Masai Mara game drives and gorilla trekking.",
       "associatedMedia": [
@@ -292,7 +292,7 @@ const schema = {
             "https://www.jaetravel.co.ke/images/accessible-safari-wheelchair.jpg",
           "name": "Hydraulic Lift Wheelchair Accessible Safari Vehicle Kenya",
           "description":
-            "Custom 4x4 with 400kg hydraulic lift for wheelchair accessible safari Kenya 2026",
+            "Custom 4x4 with 400kg hydraulic lift for wheelchair accessible safari Kenya 2027",
         },
       ],
     },
@@ -305,7 +305,7 @@ const schema = {
           "acceptedAnswer": {
             "@type": "Answer",
             "text":
-              "Yes – German hydraulic lifts (400kg), secure tie-downs, wide doors. Best wheelchair accessible safari vehicles Kenya 2026.",
+              "Yes – German hydraulic lifts (400kg), secure tie-downs, wide doors. Best wheelchair accessible safari vehicles Kenya 2027.",
           },
         },
         {
@@ -337,7 +337,7 @@ const schema = {
         },
         {
           "@type": "Question",
-          "name": "How much is a wheelchair accessible safari Kenya 2026?",
+          "name": "How much is a wheelchair accessible safari Kenya 2027?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text":
@@ -357,15 +357,15 @@ const schema = {
     },
     {
       "@type": "VideoObject",
-      "name": "Wheelchair Accessible Safari Kenya 2026 – Hydraulic Lift Demo",
+      "name": "Wheelchair Accessible Safari Kenya 2027 – Hydraulic Lift Demo",
       "description":
         "Real footage: wheelchair user entering hydraulic lift vehicle for Masai Mara game drive.",
       "thumbnailUrl":
         "https://www.jaetravel.co.ke/video-thumbnail-accessible-safari.jpg",
-      "uploadDate": "2026-02-01",
+      "uploadDate": "2027-02-01",
       "duration": "PT90S",
       "contentUrl":
-        "https://www.youtube.com/watch?v=jaetravel-wheelchair-safari-2026",
+        "https://www.youtube.com/watch?v=jaetravel-wheelchair-safari-2027",
     },
   ],
 }
@@ -857,7 +857,7 @@ export default async function DisabilityToursPage() {
         <div className="absolute inset-0 z-0">
           <Image
             src="/accessible-safari-wheelchair.jpg"
-            alt="Wheelchair user on hydraulic lift wheelchair accessible safari vehicle Kenya 2026 – Masai Mara game drive with JaeTravel"
+            alt="Wheelchair user on hydraulic lift wheelchair accessible safari vehicle Kenya 2027 – Masai Mara game drive with JaeTravel"
             fill
             className="object-cover brightness-50"
             priority
@@ -871,14 +871,14 @@ export default async function DisabilityToursPage() {
           </div>
 
           <h1 className="mb-6 font-serif text-3xl font-bold leading-tight text-balance sm:text-4xl md:text-5xl lg:text-6xl">
-            Wheelchair Accessible Safari Kenya 2026 – Inclusive Adventures for All
+            Wheelchair Accessible Safari Kenya 2027 – Inclusive Adventures for All
           </h1>
 
           <div className="max-w-5xl mx-auto">
             <p className="mb-8 text-xl leading-relaxed text-white/90 text-pretty">
               Kenya's #1 operator for <strong>wheelchair accessible safari Kenya</strong> and{" "}
               <strong>wheelchair accessible tours in Kenya</strong>. German hydraulic lift 4x4
-              vehicles, barrier-free lodges, Masai Mara Great Migration 2026 dates, and gorilla
+              vehicles, barrier-free lodges, Masai Mara Great Migration 2027 dates, and gorilla
               trekking Rwanda.
             </p>
           {/* Breadcrumb - <nav aria-label="Breadcrumb"> so crawlers and
@@ -894,7 +894,7 @@ export default async function DisabilityToursPage() {
 
           <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Button asChild size="lg" className="w-full text-lg sm:w-auto sm:min-w-[220px]">
-              <Link href="#itineraries">View 2026 Itineraries</Link>
+              <Link href="#itineraries">View 2027 Itineraries</Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="w-full sm:w-auto sm:min-w-[220px]">
               <Link href="/contact">Free Accessibility Consultation</Link>
@@ -915,7 +915,7 @@ export default async function DisabilityToursPage() {
           <div className="grid gap-8 md:grid-cols-2 items-center">
             <div>
               <h2 className="mb-4 font-serif text-3xl font-bold text-balance">
-                Inclusive Wheelchair Accessible Safaris – Redefining Adventure in Kenya 2026
+                Inclusive Wheelchair Accessible Safaris – Redefining Adventure in Kenya 2027
               </h2>
               <div className="space-y-4 pl-2">
                 <div>
@@ -959,7 +959,7 @@ export default async function DisabilityToursPage() {
       <section id="tours" className="py-16">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
+            <h2 id="featured-tours" className="mb-4 font-serif text-4xl font-bold text-balance">
               Featured Wheelchair Accessible Safari Tours
             </h2>
             <div className="max-w-4xl mx-auto">
@@ -993,8 +993,8 @@ export default async function DisabilityToursPage() {
       <section id="itineraries" className="py-16 bg-background">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
-              Wheelchair Accessible Safari Itineraries Kenya 2026
+            <h2 id="itineraries" className="mb-4 font-serif text-4xl font-bold text-balance">
+              Wheelchair Accessible Safari Itineraries Kenya 2027
             </h2>
             <div className="max-w-4xl mx-auto">
               <p className="text-lg text-muted-foreground leading-relaxed">
@@ -1052,7 +1052,7 @@ export default async function DisabilityToursPage() {
       {/* ========== COMPARISON TABLE with ========== */}
       <section className="py-16">
         <div className="container mx-auto px-4">
-          <h2 className="mb-8 text-center font-serif text-4xl font-bold text-balance">
+          <h2 id="comparison-table" className="mb-8 text-center font-serif text-4xl font-bold text-balance">
             Why Travelers Choose JaeTravel for Wheelchair Accessible Safari Kenya
           </h2>
           <div className="max-w-5xl mx-auto overflow-x-auto">
@@ -1085,7 +1085,7 @@ export default async function DisabilityToursPage() {
                   <td className="p-5">Standard lodges</td>
                 </tr>
                 <tr>
-                  <td className="p-5 font-medium">2026 Dates</td>
+                  <td className="p-5 font-medium">2027 Dates</td>
                   <td className="p-5 text-green-600 font-semibold">
                     Guaranteed Masai Mara slots
                   </td>
@@ -1103,11 +1103,11 @@ export default async function DisabilityToursPage() {
       </section>
 
 
-      {/* ========== 2026 DATES TABLE with ========== */}
+      {/* ========== 2027 DATES TABLE with ========== */}
       <section className="py-16 bg-muted/10">
         <div className="container mx-auto px-4">
-          <h2 className="mb-8 text-center font-serif text-4xl font-bold text-balance">
-            2026 Wheelchair Accessible Safari Kenya Dates – Masai Mara & Gorilla Trekking
+          <h2 id="dates-table" className="mb-8 text-center font-serif text-4xl font-bold text-balance">
+            2027 Wheelchair Accessible Safari Kenya Dates – Masai Mara & Gorilla Trekking
           </h2>
           <div className="max-w-5xl mx-auto overflow-x-auto">
             <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
@@ -1151,7 +1151,7 @@ export default async function DisabilityToursPage() {
       <section className="border-b border-border bg-muted/30 py-16">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
+            <h2 id="why-choose-us" className="mb-4 font-serif text-4xl font-bold text-balance">
               Why Choose Jae Travel for Your Wheelchair Accessible Safari
             </h2>
             <div className="max-w-4xl mx-auto">
@@ -1214,7 +1214,7 @@ export default async function DisabilityToursPage() {
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
+            <h2 id="destinations" className="mb-4 font-serif text-4xl font-bold text-balance">
               Wheelchair Accessible Safari Destinations in East Africa
             </h2>
             <div className="max-w-4xl mx-auto">
@@ -1268,13 +1268,13 @@ export default async function DisabilityToursPage() {
       <section className="py-16 bg-muted/30">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
+            <h2 id="seasonal-guide" className="mb-4 font-serif text-4xl font-bold text-balance">
               When to Go: Seasonal Guide for Wheelchair Accessible Safaris
             </h2>
             <div className="max-w-4xl mx-auto">
               <p className="text-lg text-muted-foreground leading-relaxed">
                 Understanding Kenya's seasons helps you plan the perfect{" "}
-                <strong>wheelchair accessible safari Kenya 2026</strong> experience.
+                <strong>wheelchair accessible safari Kenya 2027</strong> experience.
               </p>
             </div>
           </div>
@@ -1328,7 +1328,7 @@ export default async function DisabilityToursPage() {
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
+            <h2 id="disability-type" className="mb-4 font-serif text-4xl font-bold text-balance">
               Accessibility Features by Disability Type
             </h2>
             <div className="max-w-4xl mx-auto">
@@ -1372,7 +1372,7 @@ export default async function DisabilityToursPage() {
       <section className="py-16 bg-muted/30">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 font-serif text-4xl font-bold text-balance">
+            <h2 id="whats-included" className="mb-4 font-serif text-4xl font-bold text-balance">
               What's Included in Every Wheelchair Accessible Safari
             </h2>
             <div className="max-w-4xl mx-auto">
@@ -1412,7 +1412,7 @@ export default async function DisabilityToursPage() {
       {/* ========== TESTIMONIALS (groups of 3) ========== */}
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl font-bold text-balance">
+          <h2 id="testimonials" className="mb-12 text-center font-serif text-4xl font-bold text-balance">
             Real Stories from Wheelchair Accessible Safari Travelers
           </h2>
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -1474,7 +1474,7 @@ export default async function DisabilityToursPage() {
       {/* ========== FAQ SECTION ========== */}
       <section className="py-16 bg-muted/30">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl font-bold text-balance">
+          <h2 id="faq" className="mb-12 text-center font-serif text-4xl font-bold text-balance">
             Frequently Asked Questions About Wheelchair Accessible Safaris
           </h2>
           <div className="mx-auto max-w-4xl space-y-6">
@@ -1524,8 +1524,8 @@ export default async function DisabilityToursPage() {
       <section className="py-16">
         <div className="container mx-auto px-4">
           <div className="rounded-2xl bg-primary p-8 text-center text-primary-foreground md:p-12">
-            <h2 className="mb-4 font-serif text-3xl font-bold md:text-4xl text-balance">
-              Your Wheelchair Accessible Safari Kenya 2026 Awaits
+            <h2 id="final-cta" className="mb-4 font-serif text-3xl font-bold md:text-4xl text-balance">
+              Your Wheelchair Accessible Safari Kenya 2027 Awaits
             </h2>
             <div className="max-w-3xl mx-auto mb-8">
               <p className="text-lg leading-relaxed text-primary-foreground/90 text-pretty">
@@ -1534,7 +1534,7 @@ export default async function DisabilityToursPage() {
             </div>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" variant="secondary">
-                <Link href="/contact">Start Planning Your 2026 Safari</Link>
+                <Link href="/contact">Start Planning Your 2027 Safari</Link>
               </Button>
               <Button
                 asChild

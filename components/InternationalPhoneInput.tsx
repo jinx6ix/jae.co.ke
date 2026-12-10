@@ -72,6 +72,7 @@ interface InternationalPhoneInputProps {
   disabled?: boolean
   placeholder?: string
   className?: string
+  name?: string
 }
 
 export function InternationalPhoneInput({
@@ -82,6 +83,7 @@ export function InternationalPhoneInput({
   disabled = false,
   placeholder = "712 345 678",
   className = "",
+  name,
 }: InternationalPhoneInputProps) {
   const [selectedCountry, setSelectedCountry] = useState<CountryOption>(
     () => COUNTRIES.find((c) => c.code === defaultCountry) || COUNTRIES[0]
@@ -266,6 +268,7 @@ export function InternationalPhoneInput({
       <div className="relative flex-1">
         <input
           type="tel"
+          name={name}
           value={nationalNumber}
           onChange={handleInputChange}
           required={required}

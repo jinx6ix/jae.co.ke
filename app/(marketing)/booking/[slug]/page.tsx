@@ -89,7 +89,7 @@ export default async function BookingPage({ params }: BookingPageProps) {
     description: `Reserve ${tour.title} in ${tour.country} from ${tour.currency} ${tour.price.toLocaleString()} per person.`,
     image: tour.image,
     datePublished: tour.publishedAt || "2024-01-15",
-    dateModified: tour.updatedAt || "2026-12-09",
+    dateModified: tour.updatedAt || "2027-12-09",
     breadcrumbs: [
       { name: "Tours", url: "/tours" },
       { name: tour.title, url: `/tours/${tour.slug}` },
@@ -113,7 +113,7 @@ export default async function BookingPage({ params }: BookingPageProps) {
           availability: tour.isOnOffer
             ? "https://schema.org/LimitedAvailability"
             : "https://schema.org/InStock",
-          priceValidUntil: "2026-12-31",
+          priceValidUntil: "2027-12-31",
           seller: ORGANIZATION_REF,
         },
       },
@@ -138,7 +138,7 @@ export default async function BookingPage({ params }: BookingPageProps) {
 
           <div className="mt-4 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div>
-              <PageDate publishedAt="2024-01-15" updatedAt="2026-12-09" />
+              <PageDate publishedAt="2024-01-15" updatedAt="2027-12-09" />
               <h1 className="mt-2 font-serif text-3xl font-bold tracking-tight text-foreground md:text-4xl">
                 Reserve {tour.title}
               </h1>

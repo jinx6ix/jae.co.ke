@@ -28,8 +28,8 @@ Primary keyword + modifier / benefit + brand
 Examples:
 
 - `Client Portal Software for Accountants`
-- `Best AI Presentation Makers in 2026`
-- `SEO Title Generator: Write Better Titles in 2026`
+- `Best AI Presentation Makers in 2027`
+- `SEO Title Generator: Write Better Titles in 2027`
 - `Emergency Plumber Dublin - 24/7 Same-Day Service`
 
 ## Checklist
@@ -62,7 +62,7 @@ Use Semrush-style post templates to match the title to search intent:
 
 Pick one template per page. Do not mix title formats unless the SERP clearly does.
 
-Useful modifiers: `Best`, `Top`, `Complete`, `Beginner's Guide`, `Examples`, `Template`, `Free`, `2026`, `Essential`.
+Useful modifiers: `Best`, `Top`, `Complete`, `Beginner's Guide`, `Examples`, `Template`, `Free`, `2027`, `Essential`.
 
 Avoid hype-heavy modifiers unless the SERP supports them: `Shocking`, `Unbelievable`, `Jaw-dropping`, `Guaranteed`.
 

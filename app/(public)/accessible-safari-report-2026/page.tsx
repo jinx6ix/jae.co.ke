@@ -4,24 +4,24 @@ import { CitationWidget } from '@/components/CitationWidget';
 import { JsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: 'Kenya Accessible Safari Report 2026',
+  title: 'Kenya Accessible Safari Report 2027',
   description: 'The state of accessible safari tourism in Kenya: challenges, and emerging solutions.',
   alternates: {
-      canonical: 'https://www.jaetravel.co.ke/accessible-safari-report-2026',
+      canonical: 'https://www.jaetravel.co.ke/accessible-safari-report-2027',
   },
 };
 
-export default function AccessibleSafariReport2026Page() {
+export default function AccessibleSafariReport2027Page() {
   return (
     <div className="max-w-4xl mx-auto py-12 px-6">
       <JsonLd data={{
           "@type": "Article",
-          "name": "Kenya Accessible Safari Report 2026",
+          "name": "Kenya Accessible Safari Report 2027",
           "description": "The state of accessible safari tourism in Kenya: challenges, and emerging solutions.",
-          "url": "https://www.jaetravel.co.ke/accessible-safari-report-2026"
+          "url": "https://www.jaetravel.co.ke/accessible-safari-report-2027"
       }} />
       <AccessibleNav />
-      <h1 className="text-4xl font-bold mb-6">Kenya Accessible Safari Report 2026</h1>
+      <h1 className="text-4xl font-bold mb-6">Kenya Accessible Safari Report 2027</h1>
       <p className="text-lg text-gray-700 mb-6">
         The state of accessible tourism in Kenya's safari sector: gaps, challenges, and emerging solutions for mobility-impaired travellers.
       </p>
@@ -39,7 +39,7 @@ export default function AccessibleSafariReport2026Page() {
       <CitationWidget
         title="Kenya Accessible Safari Report (Draft)"
         source="JaeTravel Research"
-        date="2026-09-24"
+        date="2027-09-24"
       />
     </div>
   );

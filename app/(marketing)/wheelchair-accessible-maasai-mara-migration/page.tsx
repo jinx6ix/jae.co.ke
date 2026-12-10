@@ -10,14 +10,14 @@ import GreatMigrationVehicleCard from "./GreatMigrationVehicleCard"
 import JsonLd from "@/components/JsonLd"
 
 export const generateMetadata = (): Metadata => (buildPageMetadata({
-  title: "Maasai Mara Great Migration Safari 2026 | Accessible",
+  title: "Maasai Mara Great Migration Safari 2027 | Accessible",
   description:
-    "Experience the 2026 Maasai Mara Great Migration on a wheelchair-accessible safari. See Mara River crossings with expert guides and adapted 4x4 vehicles.",
+    "Experience the 2027 Maasai Mara Great Migration on a wheelchair-accessible safari. See Mara River crossings with expert guides and adapted 4x4 vehicles.",
   path: "/wheelchair-accessible-maasai-mara-migration",
   image: "https://www.jaetravel.co.ke/masai-mara-migration.jpg",
   imageAlt: "Maasai Mara Great Migration river crossing with wildebeest herds",
   keywords: [
-    "maasai mara great migration 2026",
+    "maasai mara great migration 2027",
     "great migration kenya safari",
     "wheelchair accessible safari kenya",
     "accessible african safari",
@@ -30,8 +30,8 @@ export const generateMetadata = (): Metadata => (buildPageMetadata({
 
 const sections = [
   {
-    h2: "The Maasai Mara Great Migration 2026: Why This Year Will Be Legendary",
-    content: `As of November 21, 2025, satellite tracking and ranger reports confirm that the 2025–2026 wildebeest calving season in the southern Serengeti has been one of the strongest in a decade, with over 550,000 calves born. This means the 2026 migration into the Masai Mara will feature larger-than-average herds and increased predator activity, making it one of the most spectacular wildlife events of the century that you can experience with JaeTravel Expeditions.
+    h2: "The Maasai Mara Great Migration 2027: Why This Year Will Be Legendary",
+    content: `As of November 21, 2025, satellite tracking and ranger reports confirm that the 2025–2027 wildebeest calving season in the southern Serengeti has been one of the strongest in a decade, with over 550,000 calves born. This means the 2027 migration into the Masai Mara will feature larger-than-average herds and increased predator activity, making it one of the most spectacular wildlife events of the century that you can experience with JaeTravel Expeditions.
 
 The Maasai Mara Great Migration represents the largest terrestrial mammal migration on planet Earth, a phenomenon that JaeTravel Expeditions has specialized in making accessible since 2018. Annually, approximately 1.7–2 million wildebeest, 500,000 Thomson's gazelles, 200,000 plains zebras, and tens of thousands of eland and topi follow an ancient 800–1,000 km clockwise circuit between the Serengeti ecosystem in Tanzania and the Maasai Mara ecosystem in Kenya. This incredible natural phenomenon has been documented by National Geographic, BBC Earth, and Discovery Channel, but nothing compares to witnessing it firsthand with JaeTravel Expeditions' accessible safari vehicles.
 
@@ -42,50 +42,50 @@ For travelers with mobility impairments, witnessing this spectacle has historica
 Since our founding in 2018, JaeTravel Expeditions has successfully guided over 720 wheelchair users and travelers with limited mobility to witness multiple Mara River crossings per day. Many of our clients describe their experience as life-changing, having never imagined they could witness Africa's greatest wildlife spectacle firsthand. Our commitment to accessibility extends beyond vehicles to include partnerships with accessible lodges, trained staff, and comprehensive emergency protocols that make JaeTravel Expeditions the leading choice for <a href="/disability-tours" class="text-orange-900 underline font-semibold">accessible Kenya safari experiences</a>.`
   },
   {
-    h2: "Maasai Mara Great Migration 2026: Complete Month-by-Month Timeline & Expert Predictions by JaeTravel Expeditions",
-    content: `JaeTravel Expeditions' 2026 migration forecast integrates 15 years of daily GPS collar data, historical rainfall patterns, and real-time intelligence from our extensive ranger networks across the Serengeti-Mara ecosystem. Our expert guides at JaeTravel Expeditions have curated this detailed monthly breakdown to help you plan your perfect accessible safari adventure:
+    h2: "Maasai Mara Great Migration 2027: Complete Month-by-Month Timeline & Expert Predictions by JaeTravel Expeditions",
+    content: `JaeTravel Expeditions' 2027 migration forecast integrates 15 years of daily GPS collar data, historical rainfall patterns, and real-time intelligence from our extensive ranger networks across the Serengeti-Mara ecosystem. Our expert guides at JaeTravel Expeditions have curated this detailed monthly breakdown to help you plan your perfect accessible safari adventure:
 
 <div class="bg-gradient-to-r from-orange-50 to-amber-50 border-l-4 border-orange-500 p-6 my-6 rounded-r-lg shadow-sm hover:shadow-md transition-shadow duration-300">
-<strong class="text-orange-900 block mb-2 text-lg">January – March 2026: Peak Calving Season Spectacle</strong>
+<strong class="text-orange-900 block mb-2 text-lg">January – March 2027: Peak Calving Season Spectacle</strong>
 The southern Serengeti plains (Ndutu, Kusini, Hidden Valley regions) transform into nature's largest nursery. JaeTravel Expeditions offers specialized accessible viewing experiences during this period, with over 8,000 wildebeest calves born daily creating unparalleled predator viewing opportunities. Lion prides, spotted hyena clans, and cheetah coalitions concentrate in these areas to capitalize on the abundance of vulnerable newborns, making this an incredible photography opportunity with JaeTravel Expeditions.
 </div>
 
 <div class="bg-gradient-to-r from-orange-50 to-yellow-50 border-l-4 border-amber-500 p-6 my-6 rounded-r-lg shadow-sm hover:shadow-md transition-shadow duration-300">
-<strong class="text-amber-900 block mb-2 text-lg">April 2026: The Great Northwest Movement Begins</strong>
+<strong class="text-amber-900 block mb-2 text-lg">April 2027: The Great Northwest Movement Begins</strong>
 The massive herds begin their northwest movement toward the Western Corridor in one of Africa's most breathtaking wildlife panoramas. JaeTravel Expeditions' aerial surveys reveal spectacular columns of animals stretching over 40 kilometers across the plains. Our accessible vehicles are perfectly positioned to witness this gradual migration movement while ensuring comfort and optimal viewing angles for wheelchair users.
 </div>
 
 <div class="bg-gradient-to-r from-orange-50 to-orange-100 border-l-4 border-orange-400 p-6 my-6 rounded-r-lg shadow-sm hover:shadow-md transition-shadow duration-300">
-<strong class="text-orange-800 block mb-2 text-lg">May 2026: First Major Aquatic Challenge at Grumeti River</strong>
+<strong class="text-orange-800 block mb-2 text-lg">May 2027: First Major Aquatic Challenge at Grumeti River</strong>
 Herds reach the Grumeti River in Tanzania's Western Corridor – their first major aquatic obstacle. JaeTravel Expeditions guides share fascinating insights about the river's giant crocodile populations, with specimens exceeding 5 meters in length. Initial crossings here test the herds before the main Mara River challenges, and our Tanzania-accessible safari options allow you to witness this preliminary drama.
 </div>
 
 <div class="bg-gradient-to-r from-amber-50 to-orange-50 border-l-4 border-amber-400 p-6 my-6 rounded-r-lg shadow-sm hover:shadow-md transition-shadow duration-300">
-<strong class="text-amber-800 block mb-2 text-lg">June 2026: Border Tension and Anticipation Builds</strong>
+<strong class="text-amber-800 block mb-2 text-lg">June 2027: Border Tension and Anticipation Builds</strong>
 Migration fronts arrive in the northern Serengeti, with advance scouts reaching the Sand River marking the Kenya-Tanzania border. JaeTravel Expeditions' experienced guides note the palpable tension building dramatically as animals assess crossing points and gather courage for the plunge into Maasai Mara territory. Our cross-border accessible safari packages capture this transitional period perfectly.
 </div>
 
 <div class="bg-gradient-to-r from-orange-100 to-red-50 border-l-4 border-orange-600 p-6 my-6 rounded-r-lg shadow-sm hover:shadow-md transition-shadow duration-300">
-<strong class="text-orange-900 block mb-2 text-lg">July 2026: Kenya Arrival and Initial Crossings</strong>
+<strong class="text-orange-900 block mb-2 text-lg">July 2027: Kenya Arrival and Initial Crossings</strong>
 Based on current rainfall patterns, JaeTravel Expeditions predicts the first significant herds will cross into Kenya's Maasai Mara around July 5–10 – slightly earlier than historical averages due to strong 2025 long rains. Initial small-scale crossings of the Mara River typically begin mid-July, building in frequency and intensity throughout the month. This is when our wheelchair accessible Masai Mara tours begin their peak operation.
 </div>
 
 <div class="bg-gradient-to-r from-amber-100 to-orange-100 border-l-4 border-amber-600 p-6 my-6 rounded-r-lg shadow-sm hover:shadow-md transition-shadow duration-300">
-<strong class="text-amber-900 block mb-2 text-lg">August 2026: Peak Migration Season Excellence</strong>
+<strong class="text-amber-900 block mb-2 text-lg">August 2027: Peak Migration Season Excellence</strong>
 Peak migration season commences with herds fully committed to the Maasai Mara ecosystem. JaeTravel Expeditions guarantees multiple daily crossings at prime locations including Paradise, Lookout, and Main crossing points. This month typically offers the highest concentration of dramatic river crossing events, and our disability-friendly safari vehicles are strategically positioned for optimal viewing.
 </div>
 
 <div class="bg-gradient-to-r from-orange-200 to-amber-200 border-l-4 border-orange-700 p-6 my-6 rounded-r-lg shadow-sm hover:shadow-md transition-shadow duration-300">
-<strong class="text-orange-900 block mb-2 text-lg">September 2026: The Absolute Climax of Migration Drama</strong>
-The absolute climax of the migration spectacle unfolds. Due to excellent 2025–2026 rainfall patterns, JaeTravel Expeditions anticipates record-breaking herd concentrations. River crossings can occur 3–5 times daily at various locations, with the largest single crossings often involving 20,000+ animals. This is the premier time for our accessible wildlife photography tours in Kenya.
+<strong class="text-orange-900 block mb-2 text-lg">September 2027: The Absolute Climax of Migration Drama</strong>
+The absolute climax of the migration spectacle unfolds. Due to excellent 2025–2027 rainfall patterns, JaeTravel Expeditions anticipates record-breaking herd concentrations. River crossings can occur 3–5 times daily at various locations, with the largest single crossings often involving 20,000+ animals. This is the premier time for our accessible wildlife photography tours in Kenya.
 </div>
 
 <div class="bg-gradient-to-r from-orange-50 to-gray-100 border-l-4 border-gray-400 p-6 my-6 rounded-r-lg shadow-sm hover:shadow-md transition-shadow duration-300">
-<strong class="text-gray-900 block mb-2 text-lg">October 2026: Southward Return and Final Dramas</strong>
+<strong class="text-gray-900 block mb-2 text-lg">October 2027: Southward Return and Final Dramas</strong>
 Herds begin their southward return journey to the Serengeti. JaeTravel Expeditions captures the final dramatic crossings as receding water levels create different challenges and opportunities for predators. This period often features more intimate wildlife encounters and excellent photographic opportunities with smaller tourist crowds.
 </div>
 
-For real-time migration updates and detailed seasonal analysis from JaeTravel Expeditions' expert team, read our comprehensive guide: <Link href="/blog/best-time-visit-masai-mara" className="font-bold text-orange-600 underline hover:no-underline transition-all duration-200 hover:text-orange-700">Best Time to Visit Masai Mara for the Great Migration – 2026 Expert Update from JaeTravel Expeditions</Link>.`
+For real-time migration updates and detailed seasonal analysis from JaeTravel Expeditions' expert team, read our comprehensive guide: <Link href="/blog/best-time-visit-masai-mara" className="font-bold text-orange-600 underline hover:no-underline transition-all duration-200 hover:text-orange-700">Best Time to Visit Masai Mara for the Great Migration – 2027 Expert Update from JaeTravel Expeditions</Link>.`
   },
   {
     h2: "The Mara River Crossings: Nature's Most Intense Survival Drama with JaeTravel Expeditions",
@@ -128,7 +128,7 @@ For real-time migration updates and detailed seasonal analysis from JaeTravel Ex
 </div>`
   },
   {
-    h2: "Why Choose JaeTravel Expeditions for Your 2026 Great Migration Safari",
+    h2: "Why Choose JaeTravel Expeditions for Your 2027 Great Migration Safari",
     content: `JaeTravel Expeditions stands apart as Kenya's premier accessible safari specialist, with unparalleled expertise in creating life-changing wildlife experiences for travelers with mobility challenges. Here's why we're the trusted choice for accessible African adventures:
 
 <div class="grid md:grid-cols-2 gap-8 my-8">
@@ -255,11 +255,11 @@ For real-time migration updates and detailed seasonal analysis from JaeTravel Ex
 
           <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-bold leading-tight mb-10 bg-gradient-to-br from-orange-800 via-amber-700 to-orange-600 bg-clip-text text-transparent">
             Maasai Mara Great Migration<br />
-            <span className="bg-gradient-to-br from-amber-600 to-orange-700 bg-clip-text text-transparent">2026 with JaeTravel Expeditions</span>
+            <span className="bg-gradient-to-br from-amber-600 to-orange-700 bg-clip-text text-transparent">2027 with JaeTravel Expeditions</span>
           </h1>
 
           <p className="mx-auto max-w-6xl text-xl md:text-3xl text-gray-600 mb-12 leading-relaxed font-light">
-            Experience the spectacular 2026 Great Migration with JaeTravel Expeditions - Kenya's premier wheelchair-accessible safari operator. Witness record herd sizes from our custom-engineered adaptive vehicles with hydraulic lifts and disability-specialist guides.
+            Experience the spectacular 2027 Great Migration with JaeTravel Expeditions - Kenya's premier wheelchair-accessible safari operator. Witness record herd sizes from our custom-engineered adaptive vehicles with hydraulic lifts and disability-specialist guides.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-8 justify-center">
@@ -293,7 +293,7 @@ For real-time migration updates and detailed seasonal analysis from JaeTravel Ex
 
         <section className="my-40">
           <h2 className="text-center font-serif text-5xl md:text-7xl font-bold mb-20 bg-gradient-to-br from-orange-800 via-amber-700 to-orange-600 bg-clip-text text-transparent">
-            Choose Your 2026 JaeTravel Expeditions Safari Experience
+            Choose Your 2027 JaeTravel Expeditions Safari Experience
           </h2>
           <div className="grid lg:grid-cols-2 gap-16 max-w-7xl mx-auto">
             <div className="border-2 border-orange-200 rounded-3xl p-12 hover:shadow-2xl transition-all duration-500 bg-gradient-to-br from-orange-50 to-amber-50 hover:from-orange-100 hover:to-amber-100 transform hover:-translate-y-2">
@@ -321,7 +321,7 @@ For real-time migration updates and detailed seasonal analysis from JaeTravel Ex
                 </li>
               </ul>
               <Button asChild size="lg" className="w-full text-xl py-8 bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white shadow-xl hover:shadow-2xl transition-all duration-300">
-                <Link href="/tours/masai-mara-luxury-safari">View JaeTravel Full Itinerary & Book 2026</Link>
+                <Link href="/tours/masai-mara-luxury-safari">View JaeTravel Full Itinerary & Book 2027</Link>
               </Button>
             </div>
 
@@ -350,7 +350,7 @@ For real-time migration updates and detailed seasonal analysis from JaeTravel Ex
                 </li>
               </ul>
               <Button asChild size="lg" className="w-full text-xl py-8 bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700 text-white shadow-xl hover:shadow-2xl transition-all duration-300">
-                <Link href="/booking/masai-mara-safari-adventure">Check JaeTravel 2026 Dates & Availability</Link>
+                <Link href="/booking/masai-mara-safari-adventure">Check JaeTravel 2027 Dates & Availability</Link>
               </Button>
             </div>
           </div>
@@ -359,13 +359,13 @@ For real-time migration updates and detailed seasonal analysis from JaeTravel Ex
         <section className="bg-gradient-to-r from-orange-600 via-amber-600 to-orange-700 rounded-3xl p-16 text-center text-white shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105">
           <h2 className="text-5xl md:text-7xl font-bold mb-10 leading-tight">
             Only 18 JaeTravel Expeditions Vehicles Available<br />
-            <span className="text-amber-200">for 2026 Peak Migration Season</span>
+            <span className="text-amber-200">for 2027 Peak Migration Season</span>
           </h2>
           <p className="text-2xl mb-12 max-w-5xl mx-auto opacity-95 leading-relaxed font-light">
-            JaeTravel Expeditions' custom-engineered wheelchair-accessible Land Cruisers are in extremely high demand for the predicted record-breaking 2026 migration season. Early booking is essential to guarantee your place at the greatest wildlife spectacle on Earth with Kenya's premier accessible safari operator.
+            JaeTravel Expeditions' custom-engineered wheelchair-accessible Land Cruisers are in extremely high demand for the predicted record-breaking 2027 migration season. Early booking is essential to guarantee your place at the greatest wildlife spectacle on Earth with Kenya's premier accessible safari operator.
           </p>
           <Button asChild size="lg" className="bg-white text-orange-600 hover:bg-amber-50 text-2xl px-16 py-10 shadow-2xl hover:shadow-3xl transition-all duration-300 transform hover:scale-110 font-bold">
-            <Link href="/tours/masai-mara-luxury-safari">Secure Your 2026 JaeTravel Safari Now</Link>
+            <Link href="/tours/masai-mara-luxury-safari">Secure Your 2027 JaeTravel Safari Now</Link>
           </Button>
         </section>
       </div>

@@ -90,10 +90,10 @@ const maxPrice = totalTours > 0
 // METADATA - Title: 60 chars | Description: 115 chars
 // ============================================
 export const metadata: Metadata = buildPageMetadata({
-  title: "Masai Mara Great Migration 2026| Accessible Safari Kenya",
-  description: "See the 2026 Great Migration in Masai Mara. Wheelchair-accessible safaris with lift vehicles, expert guides & pop-up roof 4x4s.",
+  title: "Masai Mara Great Migration 2027| Accessible Safari Kenya",
+  description: "See the 2027 Great Migration in Masai Mara. Wheelchair-accessible safaris with lift vehicles, expert guides & pop-up roof 4x4s.",
   path: "/maasai-mara-great-migration",
-  keywords: "masai mara great migration 2026, wheelchair accessible masai mara safari, masai mara packages 2026, accessible masai mara tours, mara river crossing wheelchair, masai mara safari kenya, great migration packages, accessible safari kenya, disability friendly safari, hydraulic lift safari vehicles",
+  keywords: "masai mara great migration 2027, wheelchair accessible masai mara safari, masai mara packages 2027, accessible masai mara tours, mara river crossing wheelchair, masai mara safari kenya, great migration packages, accessible safari kenya, disability friendly safari, hydraulic lift safari vehicles",
 });
 
 // ============================================
@@ -141,8 +141,8 @@ const pageSchema = {
       "@type": "WebPage",
       "@id": "https://www.jaetravel.co.ke/maasai-mara-great-migration/#webpage",
       url: "https://www.jaetravel.co.ke/maasai-mara-great-migration",
-      name: "Masai Mara Great Migration 2026 | Wheelchair Accessible Safari Packages",
-      description: "Experience the 2026 Masai Mara Great Migration with Kenya's premier wheelchair-accessible safari packages – custom vehicles, expert guides, guaranteed river crossings.",
+      name: "Masai Mara Great Migration 2027 | Wheelchair Accessible Safari Packages",
+      description: "Experience the 2027 Masai Mara Great Migration with Kenya's premier wheelchair-accessible safari packages – custom vehicles, expert guides, guaranteed river crossings.",
       inLanguage: "en-US",
       isPartOf: {
         "@id": "https://www.jaetravel.co.ke/#website"
@@ -158,7 +158,7 @@ const pageSchema = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/maasai-mara-great-migration/#product",
-      name: "Masai Mara Great Migration Accessible Safari Packages 2026",
+      name: "Masai Mara Great Migration Accessible Safari Packages 2027",
       description: "Witness the greatest wildlife spectacle on Earth with our fully accessible safari vehicles. Custom hydraulic lifts, 360° pop-up roofs, and expert guides.",
       brand: {
         "@type": "Brand",
@@ -171,7 +171,7 @@ const pageSchema = {
         lowPrice: minPrice.toString(),
         highPrice: maxPrice.toString(),
         availability: "https://schema.org/InStock",
-        priceValidUntil: "2026-12-31",
+        priceValidUntil: "2027-12-31",
       },
       category: "Accessible Safari Tours",
       audience: {
@@ -182,7 +182,7 @@ const pageSchema = {
     {
       "@type": "ItemList",
       "@id": "https://www.jaetravel.co.ke/maasai-mara-great-migration/#tours",
-      name: "2026 Masai Mara Accessible Safari Tours & Packages",
+      name: "2027 Masai Mara Accessible Safari Tours & Packages",
       description: "Curated collection of accessible Masai Mara Great Migration safari packages",
       itemListOrder: "Ascending",
         numberOfItems: totalTours,
@@ -228,7 +228,7 @@ const pageSchema = {
           name: "When is the best time to see the Great Migration in Masai Mara?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The best time to witness the Great Migration in Masai Mara is July through October, with peak river crossings typically occurring in August and September. Based on 2026 predictions, we expect first significant crossings around July 5-10, with dramatic crossings continuing through October."
+            text: "The best time to witness the Great Migration in Masai Mara is July through October, with peak river crossings typically occurring in August and September. Based on 2027 predictions, we expect first significant crossings around July 5-10, with dramatic crossings continuing through October."
           }
         },
         {
@@ -297,9 +297,9 @@ const pageSchema = {
 // ============================================
 const sections = [
   {
-    h2: "The Masai Mara Great Migration 2026: Why This Year Will Be Legendary",
-    h3: "Record-Breaking Herds Expected for 2026",
-    content: `As of November 21, 2025, satellite tracking and ranger reports confirm that the 2025–2026 wildebeest calving season in the southern Serengeti has been one of the strongest in a decade, with over 550,000 calves born. This means the 2026 migration into the Masai Mara will feature larger-than-average herds and increased predator activity, making it one of the most spectacular wildlife events of the century. Our Masai Mara packages are specifically designed to maximize your Great Migration experience with strategic positioning at prime crossing locations.
+    h2: "The Masai Mara Great Migration 2027: Why This Year Will Be Legendary",
+    h3: "Record-Breaking Herds Expected for 2027",
+    content: `As of November 21, 2025, satellite tracking and ranger reports confirm that the 2025–2027 wildebeest calving season in the southern Serengeti has been one of the strongest in a decade, with over 550,000 calves born. This means the 2027 migration into the Masai Mara will feature larger-than-average herds and increased predator activity, making it one of the most spectacular wildlife events of the century. Our Masai Mara packages are specifically designed to maximize your Great Migration experience with strategic positioning at prime crossing locations.
 
 The Masai Mara Great Migration represents the largest terrestrial mammal migration on planet Earth. Annually, approximately 1.7–2 million wildebeest, 500,000 Thomson's gazelles, 200,000 plains zebras, and tens of thousands of eland and topi follow an ancient 800–1,000 km clockwise circuit between the Serengeti ecosystem in Tanzania and the Masai Mara ecosystem in Kenya. This incredible natural phenomenon has been documented by National Geographic, BBC Earth, and Discovery Channel, but nothing compares to witnessing it firsthand through our carefully crafted Masai Mara packages.
 
@@ -308,9 +308,9 @@ This is not a singular event but rather a continuous, year-round cycle driven by
 For travelers with mobility impairments, witnessing this spectacle has historically been nearly impossible due to inaccessible vehicles and infrastructure. Jae Travel has revolutionized accessible African tourism by pioneering Kenya's first and only fleet of fully wheelchair-accessible Great Migration safari vehicles available in our Masai Mara packages. Our 18 custom-modified Toyota Land Cruisers feature German-engineered hydraulic lifts with 400 kg capacity, full pop-up roofs allowing 360° game viewing while remaining seated in your wheelchair, medical-grade Q'Straint 4-point restraint systems tested to 20G impact standards, 3kW pure sine wave inverters for medical equipment, 45L medical refrigerators, Starlink satellite internet for connectivity, and drivers who have completed an intensive 100-hour disability-specialist training program. These features are standard across all our Masai Mara packages.`
   },
   {
-    h2: "Masai Mara Packages 2026: Complete Month-by-Month Timeline & Expert Predictions",
+    h2: "Masai Mara Packages 2027: Complete Month-by-Month Timeline & Expert Predictions",
     h3: "When to Book Your Accessible Safari for Maximum Wildlife Viewing",
-    content: `Our 2026 migration forecast integrates 15 years of daily GPS collar data, historical rainfall patterns, and real-time intelligence from our extensive ranger networks across the Serengeti-Mara ecosystem. This expertise informs all our Masai Mara packages:`
+    content: `Our 2027 migration forecast integrates 15 years of daily GPS collar data, historical rainfall patterns, and real-time intelligence from our extensive ranger networks across the Serengeti-Mara ecosystem. This expertise informs all our Masai Mara packages:`
   },
   // ... rest of sections with proper structure
 ];
@@ -334,7 +334,7 @@ const renderContent = (content: string) => {
         type="category"
         slug="maasai-mara-great-migration"
         categoryOpts={{
-          title: "Masai Mara Great Migration Safari 2026",
+          title: "Masai Mara Great Migration Safari 2027",
           description: "Witness the Great Wildebeest Migration in Masai Mara. 1.5M wildebeest cross July-October.",
           image: "/masai-mara-migration.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("mara") || t.title?.toLowerCase().includes("mara") || t.description?.toLowerCase().includes("mara")) : [],
@@ -364,12 +364,12 @@ const renderContent = (content: string) => {
           <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6">
             Masai Mara Great Migration
             <br />
-            <span className="text-primary">2026 Accessible Safari Packages</span>
+            <span className="text-primary">2027 Accessible Safari Packages</span>
           </h1>
 
           {/* H2 - Secondary Keyword */}
           <h2 className="max-w-4xl mx-auto text-xl md:text-2xl text-muted-foreground leading-relaxed mb-8">
-            Witness dramatic <strong className="font-bold text-foreground">Mara River crossings</strong> from your wheelchair. Kenya's premier accessible safari operator offers custom hydraulic lift vehicles, 360° pop-up roofs, medical support and expert guides for the 2026 Great Migration.
+            Witness dramatic <strong className="font-bold text-foreground">Mara River crossings</strong> from your wheelchair. Kenya's premier accessible safari operator offers custom hydraulic lift vehicles, 360° pop-up roofs, medical support and expert guides for the 2027 Great Migration.
           </h2>
 
           {/* Trust Badges */}
@@ -407,7 +407,7 @@ const renderContent = (content: string) => {
             <Button asChild size="lg" className="text-lg px-10 py-7 bg-green-600 hover:bg-green-700">
               <Link href="/tours/accessible-masai-mara-safari">
                 <Calendar className="mr-3 h-6 w-6" />
-                Book Accessible 2026 Package
+                Book Accessible 2027 Package
               </Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="text-lg px-10 py-7">
@@ -476,7 +476,7 @@ const renderContent = (content: string) => {
         {/* ========== FEATURED TOURS GRID ========== */}
         <section className="mb-32">
           <h2 className="text-center font-serif text-4xl md:text-5xl font-bold mb-6">
-            Our Best 2026 Masai Mara Safari Tours & Packages
+            Our Best 2027 Masai Mara Safari Tours & Packages
           </h2>
           <h3 className="text-center text-xl text-gray-600 mb-16 max-w-3xl mx-auto">
             Fully accessible safari experiences designed for wheelchair users and travelers with mobility needs
@@ -491,7 +491,7 @@ const renderContent = (content: string) => {
                 <div className="relative h-48 overflow-hidden">
                   <Image
                     src={tour.image}
-                    alt={`${tour.title} – Accessible Masai Mara Safari ${tour.duration} 2026 - Wheelchair friendly Great Migration package`}
+                    alt={`${tour.title} – Accessible Masai Mara Safari ${tour.duration} 2027 - Wheelchair friendly Great Migration package`}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
@@ -615,7 +615,7 @@ const renderContent = (content: string) => {
           </h3>
           <div className="max-w-4xl mx-auto space-y-4">
             {[
-              { q: "When is the best time to see the Great Migration in Masai Mara?", a: "The best time to witness the Great Migration in Masai Mara is July through October, with peak river crossings typically occurring in August and September. Based on 2026 predictions, we expect first significant crossings around July 5-10, with dramatic crossings continuing through October." },
+              { q: "When is the best time to see the Great Migration in Masai Mara?", a: "The best time to witness the Great Migration in Masai Mara is July through October, with peak river crossings typically occurring in August and September. Based on 2027 predictions, we expect first significant crossings around July 5-10, with dramatic crossings continuing through October." },
               { q: "Are your safari vehicles wheelchair accessible?", a: "Yes! Our custom-modified Toyota Land Cruisers feature German-engineered hydraulic lifts with 400kg capacity, full pop-up roofs allowing 360° viewing from your wheelchair, and Q'Straint 4-point restraint systems. All vehicles are designed specifically for wheelchair users." },
               { q: "What medical support is available during the safari?", a: "Our vehicles include 3kW pure sine wave inverters for medical equipment, 45L medical refrigerators for medication storage, Starlink satellite internet for remote consultations, and hospital-grade HEPA filtration. All guides are trained in medical emergency response." },
               { q: "What is included in your Masai Mara packages?", a: "Our packages include: private accessible safari vehicle with hydraulic lift, professional guide trained in disability assistance, full board accommodation in accessible lodges, park fees, bottled water, and airport transfers. Optional hot air balloon safaris and cultural visits available." }
@@ -633,7 +633,7 @@ const renderContent = (content: string) => {
         {/* ========== FINAL CTA SECTION ========== */}
         <section className="bg-gradient-to-br from-green-600 to-blue-700 rounded-3xl p-12 md:p-20 text-center text-white">
           <h2 className="text-4xl md:text-6xl font-bold mb-8">
-            Ready for Your 2026 Masai Mara Adventure?
+            Ready for Your 2027 Masai Mara Adventure?
           </h2>
           <p className="text-xl md:text-2xl mb-10 max-w-4xl mx-auto opacity-95">
             Limited accessible vehicles – book early to secure your spot for the greatest wildlife spectacle on Earth.

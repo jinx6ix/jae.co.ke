@@ -2,7 +2,7 @@
 
 Run these in order. Each prompt is self-contained: paste the **Shared context** block at the top of each one, then the prompt body. Wait for each to finish and review before running the next.
 
-Baseline (SAGE, 10 Nov 2026): `/` = 70, `/tours` = 67, `/vehicle-hire/toyota-landcruiser` = 69.
+Baseline (SAGE, 10 Nov 2027): `/` = 70, `/tours` = 67, `/vehicle-hire/toyota-landcruiser` = 69.
 
 ---
 

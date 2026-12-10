@@ -83,7 +83,7 @@ export default async function TourDetailPage({ params }: TourPageProps) {
   const pageUrl = `${BASE}/tours/${tour.slug}`
   const countrySlug = tour.country.toLowerCase().replace(/\s+/g, "-")
   const publishedAt = tour.publishedAt || "2025-01-15"
-  const updatedAt = tour.updatedAt || "2026-12-09"
+  const updatedAt = tour.updatedAt || "2027-12-09"
 
   const schema = buildSchemaGraph({
     path: `/tours/${tour.slug}`,
@@ -101,6 +101,7 @@ export default async function TourDetailPage({ params }: TourPageProps) {
       { name: tour.title, url: `/tours/${tour.slug}` },
     ],
     faqs,
+    speakableSelectors: ["h1", "#answer-summary", "#common-questions"],
     extraNodes: [
       {
         "@type": "TouristTrip",
@@ -175,7 +176,7 @@ export default async function TourDetailPage({ params }: TourPageProps) {
               )}
             </div>
 
-            <h1 className="max-w-4xl font-serif text-3xl font-bold tracking-tight text-white md:text-5xl lg:text-6xl">
+            <h1 id="tour-title" className="max-w-4xl font-serif text-3xl font-bold tracking-tight text-white md:text-5xl lg:text-6xl">
               {tour.title}
             </h1>
 
@@ -212,6 +213,86 @@ export default async function TourDetailPage({ params }: TourPageProps) {
             {tour.currency || "USD"} per person for {duration} in {tour.country}, including 4x4
             safari transport, guided game drives, park fees, and full-board lodge stays.
           </AnswerSummary>
+
+          {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
+          <section id="common-questions" className="mt-12 border-t border-border pt-8">
+            <h2 id="common-questions-heading" className="font-serif text-3xl font-bold text-foreground mb-8">
+              Common Questions About {tour.title}
+            </h2>
+            <div className="space-y-6">
+              {/* Definition pattern + short answer */}
+              <div>
+                <h3 id="what-is-this-tour" className="text-xl font-semibold text-primary mb-2">
+                  What is {tour.title}?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  {tour.title} is a wheelchair-accessible safari in {tour.country} that runs for
+                  {duration}. It uses custom 4x4 vehicles with hydraulic lifts and step-free lodges so
+                  travelers with limited mobility can enjoy guided game drives and wildlife viewing
+                  without accessibility barriers.
+                </p>
+              </div>
+
+              {/* Question heading + 40-60 word answer paragraph */}
+              <div>
+                <h3 id="who-is-this-tour-for" className="text-xl font-semibold text-primary mb-2">
+                  Who is this safari for?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  This safari is designed for wheelchair users, travelers with limited mobility, seniors,
+                  and special-needs families. Every vehicle has a hydraulic lift, secure restraints, and
+                  wide doors, and every lodge offers roll-in showers and barrier-free access.
+                </p>
+              </div>
+
+              {/* Question heading + 40-60 word answer paragraph */}
+              <div>
+                <h3 id="what-is-included" className="text-xl font-semibold text-primary mb-2">
+                  What is included in the price?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  The price from ${tour.price.toLocaleString()} {tour.currency} per person includes
+                  4x4 safari transport with a hydraulic-lift vehicle, guided game drives, all park fees,
+                  and full-board lodge stays. A pre-trip accessibility consultation is also included.
+                </p>
+              </div>
+            </div>
+
+            {/* Comparison table for table snippets */}
+            <div className="mt-8 overflow-x-auto">
+              <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
+                <thead>
+                  <tr className="bg-primary text-primary-foreground">
+                    <th className="p-5 text-left font-semibold">Feature</th>
+                    <th className="p-5 font-semibold">{tour.title}</th>
+                    <th className="p-5 font-semibold">Standard Safari</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y">
+                  <tr>
+                    <td className="p-5 font-medium">Vehicle type</td>
+                    <td className="p-5 text-green-600 font-semibold">Hydraulic-lift 4x4</td>
+                    <td className="p-5">Standard 4x4</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Wheelchair access</td>
+                    <td className="p-5 text-green-600 font-semibold">Yes – stay in your chair</td>
+                    <td className="p-5">Transfer required</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Lodge access</td>
+                    <td className="p-5 text-green-600 font-semibold">Roll-in showers, ramps</td>
+                    <td className="p-5">Standard rooms</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Guide training</td>
+                    <td className="p-5 text-green-600 font-semibold">Disability-trained</td>
+                    <td className="p-5">General guide</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
 
           <div className="mt-8 grid gap-10 lg:grid-cols-12">
             {/* Main Editorial Column */}

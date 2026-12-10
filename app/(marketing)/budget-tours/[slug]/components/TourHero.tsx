@@ -26,7 +26,7 @@ export default function TourHero({ tour }: TourHeroProps) {
       <div className="absolute inset-0 z-0">
         <Image
           src={tour.image}
-          alt={`${tour.title} - Affordable Kenya Safari 2026`}
+          alt={`${tour.title} - Affordable Kenya Safari 2027`}
           fill
           className="object-cover object-center"
           priority

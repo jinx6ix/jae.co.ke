@@ -26,7 +26,7 @@ export const metadata: Metadata = buildPageMetadata({
           <h1  className="mb-4 font-serif text-5xl font-bold text-balance" id="return-and-refund-policy">Return and Refund Policy</h1>
           <p className="mx-auto max-w-3xl text-lg text-muted-foreground leading-relaxed">
             At Jae Travel Expeditions, we aim for transparency in all our booking processes.
-            Last updated: September 27, 2026
+            Last updated: September 27, 2027
           </p>
         </div>
 

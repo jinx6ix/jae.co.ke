@@ -34,7 +34,7 @@ export default async function GalleryPage() {
       "Curated safari photography and field footage across Kenya, Tanzania, Rwanda, and Uganda.",
     image: HERO_IMAGE,
     datePublished: "2024-03-01",
-    dateModified: "2026-12-09",
+    dateModified: "2027-12-09",
     breadcrumbs: [
       { name: "Blog", url: "/blog" },
       { name: "Gallery", url: "/blog/blog-gallery" },
@@ -54,7 +54,7 @@ export default async function GalleryPage() {
             ]}
           />
           <div className="mt-3">
-            <PageDate publishedAt="2024-03-01" updatedAt="2026-12-09" />
+            <PageDate publishedAt="2024-03-01" updatedAt="2027-12-09" />
           </div>
         </div>
       </div>

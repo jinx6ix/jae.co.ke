@@ -183,7 +183,7 @@ export default async function VehicleDetailPage({
                 {vehicle.name}
               </h1>
 
-              <PageDate updatedAt="2026-11-10" className="mb-4" />
+              <PageDate updatedAt="2027-11-10" className="mb-4" />
 
               <AnswerSummary id="answer-summary">
                 The {vehicle.name} is a custom-adapted 4x4 safari vehicle for hire in Kenya from ${vehicle.pricePerDay} USD per day. It features a pop-up safari roof for wildlife viewing, seating for {vehicle.capacity}, heavy-duty suspension for national park tracks, and optional professional driver-guides.

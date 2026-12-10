@@ -24,7 +24,7 @@ export default function GreatMigrationVehicleCard() {
           </div>
 
           <div className="order-1 lg:order-2">
-            <h3 className="text-4xl font-bold mb-8">Custom Toyota Land Cruiser – Built Exclusively for 2026 River Crossings</h3>
+            <h3 className="text-4xl font-bold mb-8">Custom Toyota Land Cruiser – Built Exclusively for 2027 River Crossings</h3>
             <p className="text-xl text-muted-foreground mb-10 leading-relaxed">
               Engineered from the ground up for wheelchair users to experience every dramatic moment of the Maasai Mara Great Migration — including multiple daily Mara River crossings — without ever leaving your wheelchair.
             </p>
@@ -59,7 +59,7 @@ export default function GreatMigrationVehicleCard() {
             <Button asChild size="lg" className="w-full text-xl py-8 bg-green-600 hover:bg-green-700">
               <Link href="/tours/masai-mara-luxury-safari">
                 <Calendar className="mr-3 h-7 w-7" />
-                Book This Vehicle for 2026 Great Migration
+                Book This Vehicle for 2027 Great Migration
               </Link>
             </Button>
           </div>

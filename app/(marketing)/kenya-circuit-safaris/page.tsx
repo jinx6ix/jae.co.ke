@@ -47,11 +47,11 @@ import JsonLd from "@/components/JsonLd"
 
 const CONFIG = {
   slug: "kenya-circuit-safaris",
-  title: "Kenya Circuit Safaris 2026 | MasaiMara, Amboseli & Tsavo",
+  title: "Kenya Circuit Safaris 2027 | MasaiMara, Amboseli & Tsavo",
   description:
     "Explore Kenya’s safari circuit: Masai Mara migration, Amboseli elephants & Tsavo red elephants. 5–14 day guided itineraries.",
   h1: "Kenya Circuit",
-  h1Sub: "Safaris 2026",
+  h1Sub: "Safaris 2027",
   subtitle: "The Original Safari Destination – Masai Mara, Amboseli, Tsavo, Lake Nakuru & Beyond",
   featuredToursTitle: "Kenya Circuit Packages",
   filterFn: (tour: any) => 
@@ -108,7 +108,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/kenya-circuit-safaris#product",
-      name: "Kenya Circuit Safari Packages 2026",
+      name: "Kenya Circuit Safari Packages 2027",
       description: "Multi-park guided safaris across Kenya's premier national parks and reserves.",
       brand: {
         "@type": "Brand",
@@ -120,8 +120,8 @@ const jsonLd = {
         highPrice: "8500",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: kenyaTours.length.toString(),
       },
     },
@@ -137,7 +137,7 @@ const jsonLd = {
         type="category"
         slug="kenya-circuit-safaris"
         categoryOpts={{
-          title: "Kenya Circuit Safari Packages 2026",
+          title: "Kenya Circuit Safari Packages 2027",
           description: "Complete Kenya circuit safaris covering Masai Mara, Amboseli, Tsavo, Nakuru and more.",
           image: "/kenya-safari-landscape.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("kenya") || t.title?.toLowerCase().includes("kenya") || t.description?.toLowerCase().includes("kenya")) : [],
@@ -193,7 +193,7 @@ const jsonLd = {
               <li><span className="text-gray-300">/</span></li>
               <li><Link href="/kenya" className="hover:text-green-600 transition">Kenya</Link></li>
               <li><span className="text-gray-300">/</span></li>
-              <li className="text-gray-900 font-medium">Kenya Circuit Safaris 2026</li>
+              <li className="text-gray-900 font-medium">Kenya Circuit Safaris 2027</li>
             </ol>
           </nav>
           

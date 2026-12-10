@@ -99,6 +99,9 @@ export function TourPageTabs({ tour, reviews }: TourPageTabsProps) {
         {/* Overview */}
         {activeTab === "overview" && (
           <>
+            <h2 id="overview" className="font-serif text-3xl font-bold text-foreground mb-6">
+              Overview
+            </h2>
             <div className="prose prose-lg max-w-none text-foreground/90 leading-relaxed mb-6">
               {tour.description}
             </div>
@@ -140,7 +143,7 @@ export function TourPageTabs({ tour, reviews }: TourPageTabsProps) {
         {/* Itinerary */}
         {activeTab === "itinerary" && (
           <>
-            <h2 className="font-serif text-3xl font-bold text-foreground mb-6">
+            <h2 id="itinerary" className="font-serif text-3xl font-bold text-foreground mb-6">
               Day-by-Day Itinerary
             </h2>
             <ol className="space-y-4">
@@ -171,7 +174,7 @@ export function TourPageTabs({ tour, reviews }: TourPageTabsProps) {
         {/* Prices */}
         {activeTab === "prices" && (
           <>
-            <h2 className="font-serif text-3xl font-bold text-foreground mb-6">
+            <h2 id="prices" className="font-serif text-3xl font-bold text-foreground mb-6">
               Prices & Group Rates
             </h2>
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -235,7 +238,7 @@ export function TourPageTabs({ tour, reviews }: TourPageTabsProps) {
         {/* Gallery */}
         {activeTab === "gallery" && (
           <>
-            <h2 className="font-serif text-3xl font-bold text-foreground mb-6">Gallery</h2>
+            <h2 id="gallery" className="font-serif text-3xl font-bold text-foreground mb-6">Gallery</h2>
             <div className="rounded-xl border border-border bg-card overflow-hidden shadow-sm aspect-[16/9] relative">
               <Image
                 src={getImageUrl(tour.image || "/logos/logo.jpg")}
@@ -243,8 +246,7 @@ export function TourPageTabs({ tour, reviews }: TourPageTabsProps) {
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 className="object-cover object-center"
-                loading="eager"
-                priority
+                loading="lazy"
                 onError={(e) => {
                   e.currentTarget.style.display = "none"
                 }}
@@ -262,7 +264,7 @@ export function TourPageTabs({ tour, reviews }: TourPageTabsProps) {
         {/* Reviews */}
         {activeTab === "reviews" && (
           <>
-            <h2 className="font-serif text-3xl font-bold text-foreground mb-6">
+            <h2 id="reviews" className="font-serif text-3xl font-bold text-foreground mb-6">
               Traveller Reviews
             </h2>
             <TourReviews reviews={reviews} />

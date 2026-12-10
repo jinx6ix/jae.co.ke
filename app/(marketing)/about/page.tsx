@@ -4,7 +4,7 @@ import { buildPageMetadata } from "@/lib/page-seo";
 import AboutClient from "./AboutClient";
 import JsonLd from "@/components/JsonLd";
 
-// BULLET-PROOF ABOUT PAGE SCHEMA — 100% RICH RESULTS (2025–2026)
+// BULLET-PROOF ABOUT PAGE SCHEMA — 100% RICH RESULTS (2025–2027)
 const aboutPageSchema = {
   "@context": "https://schema.org",
   "@graph": [

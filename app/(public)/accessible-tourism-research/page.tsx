@@ -23,7 +23,7 @@ import {
 const BASE_URL = 'https://www.jaetravel.co.ke';
 const PATH = '/accessible-tourism-research';
 const URL = BASE_URL + PATH;
-const NOW = '2026-11-27';
+const NOW = '2027-11-27';
 
 export const metadata: Metadata = {
   title: 'Accessible Tourism Research Kenya | Verified Accessibility Data',
@@ -454,35 +454,35 @@ export default function AccessibleTourismResearchPage() {
                     <td className='border border-border px-6 py-4'><Check className='h-4 w-4 text-brand-orange mr-2' /> Yes</td>
                     <td className='border border-border px-6 py-4'><Check className='h-4 w-4 text-brand-orange mr-2' /> Yes</td>
                     <td className='border border-border px-6 py-4 text-brand-dark font-medium'>Limited</td>
-                    <td className='border border-border px-6 py-4 text-brand-dark'>2026-09</td>
+                    <td className='border border-border px-6 py-4 text-brand-dark'>2027-09</td>
                   </tr>
                   <tr className='hover:bg-brand-orange/5 transition-colors'>
                     <td className='border border-border px-6 py-4 font-medium text-brand-dark'>Amboseli National Park</td>
                     <td className='border border-border px-6 py-4'><Check className='h-4 w-4 text-brand-orange mr-2' /> Yes</td>
                     <td className='border border-border px-6 py-4'><Check className='h-4 w-4 text-brand-orange mr-2' /> Yes</td>
                     <td className='border border-border px-6 py-4 text-brand-dark font-medium'>Limited</td>
-                    <td className='border border-border px-6 py-4 text-brand-dark'>2026-09</td>
+                    <td className='border border-border px-6 py-4 text-brand-dark'>2027-09</td>
                   </tr>
                   <tr className='hover:bg-brand-orange/5 transition-colors'>
                     <td className='border border-border px-6 py-4 font-medium text-brand-dark'>Tsavo East & West</td>
                     <td className='border border-border px-6 py-4'><Check className='h-4 w-4 text-brand-orange mr-2' /> Yes</td>
                     <td className='border border-border px-6 py-4 text-brand-dark font-medium'>Partial</td>
                     <td className='border border-border px-6 py-4 text-brand-dark font-medium'>Basic</td>
-                    <td className='border border-border px-6 py-4 text-brand-dark'>2026-08</td>
+                    <td className='border border-border px-6 py-4 text-brand-dark'>2027-08</td>
                   </tr>
                   <tr className='hover:bg-brand-orange/5 transition-colors'>
                     <td className='border border-border px-6 py-4 font-medium text-brand-dark'>Samburu National Reserve</td>
                     <td className='border border-border px-6 py-4'><Check className='h-4 w-4 text-brand-orange mr-2' /> Yes</td>
                     <td className='border border-border px-6 py-4 text-brand-dark font-medium'>Partial</td>
                     <td className='border border-border px-6 py-4 text-brand-dark font-medium'>Basic</td>
-                    <td className='border border-border px-6 py-4 text-brand-dark'>2026-08</td>
+                    <td className='border border-border px-6 py-4 text-brand-dark'>2027-08</td>
                   </tr>
                   <tr className='hover:bg-brand-orange/5 transition-colors'>
                     <td className='border border-border px-6 py-4 font-medium text-brand-dark'>Lake Nakuru National Park</td>
                     <td className='border border-border px-6 py-4'><Check className='h-4 w-4 text-brand-orange mr-2' /> Yes</td>
                     <td className='border border-border px-6 py-4'><Check className='h-4 w-4 text-brand-orange mr-2' /> Yes</td>
                     <td className='border border-border px-6 py-4 text-brand-dark font-medium'>Good</td>
-                    <td className='border border-border px-6 py-4 text-brand-dark'>2026-07</td>
+                    <td className='border border-border px-6 py-4 text-brand-dark'>2027-07</td>
                   </tr>
                 </tbody>
               </table>
@@ -618,7 +618,7 @@ export default function AccessibleTourismResearchPage() {
                 </div>
                 <div>
                   <p className='font-semibold text-brand-dark text-lg'>JaeTravel Verification Methodology (JASM-1.0)</p>
-                  <p className='text-brand-dark/70 mt-1 text-sm'>Source: Internal Research Document (2026-09-24)</p>
+                  <p className='text-brand-dark/70 mt-1 text-sm'>Source: Internal Research Document (2027-09-24)</p>
                 </div>
               </div>
             </div>
@@ -663,8 +663,8 @@ export default function AccessibleTourismResearchPage() {
                 description: "Learn about our JASM-1.0 verification methodology and audit process.",
               },
               {
-                title: "2026 Accessibility Report",
-                href: "/accessible-safari-report-2026",
+                title: "2027 Accessibility Report",
+                href: "/accessible-safari-report-2027",
                 description: "Read our annual report on wheelchair access in Kenya safari tourism.",
               },
             ].map(({ title, href, description }, i) => (

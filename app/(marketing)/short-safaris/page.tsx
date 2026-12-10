@@ -44,11 +44,11 @@ import JsonLd from "@/components/JsonLd"
 
 const CONFIG = {
   slug: "short-safaris",
-  title: "Short Safaris Kenya 2026 | 1-3 Day Nairobi Tours",
+  title: "Short Safaris Kenya 2027 | 1-3 Day Nairobi Tours",
   description:
     "1–3 day Kenya safaris from Nairobi to Maasai Mara, Amboseli & Lake Nakuru. Private 4x4 tours, expert guides & park fees included. From $150.",
   h1: "Short Safaris",
-  h1Sub: "& Day Trips 2026",
+  h1Sub: "& Day Trips 2027",
   subtitle: "Perfect for Layovers & Short Breaks – 1-3 Day Adventures from Nairobi to Kenya's Finest Parks",
   featuredToursTitle: "Short Safari Packages",
   filterFn: (tour: any) => 
@@ -104,7 +104,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/short-safaris#product",
-      name: "Short Safari Packages 2026",
+      name: "Short Safari Packages 2027",
       description: "1-3 day guided safaris from Nairobi to Kenya's top destinations.",
       brand: {
         "@type": "Brand",
@@ -116,8 +116,8 @@ const jsonLd = {
         highPrice: "1200",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: shortTours.length.toString(),
       },
     },

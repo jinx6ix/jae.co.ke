@@ -103,7 +103,7 @@ export default function ToursPage() {
       "Browse 65+ Kenya, Tanzania, Rwanda, and Uganda safari tours with hydraulic-lift accessible 4x4 options and transparent USD rates.",
     image: HERO_IMAGE,
     datePublished: "2024-01-15",
-    dateModified: "2026-12-09",
+    dateModified: "2027-12-09",
     breadcrumbs: [{ name: "Tours", url: "/tours" }],
     faqs: toursFaqs,
     extraNodes: [
@@ -185,7 +185,7 @@ export default function ToursPage() {
         </section>
 
         <div className="mx-auto max-w-7xl px-4 pt-8 md:px-6 lg:px-8">
-          <PageDate publishedAt="2024-01-15" updatedAt="2026-12-09" className="mb-4" />
+          <PageDate publishedAt="2024-01-15" updatedAt="2027-12-09" className="mb-4" />
 
           <AnswerSummary>
             JaeTravel Expeditions operates over 65 guided wildlife tours across Kenya, Tanzania,

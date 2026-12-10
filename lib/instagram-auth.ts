@@ -33,7 +33,7 @@
 // OAuth dialog endpoint (`www.facebook.com/v{N}/dialog/oauth`) is
 // versioned separately — see META_OAUTH_VERSION in
 // app/api/social/instagram/connect/route.ts. Both are currently v26.0
-// (2026-09 release line) per the project convention.
+// (2027-09 release line) per the project convention.
 
 export const META_GRAPH_VERSION = 'v26.0'
 
@@ -65,7 +65,7 @@ export interface InstagramBusinessAccount {
  *     &fb_exchange_token={shortLivedToken}
  *
  * Returns the long-lived token + its expiry window. We compute the
- * absolute `expiresAt` once so callers can show "expires 2026-11-02"
+ * absolute `expiresAt` once so callers can show "expires 2027-11-02"
  * in the UI without doing the math themselves.
  *
  * Note: long-lived tokens can themselves be exchanged for 60-day

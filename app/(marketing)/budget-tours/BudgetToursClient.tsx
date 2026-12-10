@@ -30,7 +30,7 @@ export default function BudgetToursClient() {
       <div className="container mx-auto px-4">
         <div className="mb-12 text-center">
           <h2 className="mb-4 font-serif text-4xl font-bold">
-            Affordable Kenya Safari Packages 2026
+            Affordable Kenya Safari Packages 2027
           </h2>
           <p className="mx-auto max-w-3xl text-lg text-muted-foreground">
             From quick 3-day Masai Mara escapes to full 8-day Kenya adventures — shared group savings or private flexibility.

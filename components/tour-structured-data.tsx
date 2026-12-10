@@ -111,7 +111,7 @@ export async function TourStructuredData({ tour }: TourStructuredDataProps) {
       "url": `https://www.jaetravel.co.ke/tours/${tour.slug}/book`,
       "priceCurrency": "USD",
       "price": tour.price.toString(),
-      "priceValidUntil": "2026-12-31",
+      "priceValidUntil": "2027-12-31",
       "availability": "https://schema.org/InStock",
       "seller": {
         "@id": "https://www.jaetravel.co.ke/#organization"

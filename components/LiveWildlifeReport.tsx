@@ -35,7 +35,7 @@ const LiveWildlifeReport = () => {
     <section className="mb-32 bg-gradient-to-r from-green-900 to-emerald-800 rounded-3xl p-8 md:p-12 text-white shadow-2xl">
       <div className="flex items-center gap-4 mb-6">
         <Radio className="h-8 w-8 animate-pulse text-green-400" />
-        <h2 className="font-serif text-3xl md:text-4xl font-bold">Live Wildlife Report – March 2026</h2>
+        <h2 className="font-serif text-3xl md:text-4xl font-bold">Live Wildlife Report – March 2027</h2>
       </div>
       
       <p className="text-lg text-green-100 mb-10 max-w-3xl">

@@ -539,6 +539,7 @@ export default function BookingForm({
               Phone Number *
             </Label>
             <InternationalPhoneInput
+              name="phone"
               value={formData.phone}
               onChange={(val) => setFormData(prev => ({ ...prev, phone: val }))}
               required

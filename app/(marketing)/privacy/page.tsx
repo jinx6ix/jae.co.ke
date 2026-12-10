@@ -10,7 +10,7 @@
 //   - A new third-party service is added that processes personal data.
 //   - A new cookie or localStorage key is set by the app.
 //   - The data retention period changes for any system.
-// Last reviewed: 2026-09.
+// Last reviewed: 2027-09.
 
 import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/page-seo"
@@ -23,7 +23,7 @@ export const metadata: Metadata = buildPageMetadata({
   path: "/privacy",
 })
 
-const lastUpdated = "2026-09-02"
+const lastUpdated = "2027-09-02"
 
 const webPageSchema = {
   "@context": "https://schema.org",

@@ -5,23 +5,23 @@ export const faqSchema = {
       "@type": "FAQPage",
       "@id": "https://www.jaetravel.co.ke/maasai-mara-great-migration/#faqpage",
       "url": "https://www.jaetravel.co.ke/maasai-mara-great-migration",
-      "name": "Great Migration 2026 FAQs | Wheelchair Accessible Safaris | JaeTravel Expeditions",
-      "description": "Everything you need to know about witnessing the 2026 Great Wildebeest Migration in Masai Mara with full wheelchair accessibility.",
+      "name": "Great Migration 2027 FAQs | Wheelchair Accessible Safaris | JaeTravel Expeditions",
+      "description": "Everything you need to know about witnessing the 2027 Great Wildebeest Migration in Masai Mara with full wheelchair accessibility.",
       "inLanguage": "en-KE",
       "mainEntity": [
         {
           "@type": "Question",
           "@id": "https://www.jaetravel.co.ke/maasai-mara-great-migration/#q1",
-          "name": "When is the Great Migration in Masai Mara in 2026?",
+          "name": "When is the Great Migration in Masai Mara in 2027?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The main herds are expected in Kenya’s Masai Mara from early July to late October 2026. Peak dramatic river crossings typically occur in August and September."
+            "text": "The main herds are expected in Kenya’s Masai Mara from early July to late October 2027. Peak dramatic river crossings typically occur in August and September."
           }
         },
         {
           "@type": "Question",
           "@id": "https://www.jaetravel.co.ke/maasai-mara-great-migration/#q2",
-          "name": "Can wheelchair users witness the Mara River crossings in 2026?",
+          "name": "Can wheelchair users witness the Mara River crossings in 2027?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes — JaeTravel operates Kenya’s only fleet of wheelchair-accessible Great Migration vehicles featuring German hydraulic lifts, full pop-up roofs, medical-grade restraints, and elevated viewing positions specifically designed for river crossing hotspots."
@@ -30,10 +30,10 @@ export const faqSchema = {
         {
           "@type": "Question",
           "@id": "https://www.jaetravel.co.ke/maasai-mara-great-migration/#q3",
-          "name": "What is the best month for Mara River crossings in 2026?",
+          "name": "What is the best month for Mara River crossings in 2027?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "August and September 2026 are forecasted to deliver the highest frequency and most dramatic river crossings due to excellent herd sizes, strong calving success in 2025–2026, and ideal water levels."
+            "text": "August and September 2027 are forecasted to deliver the highest frequency and most dramatic river crossings due to excellent herd sizes, strong calving success in 2025–2027, and ideal water levels."
           }
         },
         {
@@ -46,15 +46,15 @@ export const faqSchema = {
         },
         {
           "@type": "Question",
-          "name": "Is the 2026 Great Migration expected to be above average?",
+          "name": "Is the 2027 Great Migration expected to be above average?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — the 2025–2026 Serengeti calving season has been exceptional with low mortality and high birth rates, resulting in larger-than-average herds and increased predator activity in the Masai Mara."
+            "text": "Yes — the 2025–2027 Serengeti calving season has been exceptional with low mortality and high birth rates, resulting in larger-than-average herds and increased predator activity in the Masai Mara."
           }
         },
         {
           "@type": "Question",
-          "name": "Are fully accessible lodges available during peak 2026 migration season?",
+          "name": "Are fully accessible lodges available during peak 2027 migration season?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. We secure priority accessible rooms and tents at Governors’ Camp (wheelchair-accessible tents), Mara Serena Safari Lodge (ramp-access suites), &Beyond Kichwa Tembo (roll-in showers + hoists), and private conservancy camps with zero-step entries."
@@ -62,10 +62,10 @@ export const faqSchema = {
         },
         {
           "@type": "Question",
-          "name": "How far in advance should I book a wheelchair-accessible 2026 Great Migration safari?",
+          "name": "How far in advance should I book a wheelchair-accessible 2027 Great Migration safari?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We strongly recommend booking 12–18 months in advance for August–September 2026. Only 18 fully equipped wheelchair-accessible Great Migration vehicles exist in Kenya — they sell out faster than standard vehicles."
+            "text": "We strongly recommend booking 12–18 months in advance for August–September 2027. Only 18 fully equipped wheelchair-accessible Great Migration vehicles exist in Kenya — they sell out faster than standard vehicles."
           }
         },
         {
@@ -86,7 +86,7 @@ export const faqSchema = {
         },
         {
           "@type": "Question",
-          "name": "Is travel insurance mandatory for a 2026 Great Migration safari?",
+          "name": "Is travel insurance mandatory for a 2027 Great Migration safari?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes — comprehensive travel insurance with medical evacuation coverage (including wheelchair-accessible air ambulance) is mandatory for all guests. We can recommend specialist accessible policies."

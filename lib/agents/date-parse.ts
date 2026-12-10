@@ -1,6 +1,6 @@
 // lib/agents/date-parse.ts
 // Parses dates written in whatever format a human types them:
-//   "1st august", "aug 1", "1/8/2026", "2026-08-01", "August 1st 2026",
+//   "1st august", "aug 1", "1/8/2027", "2027-08-01", "August 1st 2027",
 //   "01-08-26", "next monday" (not supported — relative days need a
 //   dedicated resolver; this handles calendar dates).
 //
@@ -25,7 +25,7 @@ export function parseFlexibleDate(input: string, referenceDate: Date = new Date(
   let s = stripOrdinals(input.trim().toLowerCase());
   s = s.replace(/[,]/g, ' ').replace(/\s+/g, ' ').trim();
 
-  // "1 august" / "august 1" / "1 august 2026" / "august 1 2026"
+  // "1 august" / "august 1" / "1 august 2027" / "august 1 2027"
   const monthNamePattern = new RegExp(
     `\\b(${Object.keys(MONTHS).join('|')})\\b`, 'i',
   );
@@ -52,14 +52,14 @@ export function parseFlexibleDate(input: string, referenceDate: Date = new Date(
     }
   }
 
-  // "2026-08-01" / "2026/08/01" (ISO-ish, year first)
+  // "2027-08-01" / "2027/08/01" (ISO-ish, year first)
   let m = s.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})$/);
   if (m) {
     const d = new Date(parseInt(m[1], 10), parseInt(m[2], 10) - 1, parseInt(m[3], 10));
     return isNaN(d.getTime()) ? null : d;
   }
 
-  // "1/8/2026" or "01-08-26" — day/month/year (Kenya convention)
+  // "1/8/2027" or "01-08-26" — day/month/year (Kenya convention)
   m = s.match(/^(\d{1,2})[-/](\d{1,2})[-/](\d{2,4})$/);
   if (m) {
     let year = parseInt(m[3], 10);
@@ -75,7 +75,7 @@ export function parseFlexibleDate(input: string, referenceDate: Date = new Date(
   if (/^tomorrow$/.test(s)) { const d = new Date(referenceDate); d.setDate(d.getDate() + 1); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
   if (/^yesterday$/.test(s)) { const d = new Date(referenceDate); d.setDate(d.getDate() - 1); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
 
-  // Last resort: let the JS engine try (handles "Aug 1 2026", ISO strings, etc.)
+  // Last resort: let the JS engine try (handles "Aug 1 2027", ISO strings, etc.)
   const native = new Date(s);
   if (!isNaN(native.getTime())) return native;
 

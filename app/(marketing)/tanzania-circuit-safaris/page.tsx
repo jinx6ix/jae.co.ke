@@ -46,11 +46,11 @@ import JsonLd from "@/components/JsonLd"
 
 const CONFIG = {
   slug: "tanzania-circuit-safaris",
-  title: "Tanzania Circuit Safaris 2026 | Serengeti & Ngorongoro",
+  title: "Tanzania Circuit Safaris 2027 | Serengeti & Ngorongoro",
   description:
     "Explore Tanzania’s top parks: Serengeti migration & Ngorongoro Crater. 5–14 day guided safaris with expert guides & lodges.",
   h1: "Tanzania Circuit",
-  h1Sub: "Safaris 2026",
+  h1Sub: "Safaris 2027",
   subtitle: "The Ultimate Safari Destination – Serengeti Migration, Ngorongoro Crater, Kilimanjaro & Beyond",
   featuredToursTitle: "Tanzania Circuit Packages",
   filterFn: (tour: any) => 
@@ -105,7 +105,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/tanzania-circuit-safaris#product",
-      name: "Tanzania Circuit Safari Packages 2026",
+      name: "Tanzania Circuit Safari Packages 2027",
       description: "Multi-park guided safaris across Tanzania's northern circuit including Serengeti and Ngorongoro.",
       brand: {
         "@type": "Brand",
@@ -117,8 +117,8 @@ const jsonLd = {
         highPrice: "6500",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: tanzaniaTours.length.toString(),
       },
     },
@@ -134,7 +134,7 @@ const jsonLd = {
         type="category"
         slug="tanzania-circuit-safaris"
         categoryOpts={{
-          title: "Tanzania Circuit Safari Tours 2026",
+          title: "Tanzania Circuit Safari Tours 2027",
           description: "Tanzania northern circuit safaris: Serengeti, Ngorongoro, Tarangire, and Kilimanjaro.",
           image: "/tanzania-serengeti.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("tanzania") || t.title?.toLowerCase().includes("tanzania") || t.description?.toLowerCase().includes("tanzania")) : [],
@@ -190,7 +190,7 @@ const jsonLd = {
               <li><span className="text-gray-300">/</span></li>
               <li><Link href="/tanzania" className="hover:text-amber-600 transition">Tanzania</Link></li>
               <li><span className="text-gray-300">/</span></li>
-              <li className="text-gray-900 font-medium">Tanzania Circuit Safaris 2026</li>
+              <li className="text-gray-900 font-medium">Tanzania Circuit Safaris 2027</li>
             </ol>
           </nav>
           

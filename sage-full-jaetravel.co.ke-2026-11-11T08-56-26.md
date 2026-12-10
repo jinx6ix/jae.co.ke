@@ -1,7 +1,7 @@
 # SAGE SEO/AEO/GEO Report
 
 **URL:** https://www.jaetravel.co.ke/vehicle-hire/toyota-landcruiser
-**Date:** 11/11/2026, 11:56:26 AM
+**Date:** 11/11/2027, 11:56:26 AM
 **Overall Score:** 78/100 (Grade: B)
 
 ---

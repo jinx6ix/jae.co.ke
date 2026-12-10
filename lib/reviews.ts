@@ -137,7 +137,7 @@ export const SAFARI_BOOKINGS_REVIEWS: SiteReview[] = [
     author: "Arturs",
     country: "Latvia",
     rating: 5,
-    date: "2026-02-23",
+    date: "2027-02-23",
     title: "Professional Safari Tours",
     body: "We had 1 day safari. Even tho, that it seems to be quite expensive excursion, this company offered one of the cheapest solution for budget tourists like we were. We did not felt the difference with other groups (from other companies) as all the stops and program is the same - everyone is looking for the same animals, doing stop at the same spots.",
     verified: true,

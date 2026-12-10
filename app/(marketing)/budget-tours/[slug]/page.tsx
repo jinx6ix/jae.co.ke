@@ -129,7 +129,7 @@ export default async function TourDetailPage(props: Props) {
           "url": tour.bookingUrl || absoluteUrl,
           "priceCurrency": "USD",
           "price": tour.price.toString(),
-          "priceValidUntil": "2026-12-31",
+          "priceValidUntil": "2027-12-31",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/NewCondition",
           "seller": {

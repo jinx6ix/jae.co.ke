@@ -37,11 +37,11 @@ import {
 
 const CONFIG = {
   slug: "flamingo-safari-tours",
-  title: "Flamingo Safari Tours 2026 | Lake Nakuru Kenya",
+  title: "Flamingo Safari Tours 2027 | Lake Nakuru Kenya",
   description:
     "See Lake Nakuru flamingos, rhinos & 450+ bird species. Short safaris from Nairobi from $450. Private 4x4 tours.",
   h1: "Flamingo Safari",
-  h1Sub: "Tours 2026",
+  h1Sub: "Tours 2027",
   subtitle: "Lake Nakuru National Park – Pink Horizons, Rhino Sanctuary & Unforgettable Birdlife",
   featuredToursTitle: "Flamingo Safari Packages",
   filterFn: (tour: any) => 
@@ -55,10 +55,10 @@ const CONFIG = {
 const pageTours = tours.filter(CONFIG.filterFn).slice(0, 8)
 
 const fallbackImages = [
-  "/media/WhatsApp Image 2026-11-23 at 12.58.46 PM.webp",
-  "/media/WhatsApp Image 2026-11-23 at 12.59.05 PM.webp",
-  "/media/WhatsApp Image 2026-11-23 at 12.59.28 PM.webp",
-  "/media/WhatsApp Image 2026-11-23 at 1.01.52 PM.webp",
+  "/media/WhatsApp Image 2027-11-23 at 12.58.46 PM.webp",
+  "/media/WhatsApp Image 2027-11-23 at 12.59.05 PM.webp",
+  "/media/WhatsApp Image 2027-11-23 at 12.59.28 PM.webp",
+  "/media/WhatsApp Image 2027-11-23 at 1.01.52 PM.webp",
 ]
 
 // Optimized hero images
@@ -75,14 +75,14 @@ export const metadata: Metadata = buildPageMetadata({
   image: "/media/lake-nakuru-flamingos-in-red-sunset-590x390.webp",
   imageAlt: "Thousands of pink flamingos wading in Lake Nakuru, Kenya",
   keywords: [
-    "flamingo safari tours 2026",
-    "lake nakuru flamingos 2026",
-    "lake nakuru national park safari 2026",
+    "flamingo safari tours 2027",
+    "lake nakuru flamingos 2027",
+    "lake nakuru national park safari 2027",
     "best time flamingos lake nakuru",
     "nakuru rhino sanctuary tour",
     "flamingo safari from nairobi",
     "lake bogoria flamingos alternative",
-    "pink lake nakuru kenya 2026",
+    "pink lake nakuru kenya 2027",
     "Jae Travel flamingo tours",
     "kenya birding safaris",
     "flamingo photography tour kenya",
@@ -132,14 +132,14 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/flamingo-safari-tours#product",
-      name: "Flamingo Safari Packages 2026",
+      name: "Flamingo Safari Packages 2027",
       description: "Private guided safaris to Lake Nakuru for flamingo viewing, rhino sanctuary, and birdwatching. Includes park fees, 4x4 transport, and expert guide.",
       image: [
         { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/lake-nakuru-flamingos-in-red-sunset-590x390.webp", width: 590, height: 390, caption: "Flamingos at Lake Nakuru", name: "Flamingos at Lake Nakuru" },
-        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/WhatsApp Image 2026-11-23 at 12.58.46 PM.webp", width: 1067, height: 1600, caption: "Lake Nakuru flamingo safari", name: "Lake Nakuru flamingo safari" },
-        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/WhatsApp Image 2026-11-23 at 12.59.05 PM.webp", width: 1067, height: 1600, caption: "Pink flamingos Lake Nakuru", name: "Pink flamingos Lake Nakuru" },
-        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/WhatsApp Image 2026-11-23 at 12.59.28 PM.webp", width: 1067, height: 1600, caption: "Flamingo safari tour Kenya", name: "Flamingo safari tour Kenya" },
-        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/WhatsApp Image 2026-11-23 at 1.01.52 PM.webp", width: 1067, height: 1600, caption: "Lake Nakuru flamingo viewing", name: "Lake Nakuru flamingo viewing" },
+        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/WhatsApp Image 2027-11-23 at 12.58.46 PM.webp", width: 1067, height: 1600, caption: "Lake Nakuru flamingo safari", name: "Lake Nakuru flamingo safari" },
+        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/WhatsApp Image 2027-11-23 at 12.59.05 PM.webp", width: 1067, height: 1600, caption: "Pink flamingos Lake Nakuru", name: "Pink flamingos Lake Nakuru" },
+        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/WhatsApp Image 2027-11-23 at 12.59.28 PM.webp", width: 1067, height: 1600, caption: "Flamingo safari tour Kenya", name: "Flamingo safari tour Kenya" },
+        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/WhatsApp Image 2027-11-23 at 1.01.52 PM.webp", width: 1067, height: 1600, caption: "Lake Nakuru flamingo viewing", name: "Lake Nakuru flamingo viewing" },
       ],
       brand: {
         "@type": "Brand",
@@ -151,8 +151,8 @@ const jsonLd = {
         highPrice: "1200",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: "8",
       },
     },
@@ -284,9 +284,9 @@ const jsonLd = {
           <nav aria-label="Table of contents" className="mb-24 p-6 bg-gray-50 rounded-2xl border border-gray-100">
             <h3  className="text-sm font-semibold text-gray-700 mb-3 uppercase tracking-wider" id="on-this-page">On this page</h3>
             <ul className="list-disc list-inside text-sm text-gray-600 space-y-1">
-              <li><a href="#flamingo-safari-tours" className="hover:text-pink-600 transition">Flamingo Safari Tours 2026</a></li>
+              <li><a href="#flamingo-safari-tours" className="hover:text-pink-600 transition">Flamingo Safari Tours 2027</a></li>
               <li><a href="#why-choose-us" className="hover:text-pink-600 transition">Why Choose Us</a></li>
-              <li><a href="#lake-nakuru-facts" className="hover:text-pink-600 transition">2026 Lake Nakuru Facts</a></li>
+              <li><a href="#lake-nakuru-facts" className="hover:text-pink-600 transition">2027 Lake Nakuru Facts</a></li>
               <li><a href="#the-pink-horizon" className="hover:text-pink-600 transition">The Pink Horizon</a></li>
               <li><a href="#lake-comparison" className="hover:text-pink-600 transition">Nakuru, Bogoria or Elmenteita?</a></li>
               <li><a href="#best-time-to-visit" className="hover:text-pink-600 transition">Best Time for Flamingos</a></li>
@@ -342,7 +342,7 @@ const jsonLd = {
                   location="Lake Nakuru, Kenya"
                   imageUrl={tour.image ? `https://www.jaetravel.co.ke${tour.image}` : fallbackImages[index % fallbackImages.length]}
                   checkInText="All park fees included"
-                  href={tour.url || `/tours/${tour.slug || "nakuru-flamingo-2026"}`}
+                  href={tour.url || `/tours/${tour.slug || "nakuru-flamingo-2027"}`}
                   badge={index === 0 ? "Best Seller" : index === 1 ? "Top Rated" : undefined}
                 />
               ))}
@@ -458,7 +458,7 @@ function Breadcrumbs() {
         <li><span className="text-gray-300">/</span></li>
         <li><Link href="/kenya" className="hover:text-pink-600 transition">Kenya</Link></li>
         <li><span className="text-gray-300">/</span></li>
-        <li className="text-gray-900 font-medium">Flamingo Safari Tours 2026</li>
+        <li className="text-gray-900 font-medium">Flamingo Safari Tours 2027</li>
       </ol>
     </nav>
   )
@@ -517,7 +517,7 @@ function HeroSection() {
         </picture>
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end justify-center pb-8">
           <p className="text-white text-sm md:text-base font-medium bg-black/50 backdrop-blur-sm px-6 py-3 rounded-full">
-            🦩 Lake Nakuru National Park, Kenya - Peak Flamingo Season 2026
+            🦩 Lake Nakuru National Park, Kenya - Peak Flamingo Season 2027
           </p>
         </div>
       </div>
@@ -558,7 +558,7 @@ function HeroSection() {
         >
           <Link href="/tours/lake-nakuru-flamingo-spectacle">
             <Calendar className="mr-3 h-5 w-5" /> 
-            View 2026 Packages
+            View 2027 Packages
           </Link>
         </Button>
         
@@ -631,7 +631,7 @@ function WhyKenyaOperator() {
           <div className="bg-white/5 backdrop-blur rounded-3xl p-8 border border-white/10">
             <h3 id="lake-nakuru-facts" className="text-2xl font-medium mb-6 flex items-center gap-3">
               <Info className="h-5 w-5 text-pink-300" />
-              2026 Lake Nakuru Facts
+              2027 Lake Nakuru Facts
             </h3>
             
             <dl className="space-y-4">

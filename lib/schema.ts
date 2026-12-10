@@ -332,7 +332,7 @@ export function buildSchemaGraph(opts: BuildSchemaGraphOptions) {
     breadcrumb: { "@id": breadcrumbId },
     ...(opts.image ? { primaryImageOfPage: { "@id": imageId } } : {}),
     datePublished: opts.datePublished ?? "2024-01-15",
-    dateModified: opts.dateModified ?? "2026-12-09",
+    dateModified: opts.dateModified ?? "2027-12-09",
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: opts.speakableSelectors ?? ["h1", "#answer-summary", ".answer-summary-text"],

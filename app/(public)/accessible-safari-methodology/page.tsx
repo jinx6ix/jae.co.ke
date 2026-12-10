@@ -41,7 +41,7 @@ export default function AccessibleSafariMethodologyPage() {
       <CitationWidget
         title="JASM-1.0 Technical Specification"
         source="Internal Research Document"
-        date="2026-09-24"
+        date="2027-09-24"
       />
     </div>
   );

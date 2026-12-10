@@ -1,7 +1,7 @@
 # SAGE SEO/AEO/GEO Report
 
 **URL:** https://www.jaetravel.co.ke/
-**Date:** 11/11/2026, 11:58:30 AM
+**Date:** 11/11/2027, 11:58:30 AM
 **Overall Score:** 76/100 (Grade: B)
 
 ---
@@ -108,7 +108,7 @@
 ## 🔍 Meta & Discoverability (77/100)
 
 - ⚠️ **Title tag: 73 chars (too long)**
-  - "Accessible Safaris in Kenya (2026) | Wheelchair-Friendly Tours & Vehic..."
+  - "Accessible Safaris in Kenya (2027) | Wheelchair-Friendly Tours & Vehic..."
 - ⚠️ **Meta description: 163 chars (too long)**
   - Aim for 50-160 characters
 - ✅ **Canonical URL set**
@@ -227,7 +227,7 @@
     - Do you offer wheelchair accessible safari vehicles?
     - Can I rent a wheelchair accessible safari vehicle?
     - What destinations do you cover?
-    - How much does a wheelchair accessible safari in Kenya cost in 2026?
+    - How much does a wheelchair accessible safari in Kenya cost in 2027?
 - ❌ **Few question headings followed by ideal-length paragraphs**
   - Follow question headings with 40-60 word paragraphs to target featured snippets
 - ⚠️ **2 direct definition pattern(s) found**

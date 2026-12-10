@@ -134,7 +134,7 @@ export default async function KenyaSafariPackagesPage() {
       "Verified Kenya safari packages covering Masai Mara, Amboseli, Lake Nakuru, Samburu, Tsavo, and Diani Beach.",
     image: HERO_IMAGE,
     datePublished: "2024-02-10",
-    dateModified: "2026-12-09",
+    dateModified: "2027-12-09",
     breadcrumbs: [
       { name: "Tours", url: "/tours" },
       { name: "Kenya Safari Packages", url: "/kenya-safari-packages" },
@@ -173,7 +173,7 @@ export default async function KenyaSafariPackagesPage() {
 
           <div className="mt-6 grid items-center gap-8 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <PageDate publishedAt="2024-02-10" updatedAt="2026-12-09" />
+              <PageDate publishedAt="2024-02-10" updatedAt="2027-12-09" />
               <h1 className="mt-3 font-serif text-4xl font-bold tracking-tight text-foreground md:text-5xl">
                 Kenya Safari Packages &amp; Guided Circuits
               </h1>
@@ -235,7 +235,7 @@ export default async function KenyaSafariPackagesPage() {
             Kenya Safari Tiers Compared
           </h2>
           <ComparisonTable
-            caption="Comparison of Kenya Safari Package Tiers (2026)"
+            caption="Comparison of Kenya Safari Package Tiers (2027)"
             columns={[
               { key: "price", header: "Typical Price" },
               { key: "vehicle", header: "Vehicle & Guiding" },

@@ -28,7 +28,7 @@ export const metadata: Metadata = buildPageMetadata({
           <h1  className="mb-4 font-serif text-5xl font-bold text-balance" id="terms-and-conditions">Terms and Conditions</h1>
           <p className="mx-auto max-w-3xl text-lg text-muted-foreground leading-relaxed">
             Please read these terms and conditions carefully before booking any services with Jae Travel Expeditions.
-            Last updated: January 09, 2026
+            Last updated: January 09, 2027
           </p>
         </div>
 

@@ -38,18 +38,18 @@ const maxPrice = totalTours > 0
 // METADATA - Title: 60 chars | Description: 115 chars
 // ============================================
 export const metadata: Metadata = buildPageMetadata({
-  title: "Budget Safaris Kenya 2026 | Affordable Tours from $450",
-  description: "Discover the best budget safaris in Kenya 2026 across Masai Mara, Nakuru, Naivasha and Amboseli. Affordable group and private safaris from $450.",
+  title: "Budget Safaris Kenya 2027 | Affordable Tours from $450",
+  description: "Discover the best budget safaris in Kenya 2027 across Masai Mara, Nakuru, Naivasha and Amboseli. Affordable group and private safaris from $450.",
   path: "/budget-tours",
   image:
-    "/api/og?title=Budget%20Safaris%20Kenya%202026&subtitle=Affordable%20group%20and%20private%20safaris%20to%20Masai%20Mara%2C%20Nakuru%20and%20Amboseli%20from%20%24450",
+    "/api/og?title=Budget%20Safaris%20Kenya%202027&subtitle=Affordable%20group%20and%20private%20safaris%20to%20Masai%20Mara%2C%20Nakuru%20and%20Amboseli%20from%20%24450",
   imageAlt: "Budget safari tented camp in Masai Mara, Kenya at sunset",
   availableLocales: ["fr", "de", "it", "hi", "ar", "zh"],
   keywords: [
-    "budget safaris Kenya 2026", "private safaris Kenya", "tented camps Masai Mara",
+    "budget safaris Kenya 2027", "private safaris Kenya", "tented camps Masai Mara",
     "wildebeest migration safari", "budget safaris Masai Mara", "Masai Mara National Reserve tours",
     "game viewing Kenya", "unforgettable safari experiences", "group safaris Kenya",
-    "Mara safari packages", "Kenya tour operators", "safari in Kenya 2026",
+    "Mara safari packages", "Kenya tour operators", "safari in Kenya 2027",
     "lions leopards viewing", "affordable Kenya safari", "cheap Masai Mara tours",
     "budget tours in Kenya", "cheap safaris", "budget safaris in Kenya",
     "cheap safaris in Kenya", "cheap tours in Kenya", "affordable safaris Kenya",
@@ -153,7 +153,7 @@ const schema = {
       "@type": "WebPage",
       "@id": `${absoluteUrl}#webpage`,
       "url": absoluteUrl,
-      "name": "Budget Safaris Kenya 2026 | Cheap Masai Mara Tours from $450",
+      "name": "Budget Safaris Kenya 2027 | Cheap Masai Mara Tours from $450",
       "description": "Book budget safaris to Masai Mara National Reserve for unforgettable experiences. Private safaris & group safaris with tented camp accommodation. Witness lions leopards & the Great Migration.",
       "isPartOf": { "@id": "https://www.jaetravel.co.ke/#website" },
       "primaryImageOfPage": {
@@ -180,7 +180,7 @@ const schema = {
     {
       "@type": "Product",
       "@id": `${absoluteUrl}#product`,
-      "name": "Budget Safari Packages Kenya 2026",
+      "name": "Budget Safari Packages Kenya 2027",
       "description": "Affordable safari packages to Masai Mara, Lake Nakuru, Amboseli, and Tsavo. Includes game drives, tented camp accommodation, and expert guides.",
       "image": heroImage,
       "brand": {
@@ -194,7 +194,7 @@ const schema = {
         "highPrice": maxPrice.toString(),
         "offerCount": totalTours,
         "availability": "https://schema.org/InStock",
-        "priceValidUntil": "2026-12-31",
+        "priceValidUntil": "2027-12-31",
       },
       "category": "Budget Safari Tours"
     },
@@ -203,7 +203,7 @@ const schema = {
     {
       "@type": "ItemList",
       "@id": `${absoluteUrl}#budget-tours-list`,
-      "name": "Budget Safari Packages Kenya 2026 - Cheap Masai Mara Tours",
+      "name": "Budget Safari Packages Kenya 2027 - Cheap Masai Mara Tours",
       "description": "Affordable safari packages starting from $450",
       "numberOfItems": totalTours,
       "itemListElement": featuredTours.map((tour, index) => ({
@@ -230,7 +230,7 @@ const schema = {
             "url": `https://www.jaetravel.co.ke${tour.url}`,
             "priceCurrency": "USD",
             "price": tour.price.toString(),
-            "priceValidUntil": "2026-12-31",
+            "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
             "seller": {
               "@type": "Organization",
@@ -363,11 +363,11 @@ export default async function BudgetToursPage() {
         </div>
         <div className="container relative z-10 mx-auto px-4 text-center text-white">
           {/* H1 - Primary Keyword */}
-          <h1 className="mb-6 font-serif text-5xl font-bold md:text-6xl lg:text-7xl">
-            <strong>Budget Safaris Kenya 2026</strong> — <span className="text-primary">From $450</span>
+          <h1 id="budget-safaris-kenya" className="mb-6 font-serif text-5xl font-bold md:text-6xl lg:text-7xl">
+            <strong>Budget Safaris Kenya 2027</strong> — <span className="text-primary">From $450</span>
           </h1>
           {/* H2 - Secondary Keyword */}
-          <h2 className="mx-auto mb-8 max-w-5xl text-xl leading-relaxed text-white/90">
+          <h2 id="budget-safari-overview" className="mx-auto mb-8 max-w-5xl text-xl leading-relaxed text-white/90">
             Experience the spectacular <strong>wildebeest migration</strong> in <strong>Masai Mara National Reserve</strong> on our affordable <strong>budget safaris</strong>. 
             Choose between exciting <strong>group safaris</strong> or personalized <strong>private safaris</strong> with comfortable <strong>tented camps</strong> accommodation. 
             Enjoy incredible <strong>game viewing</strong> of <strong>lions, leopards</strong> and the Big Five on this <strong>unforgettable experience</strong>.
@@ -448,8 +448,8 @@ export default async function BudgetToursPage() {
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4 text-center">
           {/* Main Title */}
-          <h2 className="mb-6 font-serif text-5xl md:text-6xl font-bold tracking-tight">
-            Discover the Best <strong className="text-green-600">Budget Safaris in Kenya</strong> for 2026
+          <h2 id="discover-budget-safaris" className="mb-6 font-serif text-5xl md:text-6xl font-bold tracking-tight">
+            Discover the Best <strong className="text-green-600">Budget Safaris in Kenya</strong> for 2027
           </h2>
 
           {/* Subheading */}
@@ -504,7 +504,7 @@ export default async function BudgetToursPage() {
       {/* ========== KEY FEATURES SECTION ========== */}
       <section className="py-16 bg-muted/30">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl font-bold">
+          <h2 id="key-features" className="mb-12 text-center font-serif text-4xl font-bold">
             Your Perfect <strong>Budget Tours in Kenya</strong> Experience
           </h2>
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
@@ -550,7 +550,7 @@ export default async function BudgetToursPage() {
       {/* ========== WHY CHOOSE US SECTION ========== */}
       <section className="py-16 bg-muted/30">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl font-bold">
+          <h2 id="why-choose-us" className="mb-12 text-center font-serif text-4xl font-bold">
             Why Choose JaeTravel for Your <strong>Cheap Safaris in Kenya</strong>
           </h2>
           <div className="grid gap-8 md:grid-cols-3">
@@ -586,7 +586,7 @@ export default async function BudgetToursPage() {
       {/* ========== ACCOMMODATION SECTION ========== */}
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl font-bold">
+          <h2 id="tented-camps" className="mb-12 text-center font-serif text-4xl font-bold">
             Authentic <strong>Tented Camps</strong> for <strong>Budget Safaris in Kenya</strong>
           </h2>
           <div className="grid gap-12 md:grid-cols-2">
@@ -645,7 +645,7 @@ export default async function BudgetToursPage() {
         <div className="container mx-auto px-4">
           <div className="grid gap-12 md:grid-cols-2">
             <div>
-              <h2 className="mb-6 font-serif text-3xl font-bold">
+              <h2 id="what-includes" className="mb-6 font-serif text-3xl font-bold">
                 Your <strong>Unforgettable Experience</strong> Includes
               </h2>
               <ul className="space-y-3">
@@ -667,7 +667,7 @@ export default async function BudgetToursPage() {
               </ul>
             </div>
             <div>
-              <h2 className="mb-6 font-serif text-3xl font-bold">
+              <h2 id="what-excluded" className="mb-6 font-serif text-3xl font-bold">
                 Plan Your Perfect <strong>Cheap Tours in Kenya</strong>
               </h2>
               <ul className="space-y-3">
@@ -695,7 +695,7 @@ export default async function BudgetToursPage() {
       {/* ========== MIGRATION FOCUS SECTION ========== */}
       <section className="py-16 bg-green-50">
         <div className="container mx-auto px-4">
-          <h2 className="mb-8 text-center font-serif text-4xl font-bold">
+          <h2 id="wildebeest-migration" className="mb-8 text-center font-serif text-4xl font-bold">
             Witness the Spectacular <strong>Wildebeest Migration</strong> on Budget Tours
           </h2>
           <div className="mx-auto max-w-5xl">
@@ -727,10 +727,85 @@ export default async function BudgetToursPage() {
         </div>
       </section>
 
+      {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
+      <section id="common-questions" className="py-16 bg-muted/30">
+        <div className="container mx-auto px-4">
+          <h2 id="common-questions-heading" className="mb-12 text-center font-serif text-4xl font-bold">
+            Common Questions About Budget Safaris in Kenya
+          </h2>
+          <div className="space-y-6">
+            <div>
+              <h3 id="what-is-budget-safari" className="text-xl font-semibold text-primary mb-2">
+                What is a budget safari in Kenya?
+              </h3>
+              <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                A budget safari in Kenya is an affordable wildlife tour that includes game drives in
+                4x4 vehicles, accommodation in tented camps, park fees, and expert guides. Prices start
+                from $450 per person for group safaris to Masai Mara National Reserve.
+              </p>
+            </div>
+            <div>
+              <h3 id="budget-safari-includes" className="text-xl font-semibold text-primary mb-2">
+                What is included in a budget safari?
+              </h3>
+              <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                Our budget safaris include accommodation in comfortable tented camps, all game viewing
+                drives in Masai Mara National Reserve, professional guides, meals, and transport. You
+                will see lions, leopards, and the wildebeest migration.
+              </p>
+            </div>
+            <div>
+              <h3 id="best-time-budget-safari" className="text-xl font-semibold text-primary mb-2">
+                When is the best time for a budget safari?
+              </h3>
+              <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                The best time for a budget safari in Kenya is July to October for the Great Wildebeest
+                Migration, or January to March for calving season. These periods offer excellent game
+                viewing and accessible pricing on group departures.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-8 overflow-x-auto">
+            <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
+              <thead>
+                <tr className="bg-primary text-primary-foreground">
+                  <th className="p-5 text-left font-semibold">Feature</th>
+                  <th className="p-5 font-semibold">Group Safari</th>
+                  <th className="p-5 font-semibold">Private Safari</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y">
+                <tr>
+                  <td className="p-5 font-medium">Price from</td>
+                  <td className="p-5 text-green-600 font-semibold">$450 per person</td>
+                  <td className="p-5">Custom quote</td>
+                </tr>
+                <tr>
+                  <td className="p-5 font-medium">Group size</td>
+                  <td className="p-5 text-green-600 font-semibold">2–8 travellers</td>
+                  <td className="p-5">Your party only</td>
+                </tr>
+                <tr>
+                  <td className="p-5 font-medium">Itinerary</td>
+                  <td className="p-5 text-green-600 font-semibold">Fixed departures</td>
+                  <td className="p-5">Fully customizable</td>
+                </tr>
+                <tr>
+                  <td className="p-5 font-medium">Guide</td>
+                  <td className="p-5 text-green-600 font-semibold">Shared expert guide</td>
+                  <td className="p-5">Private driver-guide</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       {/* ========== FAQ SECTION ========== */}
       <section className="py-16 bg-gray-50">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl font-bold">
+          <h2 id="faq" className="mb-12 text-center font-serif text-4xl font-bold">
             Frequently Asked Questions About <strong>Budget Safaris Kenya</strong>
           </h2>
           <div className="max-w-4xl mx-auto space-y-4">
@@ -754,7 +829,7 @@ export default async function BudgetToursPage() {
       {/* ========== FINAL CTA SECTION ========== */}
       <section className="py-16 bg-gradient-to-br from-green-700 to-green-800 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="mb-6 font-serif text-4xl font-bold">
+          <h2 id="final-cta" className="mb-6 font-serif text-4xl font-bold">
             Ready for Your <strong>Unforgettable Safari Experience</strong>?
           </h2>
           <div className="max-w-5xl mx-auto pl-70 mb-8">
@@ -778,11 +853,11 @@ export default async function BudgetToursPage() {
               </a>
             </Button>
           </div>
-          <h6 className="mt-8 text-sm opacity-90 flex justify-center gap-6 flex-wrap">
+          <p className="mt-8 text-sm opacity-90 flex justify-center gap-6 flex-wrap">
             <span className="flex items-center gap-2"><Phone size={14} /> +254 726 485 228</span>
             <span className="flex items-center gap-2"><Mail size={14} /> info@jaetravel.co.ke</span>
             <span className="flex items-center gap-2"><CreditCard size={14} /> Secure Payment</span>
-          </h6>
+          </p>
         </div>
       </section>
 

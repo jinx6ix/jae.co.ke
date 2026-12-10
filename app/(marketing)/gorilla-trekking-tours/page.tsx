@@ -20,11 +20,11 @@ import JsonLd from "@/components/JsonLd";
 
 const CONFIG = {
   slug: "gorilla-trekking-tours",
-  title: "Gorilla Trekking Tours & Safaris 2026 | Rwanda & Uganda",
+  title: "Gorilla Trekking Tours & Safaris 2027 | Rwanda & Uganda",
   description:
-    "2026 gorilla trekking in Rwanda & Uganda. See mountain gorillas in Volcanoes NP & Bwindi. Permits from $800, expert guides & lodges.",
+    "2027 gorilla trekking in Rwanda & Uganda. See mountain gorillas in Volcanoes NP & Bwindi. Permits from $800, expert guides & lodges.",
   h1: "Gorilla Trekking",
-  h1Sub: "Tours 2026",
+  h1Sub: "Tours 2027",
   subtitle: "Stand meters from endangered mountain gorillas in Bwindi Impenetrable Forest (Uganda) & Volcanoes National Park (Rwanda)",
   featuredToursTitle: "Featured Gorilla Trekking Tours",
 };
@@ -53,14 +53,14 @@ export const metadata: Metadata = buildPageMetadata({
   image: "/media/gorilla-trekking-difficulty-1200x630.webp",
   imageAlt: "Mountain Gorilla Trekking in Uganda",
   keywords: [
-    "gorilla trekking tours 2026",
+    "gorilla trekking tours 2027",
     "mountain gorilla safari Uganda Rwanda",
-    "Bwindi gorilla trek permit 2026",
-    "Volcanoes National Park gorilla Rwanda 2026",
-    "gorilla trekking prices 2026",
+    "Bwindi gorilla trek permit 2027",
+    "Volcanoes National Park gorilla Rwanda 2027",
+    "gorilla trekking prices 2027",
     "best time gorilla trekking dry season",
     "gorilla habituation experience Uganda",
-    "gorilla permit booking 2026",
+    "gorilla permit booking 2027",
     "Jae Travel gorilla safaris",
     "east africa gorilla trekking",
   ],
@@ -100,7 +100,7 @@ const jsonLd = {
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.jaetravel.co.ke" },
         { "@type": "ListItem", position: 2, name: "Destinations", item: "https://www.jaetravel.co.ke/destinations" },
         { "@type": "ListItem", position: 3, name: "Uganda & Rwanda", item: "https://www.jaetravel.co.ke/destinations/uganda" },
-        { "@type": "ListItem", position: 4, name: "Gorilla Trekking Tours 2026", item: "https://www.jaetravel.co.ke/gorilla-trekking-tours" }
+        { "@type": "ListItem", position: 4, name: "Gorilla Trekking Tours 2027", item: "https://www.jaetravel.co.ke/gorilla-trekking-tours" }
       ]
     },
 
@@ -108,7 +108,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/gorilla-trekking-tours#product",
-      name: "Gorilla Trekking Tours 2026 – Uganda & Rwanda",
+      name: "Gorilla Trekking Tours 2027 – Uganda & Rwanda",
       description: "Guaranteed mountain gorilla trekking permits in Bwindi (Uganda) and Volcanoes National Park (Rwanda). Expert local trackers and luxury lodges.",
       brand: { "@type": "Brand", name: "Jae Travel Expeditions" },
       offers: {
@@ -117,8 +117,8 @@ const jsonLd = {
         highPrice: "6500",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: "12"
       },
     },
@@ -149,7 +149,7 @@ const jsonLd = {
       mainEntity: [
         {
           "@type": "Question",
-          name: "How much does a gorilla trekking permit cost in 2026?",
+          name: "How much does a gorilla trekking permit cost in 2027?",
           acceptedAnswer: {
             "@type": "Answer",
             text: "Uganda (Bwindi) permits cost $800 while Rwanda (Volcanoes National Park) permits cost $1,500 per person per trek."
@@ -165,7 +165,7 @@ const jsonLd = {
         },
         {
           "@type": "Question",
-          name: "How far in advance should I book gorilla trekking for 2026?",
+          name: "How far in advance should I book gorilla trekking for 2027?",
           acceptedAnswer: {
             "@type": "Answer",
             text: "We recommend booking 12–18 months in advance, especially for the peak dry season (June–September)."
@@ -184,7 +184,7 @@ const jsonLd = {
         type="category"
         slug="gorilla-trekking-tours"
         categoryOpts={{
-          title: "Gorilla Trekking Tours Rwanda & Uganda 2026",
+          title: "Gorilla Trekking Tours Rwanda & Uganda 2027",
           description: "Mountain gorilla trekking in Rwanda's Volcanoes NP and Uganda's Bwindi Forest. Expert guides, permits included.",
           image: "/media/gorilla-trekking-difficulty-1200x630.webp",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("gorilla") || t.title?.toLowerCase().includes("gorilla") || t.description?.toLowerCase().includes("gorilla")) : [],
@@ -236,7 +236,7 @@ const jsonLd = {
               <li><span className="text-gray-300">/</span></li>
               <li><Link href="/uganda-rwanda" className="hover:text-green-600 transition">Uganda & Rwanda</Link></li>
               <li><span className="text-gray-300">/</span></li>
-              <li className="text-gray-900 font-medium">Gorilla Trekking Tours 2026</li>
+              <li className="text-gray-900 font-medium">Gorilla Trekking Tours 2027</li>
             </ol>
           </nav>
 
@@ -462,7 +462,7 @@ const jsonLd = {
                   location={tour.location || "Uganda / Rwanda"}
                   imageUrl={tour.image ? `https://www.jaetravel.co.ke${tour.image}` : fallbackImages[index % fallbackImages.length]}
                   checkInText="Permits included"
-                  href={tour.url || `/tours/${tour.slug || "gorilla-trek-2026"}`}
+                  href={tour.url || `/tours/${tour.slug || "gorilla-trek-2027"}`}
                   badge={index === 0 ? "Best Seller" : index === 1 ? "Top Rated" : undefined}
                 />
               ))}
@@ -499,7 +499,7 @@ const jsonLd = {
               </h2>
               
               <p className="text-lg text-white/80 mb-12 max-w-2xl mx-auto">
-                Limited permits • 1,063 gorillas remain • Peak dry season (June-Sep) filling fast. Book now for 2026.
+                Limited permits • 1,063 gorillas remain • Peak dry season (June-Sep) filling fast. Book now for 2027.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">

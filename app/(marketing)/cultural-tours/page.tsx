@@ -51,10 +51,10 @@ import JsonLd from "@/components/JsonLd"
 
 const CONFIG = {
   slug: "cultural-tours",
-  title: "Cultural & City Tours 2026 | Maasai Villages, Stone Town & Kigali | Jae Travel Expeditions",
+  title: "Cultural & City Tours 2027 | Maasai Villages, Stone Town & Kigali | Jae Travel Expeditions",
   description: "Immerse yourself in East Africa's rich cultures. Visit Maasai villages, explore Stone Town's ancient streets, discover Kigali's history, and experience local traditions. Guided cultural experiences from $80 USD.",
   h1: "Cultural & City",
-  h1Sub: "Experiences 2026",
+  h1Sub: "Experiences 2027",
   subtitle: "Immerse Yourself in East Africa's Rich Heritage – Maasai Traditions, Stone Town's History & Rwandan Culture",
   featuredToursTitle: "Cultural Experience Packages",
   filterFn: (tour: any) => 
@@ -111,7 +111,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/cultural-tours#product",
-      name: "Cultural Experience Packages 2026",
+      name: "Cultural Experience Packages 2027",
       description: "Guided cultural tours and city experiences across East Africa.",
       brand: {
         "@type": "Brand",
@@ -123,8 +123,8 @@ const jsonLd = {
         highPrice: "650",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: culturalTours.length.toString(),
       },
     },
@@ -194,7 +194,7 @@ const jsonLd = {
               <li><span className="text-gray-300">/</span></li>
               <li><Link href="/safari-types" className="hover:text-purple-600 transition">Safari Types</Link></li>
               <li><span className="text-gray-300">/</span></li>
-              <li className="text-gray-900 font-medium">Cultural & City Experiences 2026</li>
+              <li className="text-gray-900 font-medium">Cultural & City Experiences 2027</li>
             </ol>
           </nav>
           

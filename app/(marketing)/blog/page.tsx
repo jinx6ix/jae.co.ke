@@ -28,9 +28,9 @@ const blogFaqs = [
       "Every article is written by JaeTravel Expeditions' Nairobi and East Africa field specialists—including founder Antony Waititu, senior KPSGA-certified driver-guides, and conservation advisors—based on direct experience operating accessible and classic safaris across Kenya, Tanzania, Rwanda, and Uganda.",
   },
   {
-    question: "Do your safari cost and accessibility guides reflect 2026 park rates?",
+    question: "Do your safari cost and accessibility guides reflect 2027 park rates?",
     answer:
-      "Yes. Pricing articles reflect current 2026 national park entry fees, conservancy levies, gorilla permit fees in Rwanda and Uganda, and audited wheelchair-accessible vehicle and lodge rates.",
+      "Yes. Pricing articles reflect current 2027 national park entry fees, conservancy levies, gorilla permit fees in Rwanda and Uganda, and audited wheelchair-accessible vehicle and lodge rates.",
   },
   {
     question: "Can I book the exact safari routes featured in your blog posts?",
@@ -47,7 +47,7 @@ const blogFaqs = [
 export const metadata: Metadata = buildPageMetadata({
   title: "East Africa Safari Blog & Field Guides | JaeTravel",
   description:
-    "First-hand safari planning guides, 2026 park cost breakdowns, wheelchair accessibility audits, and wildlife notes across Kenya, Tanzania, Rwanda & Uganda.",
+    "First-hand safari planning guides, 2027 park cost breakdowns, wheelchair accessibility audits, and wildlife notes across Kenya, Tanzania, Rwanda & Uganda.",
   path: "/blog",
   imageAlt: "East Africa safari field journal by JaeTravel Expeditions",
   badge: `${blogPosts.length} Field Guides`,
@@ -95,7 +95,7 @@ export default function BlogPage() {
       "First-hand safari guides, wheelchair accessibility audits, and wildlife notes written by JaeTravel Expeditions specialists.",
     image: blogOgImage(blogPosts[0]),
     datePublished: "2024-01-15",
-    dateModified: "2026-12-09",
+    dateModified: "2027-12-09",
     breadcrumbs: [{ name: "Blog", url: "/blog" }],
     faqs: blogFaqs,
     extraNodes: [
@@ -137,12 +137,12 @@ export default function BlogPage() {
           <Breadcrumbs schema={false} items={[{ name: "Blog", url: "/blog" }]} />
 
           <div className="mt-4 max-w-3xl">
-            <PageDate publishedAt="2024-01-15" updatedAt="2026-12-09" />
+            <PageDate publishedAt="2024-01-15" updatedAt="2027-12-09" />
             <h1 className="mt-3 font-serif text-4xl font-bold tracking-tight text-foreground md:text-5xl">
               East Africa Safari Field Journal
             </h1>
             <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-              Practical planning guides, transparent 2026 park cost breakdowns, and audited wheelchair accessibility
+              Practical planning guides, transparent 2027 park cost breakdowns, and audited wheelchair accessibility
               reports written by our Nairobi guides and safari specialists.
             </p>
           </div>

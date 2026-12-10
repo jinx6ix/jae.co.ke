@@ -13,7 +13,7 @@ import { Button } from "@/components/ui/button"
 import { faqSchema } from "./faq-schema"
 import JsonLd from "@/components/JsonLd"
 
-// BULLET-PROOF DESTINATIONS SCHEMA — IMAGE + RICH RESULTS (2025–2026)
+// BULLET-PROOF DESTINATIONS SCHEMA — IMAGE + RICH RESULTS (2025–2027)
 const destinationsSchema = {
   "@context": "https://schema.org",
   "@graph": [

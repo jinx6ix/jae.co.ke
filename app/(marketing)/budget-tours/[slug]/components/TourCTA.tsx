@@ -26,7 +26,7 @@ export default function TourCTA({ tour }: TourCTAProps) {
           Ready for Your Adventure?
         </h2>
         <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed">
-          Book your {tour.title} today and secure the best price for 2026.
+          Book your {tour.title} today and secure the best price for 2027.
           Limited spots available for this popular budget safari.
         </p>
 

@@ -270,7 +270,7 @@ const faqItems = vehicleHireFAQs
             Kenya's #1 Safari Vehicle Hire
           </p>
           <h1 id="vehicle-hire-heading" className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-                      Hire Safari Vehicles in Kenya
+                      Hire Safari Vehicles in Kenya{" "}
                       <span className="block text-primary mt-2">Land Cruisers & Tour Vans</span>
                     </h1>
                     <AnswerSummary id="vehicle-hire-answer-summary">

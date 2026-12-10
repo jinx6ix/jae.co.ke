@@ -23,7 +23,7 @@ import {
 const BASE_URL = "https://www.jaetravel.co.ke"
 const PATH = "/tour-operators-in-kenya"
 const URL = BASE_URL + PATH
-const NOW = "2026-11-27"
+const NOW = "2027-11-27"
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Tour Operators in Kenya | Licensed Safari Experts",

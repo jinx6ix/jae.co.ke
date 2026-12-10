@@ -1,7 +1,7 @@
 # SAGE SEO/AEO/GEO Report
 
 **URL:** https://www.jaetravel.co.ke/blog/is-travelling-across-east-africa-on-top-of-your-wish-list-we-at-safari-fantasy-will-give-y
-**Date:** 11/11/2026, 11:58:15 AM
+**Date:** 11/11/2027, 11:58:15 AM
 **Overall Score:** 61/100 (Grade: C)
 
 ---

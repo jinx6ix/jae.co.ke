@@ -9,7 +9,7 @@ export const AccessibleNav = () => {
     { name: "Research Hub", href: "/accessible-tourism-research" },
     { name: "Safari Index", href: "/accessible-safari-index" },
     { name: "Methodology", href: "/accessible-safari-methodology" },
-    { name: "2026 Kenya Report", href: "/accessible-safari-report-2026" },
+    { name: "2027 Kenya Report", href: "/accessible-safari-report-2027" },
     { name: "Verified Safaris", href: "/accessible-safaris" },
   ]
 

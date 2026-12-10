@@ -54,11 +54,11 @@ import JsonLd from "@/components/JsonLd"
 
 const CONFIG = {
   slug: "beach-holidays",
-  title: "Beach & Island Holidays 2026 | Zanzibar, Diani & Mombasa",
+  title: "Beach & Island Holidays 2027 | Zanzibar, Diani & Mombasa",
   description:
     "Relax on East Africa’s top beaches: Zanzibar, Diani, Pemba & Mombasa. White sands, diving, resorts & island escapes from $350.",
   h1: "Beach & Island",
-  h1Sub: "Holidays 2026",
+  h1Sub: "Holidays 2027",
   subtitle: "Paradise Found – White Sands, Turquoise Waters & Island Escapes Along East Africa's Pristine Coastline",
   featuredToursTitle: "Beach Holiday Packages",
   filterFn: (tour: any) => 
@@ -117,7 +117,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/beach-holidays#product",
-      name: "Beach Holiday Packages 2026",
+      name: "Beach Holiday Packages 2027",
       description: "Luxury beach holidays and island escapes across East Africa's coastline and lakes.",
       brand: {
         "@type": "Brand",
@@ -129,8 +129,8 @@ const jsonLd = {
         highPrice: "2500",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        validFrom: "2026-01-01",
-        validThrough: "2026-12-31",
+        validFrom: "2027-01-01",
+        validThrough: "2027-12-31",
         offerCount: beachTours.length.toString(),
       },
     },
@@ -200,7 +200,7 @@ const jsonLd = {
               <li><span className="text-gray-300">/</span></li>
               <li><Link href="/safari-types" className="hover:text-blue-400 transition">Safari Types</Link></li>
               <li><span className="text-gray-300">/</span></li>
-              <li className="text-gray-900 font-medium">Beach & Island Holidays 2026</li>
+              <li className="text-gray-900 font-medium">Beach & Island Holidays 2027</li>
             </ol>
           </nav>
           

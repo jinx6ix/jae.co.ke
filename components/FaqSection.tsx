@@ -19,7 +19,7 @@ const FaqSection = () => {
       answer: "All our packages include: Private 4x4 safari vehicle, professional English-speaking guide, park entry fees (conservation fees), accommodations as specified, meals as per itinerary, airport transfers, and 24/7 support from our Nairobi office. International flights and visas are not included."
     },
     {
-      question: "How far in advance should I book for 2026?",
+      question: "How far in advance should I book for 2027?",
       answer: "For peak season (July-October), we recommend booking 8-12 months in advance as luxury camps fill up quickly. For green season (January-March), 4-6 months is usually sufficient. However, we always check last-minute availability — contact us for current openings."
     },
     {
