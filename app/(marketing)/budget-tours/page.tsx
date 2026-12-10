@@ -71,7 +71,7 @@ export const metadata: Metadata = buildPageMetadata({
 })
 
 const absoluteUrl = "https://www.jaetravel.co.ke/budget-tours";
-const heroImage = "https://www.jaetravel.co.ke/fantasticafrica-20240806-0001.jpg";
+const heroImage = "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/fantasticafrica-20240806-0001.jpg";
 
 // Limit to first 6 tours for schema (to avoid too large JSON)
 const featuredTours = budgetTours.slice(0, 6);
@@ -108,7 +108,7 @@ const schema = {
       "name": "JaeTravel Expeditions",
       "description": "Professional Kenya tour operator specializing in budget safaris, cheap safaris in Kenya, budget tours in Kenya, and unforgettable safari experiences",
       "url": "https://www.jaetravel.co.ke",
-      "logo": "https://www.jaetravel.co.ke/logo.png",
+      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
       "telephone": "+254726485228",
       "email": "info@jaetravel.co.ke",
       "priceRange": "$$",
@@ -214,7 +214,7 @@ const schema = {
           "@id": `https://www.jaetravel.co.ke${tour.url}#trip`,
           "name": tour.title,
           "description": tour.shortDescription || tour.description,
-          "image": `https://www.jaetravel.co.ke${tour.image.startsWith('/') ? tour.image : `/${tour.image}`}`,
+          "image": `https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com${tour.image.startsWith('/') ? tour.image : `/${tour.image}`}`,
           "duration": tour.duration,
           "touristType": ["Budget Travelers", "Adventure Seekers", "Wildlife Enthusiasts"],
           "itinerary": {
@@ -303,7 +303,7 @@ const schema = {
       "@id": `${absoluteUrl}#video`,
       "name": "Budget Safari in Masai Mara - Wildebeest Migration Highlights",
       "description": "Experience the thrill of witnessing the Great Wildebeest Migration on a budget safari in Kenya. See lions, leopards, and river crossings.",
-      "thumbnailUrl": "https://www.jaetravel.co.ke/migration-thumb.jpg",
+      "thumbnailUrl": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/migration-thumb.jpg",
       "uploadDate": "2025-01-01T00:00:00Z",
       "duration": "PT2M30S",
       "contentUrl": "https://www.jaetravel.co.ke/videos/budget-safari-masai-mara.mp4",

@@ -20,7 +20,7 @@ const bigFiveSchema = {
       "@id": "https://www.jaetravel.co.ke/#organization",
       "name": "Jae Travel Expeditions",
       "url": "https://www.jaetravel.co.ke",
-      "logo": "https://www.jaetravel.co.ke/logo.png",
+      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
       "sameAs": ["https://www.facebook.com/JaeTravelExpeditions", "https://www.instagram.com/JaeTravelExpeditions"],
     },
     // WebSite
@@ -86,7 +86,7 @@ const bigFiveSchema = {
       "@id": "https://www.jaetravel.co.ke/big-five/#masai-mara-trip",
       "name": "7-Day Big Five Masai Mara Safari – Wheelchair Accessible",
       "description": "Ultimate Big Five experience in Masai Mara with daily game drives, adapted safari vehicles, and luxury accessible lodges.",
-      "image": "https://www.jaetravel.co.ke/Big-5.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Big-5.jpg",
       "offers": {
         "@type": "Offer",
         "url": "https://www.jaetravel.co.ke/tours/masai-mara-safari-adventure",

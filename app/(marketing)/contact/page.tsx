@@ -29,7 +29,7 @@ const contactPageSchema = {
       "@id": "https://www.jaetravel.co.ke/#organization",
       "name": "Jae Travel Expeditions",
       "url": "https://www.jaetravel.co.ke",
-      "logo": "https://www.jaetravel.co.ke/logo.png",
+      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
       "telephone": "+254726485228",
       "address": {
         "@type": "PostalAddress",

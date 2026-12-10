@@ -192,7 +192,7 @@ const schema = {
       "@id": "https://www.jaetravel.co.ke/#organization",
       "name": "Jae Travel Expeditions – Wheelchair Accessible Safari Kenya 2027",
       "url": "https://www.jaetravel.co.ke",
-      "logo": "https://www.jaetravel.co.ke/logo.png",
+      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
       "description":
         "East Africa's #1 specialist in wheelchair accessible safaris Kenya 2027 – German hydraulic lift vehicles (400kg), barrier-free lodges, disability-trained guides for Masai Mara, Serengeti, and gorilla trekking.",
       "telephone": "+254726485228",
@@ -281,7 +281,7 @@ const schema = {
         {
           "@type": "ImageObject",
           "contentUrl":
-            "https://www.jaetravel.co.ke/7dd878ab-e7e6-4aa4-bcef-54a611fbdf01.jpg",
+            "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/7dd878ab-e7e6-4aa4-bcef-54a611fbdf01.jpg",
           "name": "Wheelchair Accessible Safari Lion Sighting Kenya",
           "description":
             "Wheelchair user viewing lions from hydraulic lift vehicle Masai Mara Kenya",
@@ -289,7 +289,7 @@ const schema = {
         {
           "@type": "ImageObject",
           "contentUrl":
-            "https://www.jaetravel.co.ke/images/accessible-safari-wheelchair.jpg",
+            "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images/accessible-safari-wheelchair.jpg",
           "name": "Hydraulic Lift Wheelchair Accessible Safari Vehicle Kenya",
           "description":
             "Custom 4x4 with 400kg hydraulic lift for wheelchair accessible safari Kenya 2027",
@@ -361,7 +361,7 @@ const schema = {
       "description":
         "Real footage: wheelchair user entering hydraulic lift vehicle for Masai Mara game drive.",
       "thumbnailUrl":
-        "https://www.jaetravel.co.ke/video-thumbnail-accessible-safari.jpg",
+        "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/video-thumbnail-accessible-safari.jpg",
       "uploadDate": "2027-02-01",
       "duration": "PT90S",
       "contentUrl":

@@ -16,8 +16,8 @@ const transportSchema = {
       "@id": "https://www.jaetravel.co.ke/#organization",
       "name": "Jae Travel Expeditions – Transportation Services Kenya & East Africa",
       "url": "https://www.jaetravel.co.ke",
-      "logo": "https://www.jaetravel.co.ke/logo.png",
-      "image": "https://www.jaetravel.co.ke/14.jpeg",
+      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/14.jpeg",
       "telephone": "+254726485228",
       "email": "info@jaetravel.co.ke",
       "address": {
@@ -125,7 +125,7 @@ const transportSchema = {
       "breadcrumb": { "@id": "https://www.jaetravel.co.ke/other-services/#breadcrumb" },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://www.jaetravel.co.ke/14.jpeg",
+        "url": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/14.jpeg",
         "width": 1200,
         "height": 800
       },
@@ -171,7 +171,7 @@ const transportSchema = {
               "description": "24/7 airport pickup and drop-off with flight monitoring and meet & greet service",
               "image": {
                 "@type": "ImageObject",
-                "url": "https://www.jaetravel.co.ke/waaa.jpg",
+                "url": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/waaa.jpg",
                 "width": 1200,
                 "height": 800,
                 "name": "Nairobi Airport Transfer Service JKIA",
@@ -190,7 +190,7 @@ const transportSchema = {
               "description": "4x4 Land Cruisers with pop-up roof ideal for game drives in Maasai Mara and Serengeti",
               "image": {
                 "@type": "ImageObject",
-                "url": "https://www.jaetravel.co.ke/14.jpeg",
+                "url": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/14.jpeg",
                 "width": 1200,
                 "height": 800,
                 "name": "Safari Vehicle Maasai Mara Kenya",
@@ -213,7 +213,7 @@ const transportSchema = {
               "description": "Minibuses and coaches for large groups, conferences and tour packages",
               "image": {
                 "@type": "ImageObject",
-                "url": "https://www.jaetravel.co.ke/waaa.jpg",
+                "url": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/waaa.jpg",
                 "width": 1200,
                 "height": 800,
                 "name": "Group Transport Minibus Kenya"

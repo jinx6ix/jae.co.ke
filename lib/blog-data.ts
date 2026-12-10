@@ -45,7 +45,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2025-01-15",
     "updatedAt": "2027-12-09",
     "category": "Travel Tips",
-    "image": "/masai-mara-migration.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/masai-mara-migration.jpg",
     "metaTitle": "Best Time to Visit Masai Mara for Great Migration 2025",
     "metaDescription": "Plan your perfect Masai Mara safari with our comprehensive guide to the Great Migration. Learn the best months, what to expect, and expert tips for witnessing this natural wonder in Kenya.",
     "keywords": [
@@ -104,7 +104,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2025-01-10",
     "updatedAt": "2027-12-09",
     "category": "Accessibility",
-    "image": "/accessible-safari-wheelchair.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/accessible-safari-wheelchair.jpg",
     "metaTitle": "Accessible Safari Guide for East Africa Wheelchair Tours",
     "metaDescription": "Complete guide to accessible safaris in East Africa for travelers with disabilities. Learn about wheelchair-friendly tours, adapted vehicles, accessible accommodations, and inclusive travel options in Kenya, Tanzania, Rwanda, and Uganda.",
     "keywords": [
@@ -149,7 +149,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2025-01-05",
     "updatedAt": "2027-12-09",
     "category": "Wildlife",
-    "image": "/mountain-gorilla-trekking.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/mountain-gorilla-trekking.jpg",
     "metaTitle": "Gorilla Trekking Tips Rwanda & Uganda Complete Guide 2025",
     "metaDescription": "Essential tips for your first gorilla trekking experience in Rwanda and Uganda. Expert advice on permits, preparation, what to wear, and how to make the most of your mountain gorilla encounter.",
     "keywords": [
@@ -191,7 +191,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2024-12-28",
     "updatedAt": "2027-12-09",
     "category": "Destinations",
-    "image": "/tanzania-serengeti.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/tanzania-serengeti.jpg",
     "metaTitle": "Serengeti vs Masai Mara Safari Comparison Guide 2025",
     "metaDescription": "Detailed comparison of Serengeti and Masai Mara safaris. Learn the differences, advantages, costs, and which destination is best for your African safari adventure in Kenya or Tanzania.",
     "keywords": [
@@ -258,7 +258,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2024-12-20",
     "updatedAt": "2027-12-09",
     "category": "Luxury Travel",
-    "image": "/kenya-safari-landscape.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/kenya-safari-landscape.jpg",
     "metaTitle": "Top 10 Luxury Safari Lodges in East Africa 2025 Guide",
     "metaDescription": "Discover the most exclusive luxury safari lodges in East Africa. Expert reviews of premium accommodations in Kenya, Tanzania, Rwanda, and Uganda for unforgettable wildlife experiences.",
     "keywords": [
@@ -285,7 +285,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2024-12-15",
     "updatedAt": "2027-12-09",
     "category": "Family Travel",
-    "image": "/kenya-safari-landscape.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/kenya-safari-landscape.jpg",
     "metaTitle": "Ultimate Family Safari Guide East Africa with Kids 2025",
     "metaDescription": "Complete guide to family safaris in East Africa. Expert tips for traveling with children, best family-friendly lodges, age considerations, and how to plan the perfect safari adventure for kids.",
     "keywords": [
@@ -312,7 +312,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2024-12-10",
     "updatedAt": "2027-12-09",
     "category": "Photography",
-    "image": "/laikipia-kenya-photography-safari.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/laikipia-kenya-photography-safari.jpg",
     "metaTitle": "Wildlife Photography Safari Tips East Africa Guide 2025",
     "metaDescription": "Master wildlife photography on your East African safari. Expert tips on camera equipment, settings, composition, lighting, and techniques for capturing stunning safari images in Kenya and Tanzania.",
     "keywords": [
@@ -339,7 +339,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2024-12-05",
     "updatedAt": "2027-12-09",
     "category": "Beach & Islands",
-    "image": "/zanzibar-stone-town-view-min-800x600.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/zanzibar-stone-town-view-min-800x600.jpg",
     "metaTitle": "Zanzibar Beach Extension After Tanzania Safari Guide 2025",
     "metaDescription": "Plan the perfect Zanzibar beach extension after your Tanzania safari. Complete guide to beaches, activities, accommodations, and logistics for combining safari and beach holidays.",
     "keywords": [
@@ -380,7 +380,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2024-11-28",
     "updatedAt": "2027-12-09",
     "category": "Solo Travel",
-    "image": "/kenya-safari-landscape.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/kenya-safari-landscape.jpg",
     "metaTitle": "Solo Female Safari Guide East Africa Safety & Tips 2025",
     "metaDescription": "Complete guide for solo female travelers planning East African safaris. Safety tips, accommodation advice, cultural considerations, and practical information for independent women travelers in Kenya, Tanzania, Rwanda, and Uganda.",
     "keywords": [
@@ -407,7 +407,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2024-11-20",
     "updatedAt": "2027-12-09",
     "category": "Budget Travel",
-    "image": "/kenya-safari-landscape.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/kenya-safari-landscape.jpg",
     "metaTitle": "Budget Safari Guide East Africa Affordable Travel Tips 2025",
     "metaDescription": "Plan an affordable East African safari with our budget travel guide. Money-saving tips, camping safaris, group tours, and budget-friendly destinations in Kenya, Tanzania, Rwanda, and Uganda.",
     "keywords": [
@@ -434,7 +434,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2024-11-15",
     "updatedAt": "2027-12-09",
     "category": "Conservation",
-    "image": "/rwanda-mountain-gorillas.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/rwanda-mountain-gorillas.jpg",
     "metaTitle": "Conservation Safaris Responsible Travel East Africa Guide",
     "metaDescription": "Learn how to travel responsibly on your East African safari. Complete guide to conservation tourism, sustainable practices, community-based tourism, and making positive impact in Kenya, Tanzania, Rwanda, and Uganda.",
     "keywords": [
@@ -461,7 +461,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2025-06-15",
     "updatedAt": "2027-12-09",
     "category": "Conservation",
-    "image": "/bwindi-forest-uganda-gorilla-safaris.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/bwindi-forest-uganda-gorilla-safaris.jpg",
     "metaTitle": "6 Sustainable Travel Tips for East Africa Safari | JaeTravel",
     "metaDescription": "Six practical sustainable safari tips for Kenya, Tanzania, Rwanda & Uganda: solar eco-lodges, zero plastic, community tourism, and responsible wildlife viewing.",
     "keywords": [
@@ -515,7 +515,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-08-14",
     "updatedAt": "2027-12-09",
     "category": "Accessibility",
-    "image": "/accessible-safari-wheelchair.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/accessible-safari-wheelchair.jpg",
     "metaTitle": "Best Accessible Safari Companies in Kenya (2027)",
     "metaDescription": "Looking for the best accessible safari companies in Kenya? This 2027 guide covers wheelchair-friendly operators, adapted vehicles, accessible lodges, and what makes a safari company truly inclusive.",
     "keywords": [
@@ -554,7 +554,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-08-22",
     "updatedAt": "2027-12-09",
     "category": "Accessibility",
-    "image": "/accessible-safari-wheelchair.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/accessible-safari-wheelchair.jpg",
     "metaTitle": "All-Inclusive Accessible Safari Providers in Africa",
     "metaDescription": "Looking for an all-inclusive safari provider that delivers on accessibility? This guide lists what 'all-inclusive accessible' really means in East Africa and how to compare providers.",
     "keywords": [
@@ -592,7 +592,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-09-02",
     "updatedAt": "2027-12-09",
     "category": "Wildlife",
-    "image": "/lake-nakuru-flamingos-in-red-sunset-590x390.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/lake-nakuru-flamingos-in-red-sunset-590x390.jpg",
     "metaTitle": "Where to See Flamingos in the Wild in Kenya (2027)",
     "metaDescription": "Wondering where to see flamingos in the wild in Kenya? This 2027 guide covers Lake Nakuru, Lake Bogoria, Lake Natron, and the best months to see both greater and lesser flamingos.",
     "keywords": [
@@ -631,7 +631,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-09-10",
     "updatedAt": "2027-12-09",
     "category": "Wildlife",
-    "image": "/Big-5.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Big-5.jpg",
     "metaTitle": "Big Five Animals in Kenya — Complete 2027 Guide",
     "metaDescription": "What are the Big Five animals in Kenya? This 2027 guide names all five, explains why they are called the 'Big Five', and shows you the best parks to see each one.",
     "keywords": [
@@ -670,7 +670,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-09-18",
     "updatedAt": "2027-12-09",
     "category": "Accessibility",
-    "image": "/masai-mara-wheelchair-height.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/masai-mara-wheelchair-height.jpg",
     "metaTitle": "Wheelchair-Accessible Safari Packages Kenya (2027)",
     "metaDescription": "Looking for a wheelchair-accessible safari package in Kenya? This 2027 guide explains what 'accessible' really means, the best parks for wheelchair users, and how to compare packages.",
     "keywords": [
@@ -709,7 +709,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-09-25",
     "updatedAt": "2027-12-09",
     "category": "Destinations",
-    "image": "/Ngorongoro-Crater.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Ngorongoro-Crater.jpg",
     "metaTitle": "Is Ngorongoro Crater Worth Visiting from Kenya?",
     "metaDescription": "Is Ngorongoro Crater worth visiting from Kenya? This 2027 guide weighs the journey, the cost, the wildlife, and the alternatives to help you decide.",
     "keywords": [
@@ -748,7 +748,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-10-03",
     "updatedAt": "2027-12-09",
     "category": "Travel Tips",
-    "image": "/masai-mara-migration.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/masai-mara-migration.jpg",
     "metaTitle": "How Much Does a Masai Mara Safari Cost? (2027)",
     "metaDescription": "How much does a Masai Mara safari cost in 2027? This pricing guide breaks down per-person rates, what's included, and how to compare quotes for the Great Migration.",
     "keywords": [
@@ -787,7 +787,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-10-11",
     "updatedAt": "2027-12-09",
     "category": "Destinations",
-    "image": "/masai-mara-migration.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/masai-mara-migration.jpg",
     "metaTitle": "How Big Is the Masai Mara? Size & Conservancies",
     "metaDescription": "How big is the Masai Mara? The Mara ecosystem covers more than 5,000 square kilometers. This guide explains the national reserve, the conservancies, and how they fit together.",
     "keywords": [
@@ -820,7 +820,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-10-19",
     "updatedAt": "2027-12-09",
     "category": "Travel Tips",
-    "image": "/1-day-maasai-mara.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/1-day-maasai-mara.jpg",
     "metaTitle": "How Far Is the Masai Mara from Nairobi? (2027)",
     "metaDescription": "How far is the Masai Mara from Nairobi? The reserve is about 225 km by road or 45 minutes by air. This guide compares driving, flying, and transfer options.",
     "keywords": [
@@ -859,7 +859,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-10-27",
     "updatedAt": "2027-12-09",
     "category": "Budget Travel",
-    "image": "/7-days-budget-kenya.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/7-days-budget-kenya.jpg",
     "metaTitle": "Budget Safari Packages for Solo Travelers Kenya",
     "metaDescription": "Looking for a budget-friendly safari package in Kenya as a solo traveler? This guide covers group joins, single supplements, and how to save without sacrificing the experience.",
     "keywords": [
@@ -898,7 +898,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-11-04",
     "updatedAt": "2027-12-09",
     "category": "Travel Tips",
-    "image": "/kenya-safari-landscape.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/kenya-safari-landscape.jpg",
     "metaTitle": "Best Vacation Packages for Kenya (2027)",
     "metaDescription": "Looking for the best vacation packages for Kenya? This 2027 guide covers safari-and-beach combos, family-friendly packages, honeymoon options, and how to compare quotes.",
     "keywords": [
@@ -937,7 +937,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-11-12",
     "updatedAt": "2027-12-09",
     "category": "Travel Tips",
-    "image": "/landcruiser-pop-up-roof-open.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/landcruiser-pop-up-roof-open.jpg",
     "metaTitle": "Car Rentals in Kenya: Options & Costs (2027)",
     "metaDescription": "Looking for car rentals in Kenya? This 2027 guide covers 4x4 rental options, costs, insurance, and whether self-drive makes sense for your safari.",
     "keywords": [
@@ -970,7 +970,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-11-20",
     "updatedAt": "2027-12-09",
     "category": "Wildlife",
-    "image": "/Amboseli-National-Park-Elephantsssss.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Amboseli-National-Park-Elephantsssss.jpg",
     "metaTitle": "Where to See Elephants in Kenya (2027)",
     "metaDescription": "Where can you see elephants in Kenya? This 2027 guide covers Amboseli, Tsavo, Samburu, the Masai Mara, and five more parks where elephant sightings are guaranteed.",
     "keywords": [
@@ -1009,7 +1009,7 @@ export const blogPosts: BlogPost[] = [
     "publishedAt": "2027-11-28",
     "updatedAt": "2027-12-09",
     "category": "Travel Tips",
-    "image": "/4-Days-Masai-Mara-Wildebeest-safari.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/4-Days-Masai-Mara-Wildebeest-safari.jpg",
     "metaTitle": "How Much Does an East Africa Trip Cost? (2027)",
     "metaDescription": "How much does an East Africa safari trip cost in 2027? This pricing guide covers Kenya, Tanzania, Rwanda, and Uganda, with sample budgets for every style.",
     "keywords": [

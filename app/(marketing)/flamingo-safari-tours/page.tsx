@@ -96,10 +96,10 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "TravelAgency",
-      "@id": "https://www.jaetravel.co.ke/#organization",
+      "@id": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/#organization",
       name: "Jae Travel Expeditions",
       url: "https://www.jaetravel.co.ke",
-      logo: "https://www.jaetravel.co.ke/logo.png",
+      logo: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
       sameAs: [
         "https://www.facebook.com/jaetravel",
         "https://www.instagram.com/jaetravel",
@@ -131,15 +131,15 @@ const jsonLd = {
     },
     {
       "@type": "Product",
-      "@id": "https://www.jaetravel.co.ke/flamingo-safari-tours#product",
+      "@id": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/flamingo-safari-tours#product",
       name: "Flamingo Safari Packages 2027",
       description: "Private guided safaris to Lake Nakuru for flamingo viewing, rhino sanctuary, and birdwatching. Includes park fees, 4x4 transport, and expert guide.",
       image: [
-        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/lake-nakuru-flamingos-in-red-sunset-590x390.webp", width: 590, height: 390, caption: "Flamingos at Lake Nakuru", name: "Flamingos at Lake Nakuru" },
-        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/WhatsApp Image 2027-11-23 at 12.58.46 PM.webp", width: 1067, height: 1600, caption: "Lake Nakuru flamingo safari", name: "Lake Nakuru flamingo safari" },
-        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/WhatsApp Image 2027-11-23 at 12.59.05 PM.webp", width: 1067, height: 1600, caption: "Pink flamingos Lake Nakuru", name: "Pink flamingos Lake Nakuru" },
-        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/WhatsApp Image 2027-11-23 at 12.59.28 PM.webp", width: 1067, height: 1600, caption: "Flamingo safari tour Kenya", name: "Flamingo safari tour Kenya" },
-        { "@type": "ImageObject", url: "https://www.jaetravel.co.ke/media/WhatsApp Image 2027-11-23 at 1.01.52 PM.webp", width: 1067, height: 1600, caption: "Lake Nakuru flamingo viewing", name: "Lake Nakuru flamingo viewing" },
+        { "@type": "ImageObject", url: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/media/lake-nakuru-flamingos-in-red-sunset-590x390.webp", width: 590, height: 390, caption: "Flamingos at Lake Nakuru", name: "Flamingos at Lake Nakuru" },
+        { "@type": "ImageObject", url: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/media/WhatsApp Image 2027-11-23 at 12.58.46 PM.webp", width: 1067, height: 1600, caption: "Lake Nakuru flamingo safari", name: "Lake Nakuru flamingo safari" },
+        { "@type": "ImageObject", url: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/media/WhatsApp Image 2027-11-23 at 12.59.05 PM.webp", width: 1067, height: 1600, caption: "Pink flamingos Lake Nakuru", name: "Pink flamingos Lake Nakuru" },
+        { "@type": "ImageObject", url: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/media/WhatsApp Image 2027-11-23 at 12.59.28 PM.webp", width: 1067, height: 1600, caption: "Flamingo safari tour Kenya", name: "Flamingo safari tour Kenya" },
+        { "@type": "ImageObject", url: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/media/WhatsApp Image 2027-11-23 at 1.01.52 PM.webp", width: 1067, height: 1600, caption: "Lake Nakuru flamingo viewing", name: "Lake Nakuru flamingo viewing" },
       ],
       brand: {
         "@type": "Brand",
@@ -189,10 +189,10 @@ const jsonLd = {
     },
     {
       "@type": "VideoObject",
-      "@id": "https://www.jaetravel.co.ke/flamingo-safari-tours#video",
+      "@id": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/flamingo-safari-tours#video",
       name: "Flamingo Safari at Lake Nakuru - Thousands of Pink Flamingos",
       description: "Witness the spectacular pink horizon at Lake Nakuru National Park, Kenya. Thousands of flamingos create a breathtaking natural spectacle.",
-      thumbnailUrl: "https://www.jaetravel.co.ke/videos/flamingo-thumbnail.jpg",
+      thumbnailUrl: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/videos/flamingo-thumbnail.jpg",
       uploadDate: "2025-01-01T00:00:00Z",
       contentUrl: "https://www.youtube.com/watch?v=YOUR_ACTUAL_VIDEO_ID",
       embedUrl: "https://www.youtube.com/embed/YOUR_ACTUAL_VIDEO_ID",
@@ -201,12 +201,12 @@ const jsonLd = {
         "@type": "Organization",
         name: "Jae Travel Expeditions",
         url: "https://www.jaetravel.co.ke",
-        logo: "https://www.jaetravel.co.ke/logo.png",
+        logo: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
       },
     },
     {
       "@type": "FAQPage",
-      "@id": "https://www.jaetravel.co.ke/flamingo-safari-tours#faq",
+      "@id": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/flamingo-safari-tours#faq",
       mainEntity: [
         {
           "@type": "Question",
@@ -246,9 +246,9 @@ const jsonLd = {
       "@type": "Person",
       name: "Jae Travel Guide",
       jobTitle: "Senior Safari Guide",
-      image: "https://www.jaetravel.co.ke/logo.png",
+      image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
       worksFor: {
-        "@id": "https://www.jaetravel.co.ke/#organization",
+        "@id": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/#organization",
       },
     },
   ],
@@ -340,7 +340,7 @@ const jsonLd = {
                   rating={tour.rating ?? 4.9}
                   reviewCount={tour.reviewCount ?? 21}
                   location="Lake Nakuru, Kenya"
-                  imageUrl={tour.image ? `https://www.jaetravel.co.ke${tour.image}` : fallbackImages[index % fallbackImages.length]}
+                  imageUrl={tour.image ? `https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com${tour.image}` : fallbackImages[index % fallbackImages.length]}
                   checkInText="All park fees included"
                   href={tour.url || `/tours/${tour.slug || "nakuru-flamingo-2027"}`}
                   badge={index === 0 ? "Best Seller" : index === 1 ? "Top Rated" : undefined}

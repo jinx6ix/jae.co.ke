@@ -2498,7 +2498,7 @@ export const tours: Tour[] = [
   {
     "id": "50",
     "slug": "carnivore-experience",
-    "image": "/carnivore-restaurant.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/carnivore-restaurant.jpg",
     "title": "Carnivore Experience",
     "description": "Indulge in a unique dining adventure at the famous Carnivore Restaurant in Nairobi, featuring exotic game meats and vibrant Kenyan hospitality.",
     shortDescription: "Half-day dining experience",
@@ -2548,7 +2548,7 @@ export const tours: Tour[] = [
   {
     "id": "51",
     "slug": "safari-madoa-doa",
-    "image": "/Viaje-a-Kenia-Masai-Mara-32.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Viaje-a-Kenia-Masai-Mara-32.jpg",
     "title": "Safari Madoa Doa",
     "description": "Embark on an exclusive safari adventure through Kenya's premier wildlife reserves, spotting the Big Five in their natural habitat.",
     shortDescription: "7-day exclusive wildlife safari",
@@ -2701,7 +2701,7 @@ export const tours: Tour[] = [
   {
     "id": "54",
     "slug": "nairobi-national-park-tour",
-    "image": "/caption.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/caption.jpg",
     "title": "Nairobi National Park Tour",
     "description": "Explore Nairobi National Park, a unique wildlife haven near the city, home to rhinos, lions, and stunning savanna views.",
     shortDescription: "Half-day wildlife tour",
@@ -2801,7 +2801,7 @@ export const tours: Tour[] = [
   {
     "id": "56",
     "slug": "this-is-africa-nyamirambo-womens-center",
-    "image": "/nyamirambo-women-s-center.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/nyamirambo-women-s-center.jpg",
     "title": "This is Africa Nyamirambo Women's Center",
     "description": "Immerse yourself in Rwandan culture with a visit to Nyamirambo Women's Center, exploring local crafts and community initiatives.",
     shortDescription: "Half-day cultural tour",
@@ -3064,7 +3064,7 @@ export const tours: Tour[] = [
   {
     "id": "61",
     "slug": "big-five-masai-mara",
-    "image": "/Big-5.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Big-5.jpg",
     "title": "7-Day Big Five Masai Mara",
     "description": "Embark on an extraordinary 7-day safari in the world-famous Masai Mara, home to the highest concentration of Big Five game in Kenya. Experience the drama of the African wilderness and witness lions, elephants, leopards, buffalo, and rhinos in their natural habitat.",
     "shortDescription": "7-day Big Five safari in Kenya's Masai Mara",
@@ -3122,7 +3122,7 @@ export const tours: Tour[] = [
   {
     "id": "62",
     "slug": "big-five-amboseli-elephant",
-    "image": "/african-lions-uganda-1024x683.webp",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/african-lions-uganda-1024x683.webp",
     "title": "5-Day Amboseli Elephant Focus",
     "description": "Discover the majestic elephants of Amboseli against the breathtaking backdrop of Mount Kilimanjaro. This 5-day specialized safari focuses on Africa's largest elephant herds, offering unparalleled photography opportunities and intimate encounters with these gentle giants.",
     "shortDescription": "5-day elephant-focused safari in Amboseli",
@@ -3180,7 +3180,7 @@ export const tours: Tour[] = [
   {
     "id": "63",
     "slug": "big-five-tsavo-adventure",
-    "image": "/Inverdoorn-54.jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Inverdoorn-54.jpg",
     "title": "6-Day Tsavo Big Five Adventure",
     "description": "Explore Kenya's largest national park, Tsavo, divided into Tsavo East and Tsavo West. This 6-day adventure takes you through red elephant country, volcanic landscapes, and lush riverine forests in search of the Big Five and Tsavo's famous maneless lions.",
     "shortDescription": "6-day Big Five safari across Tsavo East & West",
@@ -3302,7 +3302,7 @@ export const tours: Tour[] = [
 {
   "id": "66",
   "slug": "from-nairobi-maasai-mara-1-day-safari",
-  "image": "/bbc661354c745efe824cad3249204c2159b382a4700756bedb8b9ac407c5662d.avif",
+  "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/bbc661354c745efe824cad3249204c2159b382a4700756bedb8b9ac407c5662d.avif",
   "title": "1-Day Maasai Mara Day Trip from Nairobi",
   "description": "Explore the Maasai Mara on a 1-day safari from Nairobi with two game drives and a packed lunch inside the reserve. Optional Maasai village visit available.",
   "price": 420,

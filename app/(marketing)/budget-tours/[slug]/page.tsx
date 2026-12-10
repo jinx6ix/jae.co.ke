@@ -52,7 +52,7 @@ export async function generateMetadata(
 
   if (!tour) return {};
 
-  const absoluteImageUrl = `https://www.jaetravel.co.ke${tour.image.startsWith('/') ? tour.image : `/${tour.image}`}`;
+  const absoluteImageUrl = `https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com${tour.image.startsWith('/') ? tour.image : `/${tour.image}`}`;
 
   return buildPageMetadata({
     title: tour.title,
@@ -101,7 +101,7 @@ export default async function TourDetailPage(props: Props) {
   const { reviews: allReviews, sourceRatings, overall } = await getLiveReviews()
 
   const absoluteUrl = `https://www.jaetravel.co.ke${tour.url}`;
-  const absoluteImageUrl = `https://www.jaetravel.co.ke${tour.image.startsWith('/') ? tour.image : `/${tour.image}`}`;
+  const absoluteImageUrl = `https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com${tour.image.startsWith('/') ? tour.image : `/${tour.image}`}`;
 
   // Enhanced Structured Data optimized for:
   // - Product / Tour rich results (Shopping / Product carousel)

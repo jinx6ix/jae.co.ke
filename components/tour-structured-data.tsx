@@ -100,7 +100,7 @@ export async function TourStructuredData({ tour }: TourStructuredDataProps) {
     "@id": `https://www.jaetravel.co.ke/tours/${tour.slug}#product`,
     "name": tour.title,
     "description": tour.description,
-    "image": tour.image || "https://www.jaetravel.co.ke/default-tour.jpg",
+    "image": tour.image || "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/default-tour.jpg",
     "brand": {
       "@type": "Brand",
       "name": "JaeTravel Expeditions"

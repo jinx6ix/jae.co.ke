@@ -14,7 +14,7 @@ export const generateMetadata = (): Metadata => (buildPageMetadata({
   description:
     "Experience the 2027 Maasai Mara Great Migration on a wheelchair-accessible safari. See Mara River crossings with expert guides and adapted 4x4 vehicles.",
   path: "/wheelchair-accessible-maasai-mara-migration",
-  image: "https://www.jaetravel.co.ke/masai-mara-migration.jpg",
+  image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/masai-mara-migration.jpg",
   imageAlt: "Maasai Mara Great Migration river crossing with wildebeest herds",
   keywords: [
     "maasai mara great migration 2027",

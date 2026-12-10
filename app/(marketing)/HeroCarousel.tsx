@@ -207,7 +207,7 @@ export default function HeroCarousel() {
               "@type": "TouristAttraction",
               name: slide.title,
               description: slide.subtitle,
-              image: `https://www.jaetravel.co.ke${slide.image}`,
+              image: `https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com${slide.image}`,
               url: `https://www.jaetravel.co.ke${slide.ctaLink}`,
               address: {
                 "@type": "PostalAddress",

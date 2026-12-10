@@ -14,7 +14,7 @@ const aboutPageSchema = {
       "@id": "https://www.jaetravel.co.ke/#organization",
       "name": "Jae Travel Expeditions",
       "url": "https://www.jaetravel.co.ke",
-      "logo": "https://www.jaetravel.co.ke/logo.png",
+      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
       "description": "Award-winning accessible & sustainable safari operator in Kenya, Tanzania, Rwanda & Uganda since 2008. Specializing in wheelchair-friendly safaris and responsible tourism.",
       "telephone": "+254726485228",
       "address": {
@@ -73,7 +73,7 @@ const aboutPageSchema = {
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://www.jaetravel.co.ke/team/team-group-photo.jpg",
+        "url": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/team/team-group-photo.jpg",
         "width": 1200,
         "height": 630
       }
@@ -108,7 +108,7 @@ const aboutPageSchema = {
       "worksFor": {
         "@id": "https://www.jaetravel.co.ke/#organization"
       },
-      "image": "https://www.jaetravel.co.ke/team/james-kimani.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/team/james-kimani.jpg",
       "description": "Born in the Maasai Mara region with 22+ years guiding experience. Founded JaeTravel in 2008 to make safaris accessible to all."
     },
     {
@@ -119,7 +119,7 @@ const aboutPageSchema = {
       "worksFor": {
         "@id": "https://www.jaetravel.co.ke/#organization"
       },
-      "image": "https://www.jaetravel.co.ke/team/sarah-mwangi.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/team/sarah-mwangi.jpg",
       "description": "Expert in inclusive tourism design, ensuring every guest enjoys a seamless and memorable safari experience."
     },
     {
@@ -130,7 +130,7 @@ const aboutPageSchema = {
       "worksFor": {
         "@id": "https://www.jaetravel.co.ke/#organization"
       },
-      "image": "https://www.jaetravel.co.ke/team/david-ochieng.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/team/david-ochieng.jpg",
       "description": "Leads our responsible tourism initiatives, partnering with local communities and conservation projects."
     },
     {
@@ -141,7 +141,7 @@ const aboutPageSchema = {
       "worksFor": {
         "@id": "https://www.jaetravel.co.ke/#organization"
       },
-      "image": "https://www.jaetravel.co.ke/team/amina-hassan.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/team/amina-hassan.jpg",
       "description": "Oversees flawless operations and guest experiences in Tanzania and Rwanda."
     },
 

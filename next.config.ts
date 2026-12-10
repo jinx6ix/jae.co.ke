@@ -18,6 +18,7 @@ const nextConfig: NextConfig = {
     loaderFile: "./lib/image-loader.ts",
     remotePatterns: [
       { protocol: 'https', hostname: 'www.jaetravel.co.ke', pathname: '/**' },
+      { protocol: 'https', hostname: 'jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com', pathname: '/**' },
       { protocol: 'https', hostname: 'images.unsplash.com', pathname: '/**' },
       { protocol: 'https', hostname: 'i.ytimg.com', pathname: '/**' },
     ],

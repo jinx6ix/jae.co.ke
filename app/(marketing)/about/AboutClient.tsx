@@ -64,7 +64,7 @@ export default function AboutClient({ faqs, teamMembers, values }: AboutClientPr
     "@type": "Organization",
     "name": "JaeTravel Expeditions",
     "url": "https://www.jaetravel.co.ke",
-    "logo": "https://www.jaetravel.co.ke/logo.png",
+    "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
     "description": "Award-winning accessible and sustainable safari operator in East Africa since 2008.",
     "foundingDate": "2008",
     "founder": { "@type": "Person", "name": "James Kimani" },

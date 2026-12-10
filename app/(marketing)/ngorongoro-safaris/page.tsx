@@ -439,7 +439,7 @@ const jsonLd = {
                   rating={tour.rating ?? 4.9}
                   reviewCount={tour.reviewCount ?? 21}
                   location="Ngorongoro Crater, Tanzania"
-                  imageUrl={tour.image ? `https://www.jaetravel.co.ke${tour.image}` : fallbackImages[index % fallbackImages.length]}
+                  imageUrl={tour.image ? `https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com${tour.image}` : fallbackImages[index % fallbackImages.length]}
                   checkInText="All park fees included"
                   href={tour.url || `/tours/${tour.slug || "ngorongoro-2027"}`}
                   badge={index === 0 ? "Best Seller" : index === 1 ? "Top Rated" : undefined}

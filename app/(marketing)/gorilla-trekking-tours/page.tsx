@@ -75,7 +75,7 @@ const jsonLd = {
       "@id": "https://www.jaetravel.co.ke/#organization",
       name: "Jae Travel Expeditions",
       url: "https://www.jaetravel.co.ke",
-      logo: "https://www.jaetravel.co.ke/logo.png",
+      logo: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
       description: "East Africa safari tours specializing in gorilla trekking, wildlife safaris and accessible travel across Kenya, Uganda, Rwanda and Tanzania.",
       telephone: "+254726485228",
       email: "info@jaetravel.co.ke",
@@ -464,7 +464,7 @@ const jsonLd = {
                   rating={tour.rating ?? 4.9}
                   reviewCount={tour.reviewCount ?? 21}
                   location={tour.location || "Uganda / Rwanda"}
-                  imageUrl={tour.image ? `https://www.jaetravel.co.ke${tour.image}` : fallbackImages[index % fallbackImages.length]}
+                  imageUrl={tour.image ? `https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com${tour.image}` : fallbackImages[index % fallbackImages.length]}
                   checkInText="Permits included"
                   href={tour.url || `/tours/${tour.slug || "gorilla-trek-2027"}`}
                   badge={index === 0 ? "Best Seller" : index === 1 ? "Top Rated" : undefined}

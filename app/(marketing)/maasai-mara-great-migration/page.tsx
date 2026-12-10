@@ -107,7 +107,7 @@ const pageSchema = {
       "@id": "https://www.jaetravel.co.ke/#organization",
       name: "Jae Travel Expeditions",
       url: "https://www.jaetravel.co.ke",
-      logo: "https://www.jaetravel.co.ke/logo.png",
+      logo: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
       description: "Kenya's premier accessible safari operator specializing in wheelchair-friendly Masai Mara Great Migration packages with hydraulic lift vehicles.",
       telephone: "+254726485228",
       email: "info@jaetravel.co.ke",
@@ -149,7 +149,7 @@ const pageSchema = {
       },
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://www.jaetravel.co.ke/masai-mara-migration-hero.jpg",
+        url: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/masai-mara-migration-hero.jpg",
         width: 1200,
         height: 630,
         caption: "Wildebeest crossing Mara River during Great Migration in Masai Mara, Kenya"
@@ -164,7 +164,7 @@ const pageSchema = {
         "@type": "Brand",
         name: "Jae Travel Expeditions"
       },
-      image: "https://www.jaetravel.co.ke/masai-mara-migration-hero.jpg",
+      image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/masai-mara-migration-hero.jpg",
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "USD",
@@ -197,7 +197,7 @@ const pageSchema = {
             name: `${tour.title} – ${tour.duration}`,
             description: tour.shortDescription,
             url: `https://www.jaetravel.co.ke${tour.url}`,
-            image: `https://www.jaetravel.co.ke${tour.image}`,
+            image: `https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com${tour.image}`,
             offers: {
               "@type": "Offer",
               price: tour.price.toString(),
@@ -279,7 +279,7 @@ const pageSchema = {
       "@id": "https://www.jaetravel.co.ke/maasai-mara-great-migration/#video",
       name: "Masai Mara Great Migration from Accessible Vehicle",
       description: "Watch wildebeest crossing Mara River from our wheelchair-accessible safari vehicle. Experience the drama of the Great Migration like never before.",
-      thumbnailUrl: "https://www.jaetravel.co.ke/videos/migration-thumb.jpg",
+      thumbnailUrl: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/videos/migration-thumb.jpg",
       uploadDate: "2025-01-01T00:00:00Z",
       duration: "PT3M45S",
       contentUrl: "https://www.jaetravel.co.ke/videos/masai-mara-migration.mp4",

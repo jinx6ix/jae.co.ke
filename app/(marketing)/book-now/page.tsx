@@ -15,7 +15,7 @@ const vehicleHireSchema = {
       "@id": "https://www.jaetravel.co.ke/#organization",
       "name": "Jae Travel Expeditions – Vehicle Hire & Transfers",
       "url": "https://www.jaetravel.co.ke/vehicle-hire",
-      "logo": "https://www.jaetravel.co.ke/logo.png",
+      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
       "telephone": "+254726485228",
       "description": "Luxury vehicle rental and private transfers in Kenya. Airport transfers, 4x4 safari vehicles, minivans, and executive cars with professional drivers. 24/7 service.",
       "address": {
@@ -80,7 +80,7 @@ const vehicleHireSchema = {
       "breadcrumb": { "@id": "https://www.jaetravel.co.ke/vehicle-hire/#breadcrumb" },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://www.jaetravel.co.ke/vehicle-hire/land-cruiser-safari-vehicle.jpg",
+        "url": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/vehicle-hire/land-cruiser-safari-vehicle.jpg",
         "width": 1200,
         "height": 630
       },
@@ -147,7 +147,7 @@ const vehicleHireSchema = {
       "@id": "https://www.jaetravel.co.ke/vehicle-hire/#airport-transfer",
       "name": "Nairobi Airport Transfer (JKIA / Wilson)",
       "description": "Reliable door-to-door airport transfer service with meet & greet, professional driver, bottled water, and Wi-Fi.",
-      "image": "https://www.jaetravel.co.ke/vehicle-hire/airport-transfer-vehicle.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/vehicle-hire/airport-transfer-vehicle.jpg",
       "brand": { "@type": "Brand", "name": "Jae Travel Expeditions" },
       "offers": {
         "@type": "Offer",
@@ -163,7 +163,7 @@ const vehicleHireSchema = {
       "@id": "https://www.jaetravel.co.ke/vehicle-hire/#land-cruiser",
       "name": "Luxury 4x4 Safari Vehicle Rental - Toyota Land Cruiser",
       "description": "Fully equipped Toyota Land Cruiser with pop-up roof, fridge, charging ports, and experienced driver-guide. Perfect for safaris and long-distance travel.",
-      "image": "https://www.jaetravel.co.ke/vehicle-hire/land-cruiser-safari-vehicle.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/vehicle-hire/land-cruiser-safari-vehicle.jpg",
       "brand": { "@type": "Brand", "name": "Toyota" },
       "offers": {
         "@type": "Offer",
@@ -183,7 +183,7 @@ const vehicleHireSchema = {
       "@id": "https://www.jaetravel.co.ke/vehicle-hire/#private-driver",
       "name": "Private Driver Service",
       "description": "Professional English-speaking driver available for any vehicle type or duration. Safe, knowledgeable, and courteous.",
-      "image": "https://www.jaetravel.co.ke/vehicle-hire/private-driver.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/vehicle-hire/private-driver.jpg",
       "offers": {
         "@type": "Offer",
         "url": "https://www.jaetravel.co.ke/vehicle-hire",
@@ -202,7 +202,7 @@ const vehicleHireSchema = {
       "@id": "https://www.jaetravel.co.ke/vehicle-hire/#group-transfer",
       "name": "Corporate & Group Transfers",
       "description": "Minivans, minibuses, and coaches for groups of any size with professional drivers. Ideal for corporate events, tours, and large parties.",
-      "image": "https://www.jaetravel.co.ke/vehicle-hire/group-minivan.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/vehicle-hire/group-minivan.jpg",
       "offers": {
         "@type": "Offer",
         "url": "https://www.jaetravel.co.ke/vehicle-hire",

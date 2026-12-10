@@ -122,7 +122,7 @@ const homepageSchema = {
       "@id": "https://www.jaetravel.co.ke/#featured-tour",
       "name": "7-Day Luxury Wheelchair Accessible Masai Mara Safari 2027",
       "description": "Experience the Masai Mara Great Migration in complete comfort with our hydraulic lift vehicle and expert guides.",
-      "image": "https://www.jaetravel.co.ke/accessible-masai-mara-safari.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/accessible-masai-mara-safari.jpg",
       "offers": {
         "@type": "Offer",
         "url": "https://www.jaetravel.co.ke/tour/7-day-wheelchair-accessible-masai-mara-safari",
@@ -140,7 +140,7 @@ const homepageSchema = {
       "@type": "VideoObject",
       "name": "Wheelchair User on Hydraulic Lift Accessible Safari Vehicle – Masai Mara Kenya 2027",
       "description": "Real footage of a full wheelchair accessible safari Kenya game drive with German hydraulic lift vehicle and 400kg capacity.",
-      "thumbnailUrl": "https://www.jaetravel.co.ke/video-thumbnail-accessible-safari.jpg",
+      "thumbnailUrl": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/video-thumbnail-accessible-safari.jpg",
       "uploadDate": "2027-03-01",
       "duration": "PT60S",
       "contentUrl": "https://www.youtube.com/watch?v=jaetravel-accessible-safari-demo"

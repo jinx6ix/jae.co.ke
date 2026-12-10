@@ -23,7 +23,7 @@ const destinationsSchema = {
       "@id": "https://www.jaetravel.co.ke/#organization",
       "name": "Jae Travel Expeditions",
       "url": "https://www.jaetravel.co.ke",
-      "logo": "https://www.jaetravel.co.ke/logo.png",
+      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
       "telephone": "+254726485228",
       "address": {
         "@type": "PostalAddress",
@@ -109,7 +109,7 @@ const destinationsSchema = {
       "inLanguage": "en-US",
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://www.jaetravel.co.ke/destinations/east-africa-safari-destinations-hero.jpg",
+        "url": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/destinations/east-africa-safari-destinations-hero.jpg",
         "width": 1200,
         "height": 630
       },
