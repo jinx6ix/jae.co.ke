@@ -9,7 +9,9 @@ import { Menu, X, ChevronDown, Compass, Phone } from "lucide-react"
 import {
   DropdownMenu,
   DropdownMenuContent,
+  DropdownMenuGroup,
   DropdownMenuItem,
+  DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
 import { getImageUrl } from "@/lib/image-loader"
@@ -68,24 +70,80 @@ export function Header() {
             >
               Safaris <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
             </DropdownMenuTrigger>
-            <DropdownMenuContent className="w-56 border-border bg-card">
-              <DropdownMenuItem asChild>
-                <Link href="/tours">All Safari Packages</Link>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild>
-                <Link href="/disability-tours">Wheelchair Accessible Safaris</Link>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild>
-                <Link href="/budget-tours">Budget &amp; Shared Safaris</Link>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild>
-                <Link href="/vehicle-hire">4x4 Safari Vehicle Hire</Link>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild>
-                <Link href="/accessible-tourism-research">Accessibility Research</Link>
-              </DropdownMenuItem>
-            </DropdownMenuContent>
-          </DropdownMenu>
+            <DropdownMenuContent className="grid grid-cols-3 gap-1 p-1 min-w-[48rem] max-h-[40rem] overflow-y-auto">
+              <DropdownMenuGroup>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/tours">All Safari Packages</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/disability-tours">Wheelchair Accessible Safaris</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/budget-tours">Budget &amp; Shared Safaris</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/vehicle-hire">4x4 Safari Vehicle Hire</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/accessible-tourism-research">Accessibility Research</Link>
+                </DropdownMenuItem>
+              </DropdownMenuGroup>
+              <DropdownMenuGroup>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/great-migration-safaris">Great Migration Safaris</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/amboseli-safaris">Amboseli Safaris</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/serengeti-safaris">Serengeti Safaris</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/ngorongoro-safaris">Ngorongoro Safaris</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/kenya-safari-packages">Kenya Safari Packages</Link>
+                </DropdownMenuItem>
+              </DropdownMenuGroup>
+              <DropdownMenuGroup>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/short-safaris">Short Safaris</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/gorilla-trekking-tours">Gorilla Trekking Tours</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/flamingo-safari-tours">Flamingo Safari Tours</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/birdwatching-safaris-east-africa">Birdwatching Safaris East Africa</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/adventure-trekking">Adventure Trekking</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/cultural-tours">Cultural Tours</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/big-five">Big Five Safaris</Link>
+                </DropdownMenuItem>
+              </DropdownMenuGroup>
+              <DropdownMenuGroup>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/tanzania-circuit-safaris">Tanzania Circuit Safaris</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/uganda-circuit-safaris">Uganda Circuit Safaris</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/kenya-circuit-safaris">Kenya Circuit Safaris</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
+                  <Link href="/wheelchair-accessible-maasai-mara-migration">Wheelchair Accessible Maasai Mara Migration</Link>
+                </DropdownMenuItem>
+              </DropdownMenuGroup>
+          </DropdownMenuContent>
+        </DropdownMenu>
 
           <DropdownMenu>
             <DropdownMenuTrigger
@@ -94,19 +152,19 @@ export function Header() {
               Destinations <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
             </DropdownMenuTrigger>
             <DropdownMenuContent className="w-52 border-border bg-card">
-              <DropdownMenuItem asChild>
+              <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
                 <Link href="/destinations">All East Africa</Link>
               </DropdownMenuItem>
-              <DropdownMenuItem asChild>
+              <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
                 <Link href="/destinations/kenya">Kenya Safaris</Link>
               </DropdownMenuItem>
-              <DropdownMenuItem asChild>
+              <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
                 <Link href="/destinations/tanzania">Tanzania &amp; Serengeti</Link>
               </DropdownMenuItem>
-              <DropdownMenuItem asChild>
+              <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
                 <Link href="/destinations/rwanda">Rwanda Gorilla Trekking</Link>
               </DropdownMenuItem>
-              <DropdownMenuItem asChild>
+              <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
                 <Link href="/destinations/uganda">Uganda Primate &amp; Nile</Link>
               </DropdownMenuItem>
             </DropdownMenuContent>
@@ -123,10 +181,10 @@ export function Header() {
               Journal <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
             </DropdownMenuTrigger>
             <DropdownMenuContent className="w-52 border-border bg-card">
-              <DropdownMenuItem asChild>
+              <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
                 <Link href="/blog">Field Notes &amp; Guides</Link>
               </DropdownMenuItem>
-              <DropdownMenuItem asChild>
+              <DropdownMenuItem asChild className="text-xs whitespace-nowrap leading-none">
                 <Link href="/blog/blog-gallery">Photo &amp; Video Gallery</Link>
               </DropdownMenuItem>
             </DropdownMenuContent>
@@ -224,6 +282,54 @@ export function Header() {
                   </Link>
                   <Link href="/accessible-tourism-research" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
                     Accessibility Research
+                  </Link>
+                  <Link href="/great-migration-safaris" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Great Migration Safaris
+                  </Link>
+                  <Link href="/amboseli-safaris" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Amboseli Safaris
+                  </Link>
+                  <Link href="/serengeti-safaris" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Serengeti Safaris
+                  </Link>
+                  <Link href="/ngorongoro-safaris" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Ngorongoro Safaris
+                  </Link>
+                  <Link href="/kenya-safari-packages" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Kenya Safari Packages
+                  </Link>
+                  <Link href="/short-safaris" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Short Safaris
+                  </Link>
+                  <Link href="/gorilla-trekking-tours" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Gorilla Trekking Tours
+                  </Link>
+                  <Link href="/flamingo-safari-tours" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Flamingo Safari Tours
+                  </Link>
+                  <Link href="/birdwatching-safaris-east-africa" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Birdwatching Safaris East Africa
+                  </Link>
+                  <Link href="/adventure-trekking" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Adventure Trekking
+                  </Link>
+                  <Link href="/cultural-tours" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Cultural Tours
+                  </Link>
+                  <Link href="/big-five" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Big Five Safaris
+                  </Link>
+                  <Link href="/tanzania-circuit-safaris" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Tanzania Circuit Safaris
+                  </Link>
+                  <Link href="/uganda-circuit-safaris" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Uganda Circuit Safaris
+                  </Link>
+                  <Link href="/kenya-circuit-safaris" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Kenya Circuit Safaris
+                  </Link>
+                  <Link href="/wheelchair-accessible-maasai-mara-migration" className="block text-sm text-muted-foreground hover:text-primary py-1" onClick={() => setMobileMenuOpen(false)}>
+                    Wheelchair Accessible Maasai Mara Migration
                   </Link>
                 </div>
               )}

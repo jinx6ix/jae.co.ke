@@ -180,6 +180,10 @@ const jsonLd = {
       {/* JSON-LD Script */}
       <JsonLd data={jsonLd} id={" birdwatching-safari-schema"} />
       
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={ { __html: JSON.stringify({ "@context": "https://schema.org", "@type": "SpeakableSpecification", "cssSelector": ["#birdwatching-safaris-east-africa", "#why-choose-us-birdwatching-safaris-east-africa", "#birding-hotspots", "#migratory-seasons", "#birdwatching-safari-packages", "#expert-guides", "#pro-tips-birdwatching", "#ready-for-birdwatching", "#common-questions-birdwatching-safaris-east-africa"] } ) } }
+        />
       <div className="min-h-screen bg-white">
         <div className="container mx-auto px-6 md:px-8 lg:px-12 py-8 md:py-16 max-w-7xl">
           
@@ -341,7 +345,7 @@ const jsonLd = {
                     Why Choose Us
                   </span>
                   
-                  <h2 className="font-serif text-4xl md:text-5xl font-light mb-8 leading-tight">
+                  <h2 className="font-serif text-4xl md:text-5xl font-light mb-8 leading-tight" id="section">
                     East Africa's
                     <span className="block text-emerald-300 mt-2">Birding Experts</span>
                   </h2>
@@ -412,7 +416,7 @@ const jsonLd = {
                 Experience It
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 A Birder's Paradise
               </h2>
               
@@ -442,7 +446,7 @@ const jsonLd = {
                 Where to Go
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 Top Birding Hotspots
               </h2>
               
@@ -500,7 +504,7 @@ const jsonLd = {
                 Target Species
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 Birds You'll Hunt
               </h2>
             </div>
@@ -537,7 +541,7 @@ const jsonLd = {
                   Plan Your Visit
                 </span>
                 
-                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                   Best Time for Birding
                 </h2>
               </div>
@@ -576,7 +580,7 @@ const jsonLd = {
           <section className="mb-40">
             <div className="bg-gray-50 rounded-3xl p-12 md:p-16">
               <div className="text-center max-w-3xl mx-auto mb-12">
-                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
+                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4" id="section">
                   Pro Tips for 2027
                 </h2>
                 <p className="text-gray-600">Insider knowledge from our ornithologist guides.</p>
@@ -617,7 +621,7 @@ const jsonLd = {
                 Choose Your Adventure
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 {CONFIG.featuredToursTitle}
               </h2>
               
@@ -655,7 +659,134 @@ const jsonLd = {
                 </Link>
               </Button>
             </div>
+          </section>          {/* ========== RELATED SAFARIS — INTERNAL LINKING ========== */}
+          <section id="related-safaris-birdwatching-safaris-east-africa" className="mb-24">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Related Experiences
+              </span>
+              <h2 id="related-birdwatching-safaris-east-africa" className="font-serif text-4xl md:text-5xl font-bold text-balance">
+                Combine Your Birdwatching Safaris East Africa With
+              </h2>
+              <p className="text-gray-600">
+                Pair your safari with complementary East Africa experiences.
+              </p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <a href="/flamingo-safari-tours" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Flamingo Safari Tours</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Lake Nakuru pink flamingos</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/kenya-safari-packages" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Kenya Safari Packages</h3>
+                        <p className="text-xs text-muted-foreground mt-1">East Africa birding & wildlife</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/short-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Short Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Quick birding excursions</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+            </div>
           </section>
+
+                     {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
+          <section id="common-questions" className="mb-40 bg-muted/50 rounded-3xl p-12 md:p-16">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Common Questions
+              </span>
+              <h2 id="common-questions-birdwatching-safaris-east-africa" className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
+                Frequently Asked Questions About Birdwatching Safari
+              </h2>
+              <p className="text-gray-600">
+                Expert answers to help you plan your 2027 Birdwatching Safari in East Africa.
+              </p>
+            </div>
+            <div className="space-y-6">
+              <div>
+                <h3 id="what-is-birdwatching-safaris-east-africa" className="text-xl font-semibold text-primary mb-2">
+                  What is Birdwatching Safari?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Birdwatching Safari offers wildlife viewing in East Africa, featuring birds sightings
+                  with expert guides, 4x4 vehicles, and comfortable accommodation. Packages start from $700 per person.
+                </p>
+              </div>
+              <div>
+                <h3 id="when-visit-birdwatching-safaris-east-africa" className="text-xl font-semibold text-primary mb-2">
+                  When is the best time to visit East Africa?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  The best time for Birdwatching Safari is during the dry season from June to October,
+                  or January to March for calving season. Book 6-9 months ahead for peak dates.
+                </p>
+              </div>
+              <div>
+                <h3 id="birdwatching-safaris-east-africa-cost" className="text-xl font-semibold text-primary mb-2">
+                  How much does Birdwatching Safari cost?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Birdwatching Safari packages start from $700 per person for private 4x4 safaris
+                  including park fees, accommodation, meals, and expert guides.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-12 overflow-x-auto">
+              <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
+                <thead>
+                  <tr className="bg-primary text-primary-foreground">
+                    <th className="p-5 text-left font-semibold">Feature</th>
+                    <th className="p-5 font-semibold">Birdwatching Safari</th>
+                    <th className="p-5 font-semibold">Standard Safari</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y">
+                  <tr>
+                    <td className="p-5 font-medium">Guide expertise</td>
+                    <td className="p-5 text-green-600 font-semibold">Local specialists</td>
+                    <td className="p-5">General guides</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Vehicle type</td>
+                    <td className="p-5 text-green-600 font-semibold">Custom 4x4 safari vehicle</td>
+                    <td className="p-5">Standard minivan</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Accommodation</td>
+                    <td className="p-5 text-green-600 font-semibold">Lodge or tented camp</td>
+                    <td className="p-5">Basic hotel</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+           
           
           {/* ========== FAQ SECTION ========== */}
           <section className="mb-40">
@@ -670,7 +801,7 @@ const jsonLd = {
           {/* ========== FINAL CTA - Minimal ========== */}
           <section className="mb-20">
             <div className="bg-gradient-to-r from-emerald-600 via-teal-600 to-blue-600 rounded-3xl p-16 md:p-20 text-center text-white">
-              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight">
+              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight" id="section">
                 Ready to Build Your Ultimate Bird List?
               </h2>
               

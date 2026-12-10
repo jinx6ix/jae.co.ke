@@ -173,6 +173,10 @@ const jsonLd = {
       {/* JSON-LD Script */}
       <JsonLd id="great-migration-safaris-schema" data={jsonLd} />
       
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={ { __html: JSON.stringify({ "@context": "https://schema.org", "@type": "SpeakableSpecification", "cssSelector": ["#great-migration-safaris", "#why-choose-us-great-migration", "#migration-forecast-2027", "#the-greatest-show-on-earth", "#great-migration-safari-packages", "#river-crossings-or-calving", "#pro-tips-for-2027", "#ready-to-witness-the-migration", "#common-questions-great-migration"] } ) } }
+        />
       <div className="min-h-screen bg-white">
         <div className="container mx-auto px-6 md:px-8 lg:px-12 py-8 md:py-16 max-w-7xl">
           
@@ -243,7 +247,7 @@ const jsonLd = {
             </div>
 
             {/* Main heading - elegant split */}
-            <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-light leading-none mb-8 text-gray-900 tracking-tight">
+            <h1 id="great-migration-safaris" className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-light leading-none mb-8 text-gray-900 tracking-tight">
               {CONFIG.h1}
               <span className="block text-amber-600 text-4xl sm:text-5xl md:text-6xl mt-4 font-medium">
                 {CONFIG.h1Sub}
@@ -334,7 +338,7 @@ const jsonLd = {
                     Why Choose Us
                   </span>
                   
-                  <h2 className="font-serif text-4xl md:text-5xl font-light mb-8 leading-tight">
+                  <h2 id="why-choose-us-great-migration" className="font-serif text-4xl md:text-5xl font-light mb-8 leading-tight">
                     Follow the Herds
                     <span className="block text-amber-300 mt-2">Across Two Countries</span>
                   </h2>
@@ -405,7 +409,7 @@ const jsonLd = {
                 Plan Your Visit
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 id="migration-forecast-2027" className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
                 Migration Forecast 2027
               </h2>
               
@@ -424,7 +428,7 @@ const jsonLd = {
                 Experience It
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 The Greatest Show on Earth
               </h2>
               
@@ -454,7 +458,7 @@ const jsonLd = {
                 Choose Your Adventure
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 {CONFIG.featuredToursTitle}
               </h2>
               
@@ -501,7 +505,7 @@ const jsonLd = {
                 Which Experience?
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 River Crossings or Calving?
               </h2>
               
@@ -549,7 +553,7 @@ const jsonLd = {
           <section className="mb-40 pb-8">
             <div className="bg-gray-50 rounded-3xl p-12 md:p-16">
               <div className="text-center max-w-3xl mx-auto mb-12">
-                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
+                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4" id="section">
                   Pro Tips for 2027
                 </h2>
                 <p className="text-gray-600">Insider knowledge from guides who've spent decades following the herds.</p>
@@ -581,8 +585,150 @@ const jsonLd = {
                 </div>
               </div>
             </div>
+          </section>          {/* ========== RELATED SAFARIS — INTERNAL LINKING ========== */}
+          <section id="related-safaris-great-migration-safaris" className="mb-24">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Related Experiences
+              </span>
+              <h2 id="related-great-migration-safaris" className="font-serif text-4xl md:text-5xl font-bold text-balance">
+                Combine Your Great Migration Safaris With
+              </h2>
+              <p className="text-gray-600">
+                Pair your safari with complementary East Africa experiences.
+              </p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <a href="/serengeti-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Serengeti Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Wildebeest calving & predator action in Tanzania's premier park</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/amboseli-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Amboseli Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Elephant herds with Mount Kilimanjaro views</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/ngorongoro-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Ngorongoro Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Big Five viewing in the world's largest caldera</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/wheelchair-accessible-maasai-mara-migration" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Wheelchair Accessible Migration</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Adapted vehicles for Mara River crossings</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+            </div>
           </section>
+
+           
           
+          {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
+          <section id="common-questions" className="mb-40 bg-amber-50 rounded-3xl p-12 md:p-16">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-amber-600 mb-4">
+                Common Questions
+              </span>
+              <h2 id="common-questions-great-migration" className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
+                Frequently Asked Questions About Great Migration Safaris
+              </h2>
+              <p className="text-gray-600">
+                Expert answers to help you plan your 2027 Great Migration safari in Kenya and Tanzania.
+              </p>
+            </div>
+            <div className="space-y-6">
+              <div>
+                <h3 id="what-is-great-migration" className="text-xl font-semibold text-amber-700 mb-2">
+                  What is the Great Migration?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  The Great Migration is the annual movement of over 1.5 million wildebeest, zebra,
+                  and gazelle across the Serengeti-Mara ecosystem. The herds follow rainfall and fresh
+                  grazing, making dramatic Mara River crossings from July to October and calving in
+                  the southern Serengeti from January to March.
+                </p>
+              </div>
+              <div>
+                <h3 id="when-is-best-time-migration" className="text-xl font-semibold text-amber-700 mb-2">
+                  When is the best time for a Great Migration safari?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  The best time is July to September for Mara River crossings, or January to March for
+                  calving season in the southern Serengeti. Book 6-9 months ahead for peak dates.
+                </p>
+              </div>
+              <div>
+                <h3 id="great-migration-cost" className="text-xl font-semibold text-amber-700 mb-2">
+                  How much does a Great Migration safari cost?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Great Migration safaris start from $1,200 USD per person for private 4x4 packages
+                  including park fees, accommodation, and expert guides. Luxury options range up to
+                  $8,500 per person for exclusive camps.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-12 overflow-x-auto">
+              <table className="w-full border-collapse text-sm bg-white rounded-xl overflow-hidden shadow-sm">
+                <thead>
+                  <tr className="bg-amber-600 text-white">
+                    <th className="p-5 text-left font-semibold">Feature</th>
+                    <th className="p-5 font-semibold">River Crossings (Jul-Sep)</th>
+                    <th className="p-5 font-semibold">Calving Season (Jan-Mar)</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y">
+                  <tr>
+                    <td className="p-5 font-medium">Best for</td>
+                    <td className="p-5 text-amber-700 font-semibold">River crossing drama</td>
+                    <td className="p-5 text-amber-700 font-semibold">Newborn wildlife</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Key locations</td>
+                    <td className="p-5">Mara River, Northern Serengeti</td>
+                    <td className="p-5">Ndutu, Southern Serengeti</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Crowd levels</td>
+                    <td className="p-5 text-amber-700 font-semibold">High — book early</td>
+                    <td className="p-5">Moderate — better availability</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
           {/* ========== FAQ SECTION ========== */}
           <section className="mb-40">
             <FaqSection />
@@ -596,7 +742,7 @@ const jsonLd = {
           {/* ========== FINAL CTA - Minimal ========== */}
           <section className="mb-20">
             <div className="bg-gradient-to-r from-amber-600 via-orange-600 to-red-700 rounded-3xl p-16 md:p-20 text-center text-white">
-              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight">
+              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight" id="section">
                 Ready to Witness the Migration?
               </h2>
               

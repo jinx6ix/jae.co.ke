@@ -147,6 +147,10 @@ const jsonLd = {
       {/* JSON-LD Script */}
       <JsonLd data={jsonLd} id="adventure-schema" />
       
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={ { __html: JSON.stringify({ "@context": "https://schema.org", "@type": "SpeakableSpecification", "cssSelector": ["#adventure-trekking", "#why-choose-us-adventure-trekking", "#mount-kenya-trekking", "#trekking-routes", "#adventure-trekking-packages", "#fitness-requirements", "#ready-for-trekking", "#common-questions-adventure-trekking"] } ) } }
+        />
       <div className="min-h-screen bg-white">
         <div className="container mx-auto px-6 md:px-8 lg:px-12 py-8 md:py-16 max-w-7xl">
           
@@ -288,7 +292,7 @@ const jsonLd = {
                 The Big Three
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 East Africa's Highest Peaks
               </h2>
             </div>
@@ -345,7 +349,7 @@ const jsonLd = {
                 More Adventures
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 Beyond the Mountains
               </h2>
             </div>
@@ -376,7 +380,7 @@ const jsonLd = {
                 Choose Your Adventure
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 {CONFIG.featuredToursTitle}
               </h2>
               
@@ -425,7 +429,7 @@ const jsonLd = {
                   Plan Your Climb
                 </span>
                 
-                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                   Best Time for Trekking
                 </h2>
               </div>
@@ -458,7 +462,134 @@ const jsonLd = {
                 Avoid long rains (April-May, November) for best trekking conditions.
               </p>
             </div>
+          </section>          {/* ========== RELATED SAFARIS — INTERNAL LINKING ========== */}
+          <section id="related-safaris-adventure-trekking" className="mb-24">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Related Experiences
+              </span>
+              <h2 id="related-adventure-trekking" className="font-serif text-4xl md:text-5xl font-bold text-balance">
+                Combine Your Adventure Trekking With
+              </h2>
+              <p className="text-gray-600">
+                Pair your safari with complementary East Africa experiences.
+              </p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <a href="/kenya-circuit-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Kenya Circuit Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Combine trekking with safari</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/tanzania-circuit-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Tanzania Circuit Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Kilimanjaro & Serengeti</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/uganda-circuit-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Uganda Circuit Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Rwenzori mountains & gorillas</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+            </div>
           </section>
+
+                     {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
+          <section id="common-questions" className="mb-40 bg-muted/50 rounded-3xl p-12 md:p-16">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Common Questions
+              </span>
+              <h2 id="common-questions-adventure-trekking" className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
+                Frequently Asked Questions About Adventure Trekking
+              </h2>
+              <p className="text-gray-600">
+                Expert answers to help you plan your 2027 Adventure Trekking in Mount Kenya.
+              </p>
+            </div>
+            <div className="space-y-6">
+              <div>
+                <h3 id="what-is-adventure-trekking" className="text-xl font-semibold text-primary mb-2">
+                  What is Adventure Trekking?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Adventure Trekking offers wildlife viewing in Mount Kenya, featuring trekking sightings
+                  with expert guides, 4x4 vehicles, and comfortable accommodation. Packages start from $600 per person.
+                </p>
+              </div>
+              <div>
+                <h3 id="when-visit-adventure-trekking" className="text-xl font-semibold text-primary mb-2">
+                  When is the best time to visit Mount Kenya?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  The best time for Adventure Trekking is during the dry season from June to October,
+                  or January to March for calving season. Book 6-9 months ahead for peak dates.
+                </p>
+              </div>
+              <div>
+                <h3 id="adventure-trekking-cost" className="text-xl font-semibold text-primary mb-2">
+                  How much does Adventure Trekking cost?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Adventure Trekking packages start from $600 per person for private 4x4 safaris
+                  including park fees, accommodation, meals, and expert guides.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-12 overflow-x-auto">
+              <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
+                <thead>
+                  <tr className="bg-primary text-primary-foreground">
+                    <th className="p-5 text-left font-semibold">Feature</th>
+                    <th className="p-5 font-semibold">Adventure Trekking</th>
+                    <th className="p-5 font-semibold">Standard Safari</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y">
+                  <tr>
+                    <td className="p-5 font-medium">Guide expertise</td>
+                    <td className="p-5 text-green-600 font-semibold">Local specialists</td>
+                    <td className="p-5">General guides</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Vehicle type</td>
+                    <td className="p-5 text-green-600 font-semibold">Custom 4x4 safari vehicle</td>
+                    <td className="p-5">Standard minivan</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Accommodation</td>
+                    <td className="p-5 text-green-600 font-semibold">Lodge or tented camp</td>
+                    <td className="p-5">Basic hotel</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+           
           
           {/* ========== FAQ SECTION ========== */}
           <section className="mb-40">
@@ -473,7 +604,7 @@ const jsonLd = {
           {/* ========== FINAL CTA ========== */}
           <section className="mb-20">
             <div className="bg-gradient-to-r from-orange-600 to-red-600 rounded-3xl p-16 md:p-20 text-center text-white">
-              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight">
+              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight" id="section">
                 Ready to Reach New Heights?
               </h2>
               

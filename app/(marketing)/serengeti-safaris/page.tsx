@@ -238,6 +238,10 @@ const jsonLd = {
       {/* JSON-LD Script */}
       <JsonLd data={jsonLd} id={"serengeti-schema"} />
 
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={ { __html: JSON.stringify({ "@context": "https://schema.org", "@type": "SpeakableSpecification", "cssSelector": ["#serengeti-safaris", "#why-choose-us-serengeti-safaris", "#serengeti-plains", "#great-migration-path", "#serengeti-safari-packages", "#predator-action", "#pro-tips-serengeti", "#ready-for-serengeti", "#common-questions-serengeti-safaris"] } ) } }
+        />
       <>
 
       <div className="min-h-screen bg-white">
@@ -401,7 +405,7 @@ const jsonLd = {
                     Why Choose Us
                   </span>
                   
-                  <h2 className="font-serif text-4xl md:text-5xl font-light mb-8 leading-tight">
+                  <h2 className="font-serif text-4xl md:text-5xl font-light mb-8 leading-tight" id="section">
                     Kenya-Based,
                     <span className="block text-amber-400 mt-2">Global Standards</span>
                   </h2>
@@ -481,7 +485,7 @@ const jsonLd = {
                 Plan Your Visit
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 Migration Forecast 2027
               </h2>
               
@@ -500,7 +504,7 @@ const jsonLd = {
                 Experience It
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 The Great Migration in Motion
               </h2>
               
@@ -530,7 +534,7 @@ const jsonLd = {
                 Choose Your Adventure
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 {CONFIG.featuredToursTitle}
               </h2>
               
@@ -574,7 +578,7 @@ const jsonLd = {
           <section className="mb-40">
             <div className="bg-amber-50 rounded-3xl p-16 md:p-20">
               <div className="text-center max-w-3xl mx-auto mb-16">
-                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                   Book with Confidence
                 </h2>
                 <p className="text-lg text-gray-600">
@@ -608,7 +612,146 @@ const jsonLd = {
                 </div>
               </div>
             </div>
+          </section>          {/* ========== RELATED SAFARIS — INTERNAL LINKING ========== */}
+          <section id="related-safaris-serengeti-safaris" className="mb-24">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Related Experiences
+              </span>
+              <h2 id="related-serengeti-safaris" className="font-serif text-4xl md:text-5xl font-bold text-balance">
+                Combine Your Serengeti Safaris With
+              </h2>
+              <p className="text-gray-600">
+                Pair your safari with complementary East Africa experiences.
+              </p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <a href="/great-migration-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Great Migration Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">River crossings in Masai Mara & Serengeti</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/amboseli-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Amboseli Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Elephants beneath Mount Kilimanjaro</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/ngorongoro-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Ngorongoro Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Big Five caldera viewing</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/tanzania-circuit-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Tanzania Circuit Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Multi-park northern Tanzania tours</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+            </div>
           </section>
+
+                     {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
+          <section id="common-questions" className="mb-40 bg-muted/50 rounded-3xl p-12 md:p-16">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Common Questions
+              </span>
+              <h2 id="common-questions-serengeti-safaris" className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
+                Frequently Asked Questions About Serengeti Safari
+              </h2>
+              <p className="text-gray-600">
+                Expert answers to help you plan your 2027 Serengeti Safari in Serengeti.
+              </p>
+            </div>
+            <div className="space-y-6">
+              <div>
+                <h3 id="what-is-serengeti-safaris" className="text-xl font-semibold text-primary mb-2">
+                  What is Serengeti Safari?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Serengeti Safari offers wildlife viewing in Serengeti, featuring wildebeest sightings
+                  with expert guides, 4x4 vehicles, and comfortable accommodation. Packages start from $1,300 per person.
+                </p>
+              </div>
+              <div>
+                <h3 id="when-visit-serengeti-safaris" className="text-xl font-semibold text-primary mb-2">
+                  When is the best time to visit Serengeti?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  The best time for Serengeti Safari is during the dry season from June to October,
+                  or January to March for calving season. Book 6-9 months ahead for peak dates.
+                </p>
+              </div>
+              <div>
+                <h3 id="serengeti-safaris-cost" className="text-xl font-semibold text-primary mb-2">
+                  How much does Serengeti Safari cost?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Serengeti Safari packages start from $1,300 per person for private 4x4 safaris
+                  including park fees, accommodation, meals, and expert guides.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-12 overflow-x-auto">
+              <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
+                <thead>
+                  <tr className="bg-primary text-primary-foreground">
+                    <th className="p-5 text-left font-semibold">Feature</th>
+                    <th className="p-5 font-semibold">Serengeti Safari</th>
+                    <th className="p-5 font-semibold">Standard Safari</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y">
+                  <tr>
+                    <td className="p-5 font-medium">Guide expertise</td>
+                    <td className="p-5 text-green-600 font-semibold">Local specialists</td>
+                    <td className="p-5">General guides</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Vehicle type</td>
+                    <td className="p-5 text-green-600 font-semibold">Custom 4x4 safari vehicle</td>
+                    <td className="p-5">Standard minivan</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Accommodation</td>
+                    <td className="p-5 text-green-600 font-semibold">Lodge or tented camp</td>
+                    <td className="p-5">Basic hotel</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+           
           
           {/* ========== FAQ SECTION ========== */}
           <section className="mb-40">
@@ -623,7 +766,7 @@ const jsonLd = {
           {/* ========== FINAL CTA - Minimal ========== */}
           <section className="mb-20">
             <div className="bg-gray-900 rounded-3xl p-16 md:p-20 text-center text-white">
-              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight">
+              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight" id="section">
                 Ready for the Adventure?
               </h2>
               

@@ -140,6 +140,10 @@ const jsonLd = {
       />
       {/* JSON-LD Script */}
       <JsonLd id="uganda-circuit-schema" data={jsonLd} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={ { __html: JSON.stringify({ "@context": "https://schema.org", "@type": "SpeakableSpecification", "cssSelector": ["#uganda-circuit-safaris", "#why-choose-us-uganda-circuit-safaris", "#gorilla-trekking-uganda", "#wildlife-savannah", "#uganda-circuit-packages", "#best-time-uganda", "#ready-for-uganda", "#common-questions-uganda-circuit-safaris"] } ) } }
+        />
       <div className="min-h-screen bg-white">
         <div className="container mx-auto px-6 md:px-8 lg:px-12 py-8 md:py-16 max-w-7xl">
           
@@ -283,7 +287,7 @@ const jsonLd = {
                 The Pearl of Africa
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 Uganda's Premier Parks
               </h2>
             </div>
@@ -329,7 +333,7 @@ const jsonLd = {
                 Choose Your Circuit
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 {CONFIG.featuredToursTitle}
               </h2>
               
@@ -378,7 +382,7 @@ const jsonLd = {
                   Plan Your Visit
                 </span>
                 
-                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                   Best Time for Uganda Safari
                 </h2>
               </div>
@@ -407,7 +411,134 @@ const jsonLd = {
                 </div>
               </div>
             </div>
+          </section>          {/* ========== RELATED SAFARIS — INTERNAL LINKING ========== */}
+          <section id="related-safaris-uganda-circuit-safaris" className="mb-24">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Related Experiences
+              </span>
+              <h2 id="related-uganda-circuit-safaris" className="font-serif text-4xl md:text-5xl font-bold text-balance">
+                Combine Your Uganda Circuit Safaris With
+              </h2>
+              <p className="text-gray-600">
+                Pair your safari with complementary East Africa experiences.
+              </p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <a href="/gorilla-trekking-tours" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Gorilla Trekking Tours</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Bwindi mountain gorillas</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/kenya-safari-packages" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Kenya Safari Packages</h3>
+                        <p className="text-xs text-muted-foreground mt-1">East Africa combination</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/tanzania-circuit-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Tanzania Circuit Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Regional circuit tours</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+            </div>
           </section>
+
+                     {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
+          <section id="common-questions" className="mb-40 bg-muted/50 rounded-3xl p-12 md:p-16">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Common Questions
+              </span>
+              <h2 id="common-questions-uganda-circuit-safaris" className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
+                Frequently Asked Questions About Uganda Circuit Safari
+              </h2>
+              <p className="text-gray-600">
+                Expert answers to help you plan your 2027 Uganda Circuit Safari in Uganda.
+              </p>
+            </div>
+            <div className="space-y-6">
+              <div>
+                <h3 id="what-is-uganda-circuit-safaris" className="text-xl font-semibold text-primary mb-2">
+                  What is Uganda Circuit Safari?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Uganda Circuit Safari offers wildlife viewing in Uganda, featuring gorillas sightings
+                  with expert guides, 4x4 vehicles, and comfortable accommodation. Packages start from $1,400 per person.
+                </p>
+              </div>
+              <div>
+                <h3 id="when-visit-uganda-circuit-safaris" className="text-xl font-semibold text-primary mb-2">
+                  When is the best time to visit Uganda?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  The best time for Uganda Circuit Safari is during the dry season from June to October,
+                  or January to March for calving season. Book 6-9 months ahead for peak dates.
+                </p>
+              </div>
+              <div>
+                <h3 id="uganda-circuit-safaris-cost" className="text-xl font-semibold text-primary mb-2">
+                  How much does Uganda Circuit Safari cost?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Uganda Circuit Safari packages start from $1,400 per person for private 4x4 safaris
+                  including park fees, accommodation, meals, and expert guides.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-12 overflow-x-auto">
+              <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
+                <thead>
+                  <tr className="bg-primary text-primary-foreground">
+                    <th className="p-5 text-left font-semibold">Feature</th>
+                    <th className="p-5 font-semibold">Uganda Circuit Safari</th>
+                    <th className="p-5 font-semibold">Standard Safari</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y">
+                  <tr>
+                    <td className="p-5 font-medium">Guide expertise</td>
+                    <td className="p-5 text-green-600 font-semibold">Local specialists</td>
+                    <td className="p-5">General guides</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Vehicle type</td>
+                    <td className="p-5 text-green-600 font-semibold">Custom 4x4 safari vehicle</td>
+                    <td className="p-5">Standard minivan</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Accommodation</td>
+                    <td className="p-5 text-green-600 font-semibold">Lodge or tented camp</td>
+                    <td className="p-5">Basic hotel</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+           
           
           {/* ========== FAQ SECTION ========== */}
           <section className="mb-40">
@@ -422,7 +553,7 @@ const jsonLd = {
           {/* ========== FINAL CTA ========== */}
           <section className="mb-20">
             <div className="bg-gradient-to-r from-emerald-600 to-teal-600 rounded-3xl p-16 md:p-20 text-center text-white">
-              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight">
+              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight" id="section">
                 Ready to Explore the Pearl of Africa?
               </h2>
               

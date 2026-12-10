@@ -192,6 +192,10 @@ const jsonLd = {
       />
       {/* Optimized JSON-LD */}
       <JsonLd id="gorilla-trekking-schema" data={jsonLd} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={ { __html: JSON.stringify({ "@context": "https://schema.org", "@type": "SpeakableSpecification", "cssSelector": ["#gorilla-trekking-tours", "#why-choose-us-gorilla-trekking-tours", "#gorilla-permits", "#trekking-experience", "#gorilla-trekking-packages", "#best-time-gorilla", "#ready-for-gorilla-trekking", "#common-questions-gorilla-trekking-tours"] } ) } }
+        />
       <>
 
 
@@ -317,7 +321,7 @@ const jsonLd = {
                 Experience It
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 Face to Face with Giants
               </h2>
               
@@ -347,7 +351,7 @@ const jsonLd = {
                 Choose Your Destination
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 Uganda or Rwanda?
               </h2>
               
@@ -399,7 +403,7 @@ const jsonLd = {
                   Plan Your Visit
                 </span>
                 
-                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                   Best Time for Gorilla Trekking
                 </h2>
               </div>
@@ -441,7 +445,7 @@ const jsonLd = {
                 Choose Your Adventure
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 {CONFIG.featuredToursTitle}
               </h2>
               
@@ -479,7 +483,134 @@ const jsonLd = {
                 </Link>
               </Button>
             </div>
+          </section>          {/* ========== RELATED SAFARIS — INTERNAL LINKING ========== */}
+          <section id="related-safaris-gorilla-trekking-tours" className="mb-24">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Related Experiences
+              </span>
+              <h2 id="related-gorilla-trekking-tours" className="font-serif text-4xl md:text-5xl font-bold text-balance">
+                Combine Your Gorilla Trekking Tours With
+              </h2>
+              <p className="text-gray-600">
+                Pair your safari with complementary East Africa experiences.
+              </p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <a href="/uganda-circuit-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Uganda Circuit Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Bwindi gorilla trekking & savannah</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/tanzania-circuit-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Tanzania Circuit Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Combine with Serengeti safari</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/kenya-safari-packages" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Kenya Safari Packages</h3>
+                        <p className="text-xs text-muted-foreground mt-1">East Africa combination tours</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+            </div>
           </section>
+
+                     {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
+          <section id="common-questions" className="mb-40 bg-muted/50 rounded-3xl p-12 md:p-16">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Common Questions
+              </span>
+              <h2 id="common-questions-gorilla-trekking-tours" className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
+                Frequently Asked Questions About Gorilla Trekking
+              </h2>
+              <p className="text-gray-600">
+                Expert answers to help you plan your 2027 Gorilla Trekking in Rwanda & Uganda.
+              </p>
+            </div>
+            <div className="space-y-6">
+              <div>
+                <h3 id="what-is-gorilla-trekking-tours" className="text-xl font-semibold text-primary mb-2">
+                  What is Gorilla Trekking?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Gorilla Trekking offers wildlife viewing in Rwanda & Uganda, featuring gorillas sightings
+                  with expert guides, 4x4 vehicles, and comfortable accommodation. Packages start from $800 per person.
+                </p>
+              </div>
+              <div>
+                <h3 id="when-visit-gorilla-trekking-tours" className="text-xl font-semibold text-primary mb-2">
+                  When is the best time to visit Rwanda & Uganda?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  The best time for Gorilla Trekking is during the dry season from June to October,
+                  or January to March for calving season. Book 6-9 months ahead for peak dates.
+                </p>
+              </div>
+              <div>
+                <h3 id="gorilla-trekking-tours-cost" className="text-xl font-semibold text-primary mb-2">
+                  How much does Gorilla Trekking cost?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Gorilla Trekking packages start from $800 per person for private 4x4 safaris
+                  including park fees, accommodation, meals, and expert guides.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-12 overflow-x-auto">
+              <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
+                <thead>
+                  <tr className="bg-primary text-primary-foreground">
+                    <th className="p-5 text-left font-semibold">Feature</th>
+                    <th className="p-5 font-semibold">Gorilla Trekking</th>
+                    <th className="p-5 font-semibold">Standard Safari</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y">
+                  <tr>
+                    <td className="p-5 font-medium">Guide expertise</td>
+                    <td className="p-5 text-green-600 font-semibold">Local specialists</td>
+                    <td className="p-5">General guides</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Vehicle type</td>
+                    <td className="p-5 text-green-600 font-semibold">Custom 4x4 safari vehicle</td>
+                    <td className="p-5">Standard minivan</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Accommodation</td>
+                    <td className="p-5 text-green-600 font-semibold">Lodge or tented camp</td>
+                    <td className="p-5">Basic hotel</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+           
           
           {/* ========== FAQ SECTION ========== */}
           <section className="mb-40">
@@ -494,7 +625,7 @@ const jsonLd = {
           {/* ========== FINAL CTA - Minimal ========== */}
           <section className="mb-20">
             <div className="bg-gradient-to-r from-green-600 via-emerald-600 to-teal-700 rounded-3xl p-16 md:p-20 text-center text-white">
-              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight">
+              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight" id="section">
                 Secure Your Gorilla Encounter
               </h2>
               

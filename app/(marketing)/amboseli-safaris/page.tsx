@@ -168,6 +168,10 @@ const jsonLd = {
       {/* JSON-LD Script */}
       <JsonLd data={jsonLd} />
 
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={ { __html: JSON.stringify({ "@context": "https://schema.org", "@type": "SpeakableSpecification", "cssSelector": ["#amboseli-safaris", "#why-choose-us-amboseli-safaris", "#amboseli-highlights-2027", "#elephant-family-life", "#amboseli-safari-packages", "#elephant-viewing-seasons", "#pro-tips-amboseli", "#ready-for-amboseli", "#common-questions-amboseli-safaris"] } ) } }
+        />
       <>
       <div className="min-h-screen bg-white">
         <div className="container mx-auto px-6 md:px-8 lg:px-12 py-8 md:py-16 max-w-7xl">
@@ -330,7 +334,7 @@ const jsonLd = {
                     Why Choose Us
                   </span>
                   
-                  <h2 className="font-serif text-4xl md:text-5xl font-light mb-8 leading-tight">
+                  <h2 className="font-serif text-4xl md:text-5xl font-light mb-8 leading-tight" id="section">
                     Your Amboseli Experts
                     <span className="block text-green-300 mt-2">Just 3 Hours from Nairobi</span>
                   </h2>
@@ -401,7 +405,7 @@ const jsonLd = {
                 Experience It
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 Giants of Amboseli
               </h2>
               
@@ -431,7 +435,7 @@ const jsonLd = {
                 Special Update
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 The 2025-2027 Baby Boom
               </h2>
               
@@ -481,7 +485,7 @@ const jsonLd = {
                   Plan Your Visit
                 </span>
                 
-                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                   Best Time for Amboseli
                 </h2>
               </div>
@@ -523,7 +527,7 @@ const jsonLd = {
                 Wildlife Highlights
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 Magical Moments Await
               </h2>
             </div>
@@ -566,7 +570,7 @@ const jsonLd = {
           <section className="mb-40">
             <div className="bg-gray-50 rounded-3xl p-12 md:p-16">
               <div className="text-center max-w-3xl mx-auto mb-12">
-                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
+                <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4" id="section">
                   Pro Tips for 2027
                 </h2>
                 <p className="text-gray-600">Insider knowledge for the perfect Amboseli safari.</p>
@@ -607,7 +611,7 @@ const jsonLd = {
                 Choose Your Adventure
               </span>
               
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 {CONFIG.featuredToursTitle}
               </h2>
               
@@ -645,7 +649,146 @@ const jsonLd = {
                 </Link>
               </Button>
             </div>
+          </section>          {/* ========== RELATED SAFARIS — INTERNAL LINKING ========== */}
+          <section id="related-safaris-amboseli-safaris" className="mb-24">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Related Experiences
+              </span>
+              <h2 id="related-amboseli-safaris" className="font-serif text-4xl md:text-5xl font-bold text-balance">
+                Combine Your Amboseli Safaris With
+              </h2>
+              <p className="text-gray-600">
+                Pair your safari with complementary East Africa experiences.
+              </p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <a href="/great-migration-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Great Migration Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Mara River crossings & calving season</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/serengeti-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Serengeti Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Endless plains & predator action</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/ngorongoro-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Ngorongoro Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Big Five in the Ngorongoro Crater</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/kenya-safari-packages" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Kenya Safari Packages</h3>
+                        <p className="text-xs text-muted-foreground mt-1">All-inclusive Kenya safari options</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+            </div>
           </section>
+
+                     {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
+          <section id="common-questions" className="mb-40 bg-muted/50 rounded-3xl p-12 md:p-16">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Common Questions
+              </span>
+              <h2 id="common-questions-amboseli-safaris" className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
+                Frequently Asked Questions About Amboseli Safari
+              </h2>
+              <p className="text-gray-600">
+                Expert answers to help you plan your 2027 Amboseli Safari in Amboseli.
+              </p>
+            </div>
+            <div className="space-y-6">
+              <div>
+                <h3 id="what-is-amboseli-safaris" className="text-xl font-semibold text-primary mb-2">
+                  What is Amboseli Safari?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Amboseli Safari offers wildlife viewing in Amboseli, featuring elephants sightings
+                  with expert guides, 4x4 vehicles, and comfortable accommodation. Packages start from $1,150 per person.
+                </p>
+              </div>
+              <div>
+                <h3 id="when-visit-amboseli-safaris" className="text-xl font-semibold text-primary mb-2">
+                  When is the best time to visit Amboseli?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  The best time for Amboseli Safari is during the dry season from June to October,
+                  or January to March for calving season. Book 6-9 months ahead for peak dates.
+                </p>
+              </div>
+              <div>
+                <h3 id="amboseli-safaris-cost" className="text-xl font-semibold text-primary mb-2">
+                  How much does Amboseli Safari cost?
+                </h3>
+                <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                  Amboseli Safari packages start from $1,150 per person for private 4x4 safaris
+                  including park fees, accommodation, meals, and expert guides.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-12 overflow-x-auto">
+              <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
+                <thead>
+                  <tr className="bg-primary text-primary-foreground">
+                    <th className="p-5 text-left font-semibold">Feature</th>
+                    <th className="p-5 font-semibold">Amboseli Safari</th>
+                    <th className="p-5 font-semibold">Standard Safari</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y">
+                  <tr>
+                    <td className="p-5 font-medium">Guide expertise</td>
+                    <td className="p-5 text-green-600 font-semibold">Local specialists</td>
+                    <td className="p-5">General guides</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Vehicle type</td>
+                    <td className="p-5 text-green-600 font-semibold">Custom 4x4 safari vehicle</td>
+                    <td className="p-5">Standard minivan</td>
+                  </tr>
+                  <tr>
+                    <td className="p-5 font-medium">Accommodation</td>
+                    <td className="p-5 text-green-600 font-semibold">Lodge or tented camp</td>
+                    <td className="p-5">Basic hotel</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+           
           
           {/* ========== FAQ SECTION ========== */}
           <section className="mb-40">
@@ -660,7 +803,7 @@ const jsonLd = {
           {/* ========== FINAL CTA - Minimal ========== */}
           <section className="mb-20">
             <div className="bg-gradient-to-r from-green-600 via-teal-600 to-blue-600 rounded-3xl p-16 md:p-20 text-center text-white">
-              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight">
+              <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight" id="section">
                 Ready for Your Amboseli Adventure?
               </h2>
               

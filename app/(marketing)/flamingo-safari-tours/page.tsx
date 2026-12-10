@@ -359,8 +359,135 @@ const jsonLd = {
                 </Link>
               </Button>
             </div>
+          </section>          {/* ========== RELATED SAFARIS — INTERNAL LINKING ========== */}
+          <section id="related-safaris-flamingo-safari-tours" className="mb-24">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Related Experiences
+              </span>
+              <h2 id="related-flamingo-safari-tours" className="font-serif text-4xl md:text-5xl font-bold text-balance">
+                Combine Your Flamingo Safari Tours With
+              </h2>
+              <p className="text-gray-600">
+                Pair your safari with complementary East Africa experiences.
+              </p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <a href="/birdwatching-safaris-east-africa" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Birdwatching Safaris East Africa</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Rift Valley lakes & birdlife</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/kenya-safari-packages" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Kenya Safari Packages</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Combine with mainland safari</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/short-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Short Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">1-3 day excursions from Nairobi</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+            </div>
           </section>
+
+           
           
+          {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
+          <section id="common-questions" className="mb-40 bg-muted/50 rounded-3xl p-12 md:p-16">
+           <div className="text-center max-w-3xl mx-auto mb-12">
+             <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+               Common Questions
+             </span>
+             <h2 id="common-questions-flamingo-safari-tours" className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-4">
+               Frequently Asked Questions About Flamingo Safari Tours
+             </h2>
+             <p className="text-gray-600">
+               Expert answers to help you plan your 2027 Flamingo Safari Tours in East Africa.
+             </p>
+           </div>
+           <div className="space-y-6">
+             <div>
+               <h3 id="what-is-flamingo-safari-tours" className="text-xl font-semibold text-primary mb-2">
+                 What are Flamingo Safari Tours?
+               </h3>
+               <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                 Flamingo safari tours visit Lake Nakuru and other Rift Valley lakes to see millions
+                 of flamingos, pelicans, and waterbirds. Expert guides, 4x4 vehicles, and lakeside accommodation included.
+               </p>
+             </div>
+             <div>
+               <h3 id="when-visit-flamingo-safari-tours" className="text-xl font-semibold text-primary mb-2">
+                 When is the best time for flamingo safaris?
+               </h3>
+               <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                 The best time is January to March and June to October when flamingo populations peak
+                 at Lake Nakuru, Bogoria, and Elementaita. Book early for peak season.
+               </p>
+             </div>
+             <div>
+               <h3 id="flamingo-safari-tours-cost" className="text-xl font-semibold text-primary mb-2">
+                 How much do flamingo safaris cost?
+               </h3>
+               <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                 Flamingo safari tours start from $900 per person for private 4x4 packages including
+                 park fees, lakeside accommodation, meals, and expert birding guides.
+               </p>
+             </div>
+           </div>
+
+           <div className="mt-12 overflow-x-auto">
+             <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
+               <thead>
+                 <tr className="bg-primary text-primary-foreground">
+                   <th className="p-5 text-left font-semibold">Feature</th>
+                   <th className="p-5 font-semibold">Flamingo Safari Tours</th>
+                   <th className="p-5 font-semibold">Standard Safari</th>
+                 </tr>
+               </thead>
+               <tbody className="divide-y">
+                 <tr>
+                   <td className="p-5 font-medium">Guide expertise</td>
+                   <td className="p-5 text-green-600 font-semibold">Birding specialists</td>
+                   <td className="p-5">General guides</td>
+                 </tr>
+                 <tr>
+                   <td className="p-5 font-medium">Vehicle type</td>
+                   <td className="p-5 text-green-600 font-semibold">Custom 4x4 safari vehicle</td>
+                   <td className="p-5">Standard minivan</td>
+                 </tr>
+                 <tr>
+                   <td className="p-5 font-medium">Accommodation</td>
+                   <td className="p-5 text-green-600 font-semibold">Lakeside lodge</td>
+                   <td className="p-5">Basic hotel</td>
+                 </tr>
+               </tbody>
+             </table>
+           </div>
+          </section>
+
           {/* FAQ Section - Client Component with Suspense */}
           <Suspense fallback={<div className="h-96 bg-gray-100 rounded-xl animate-pulse mb-40" />}>
             <FaqSection />
@@ -380,7 +507,7 @@ const jsonLd = {
               <span className="inline-block text-xs uppercase tracking-wider text-pink-600 mb-4">
                 Booking Guide
               </span>
-              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+              <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
                 How to Book Your Flamingo Safari
               </h2>
             </div>
@@ -850,7 +977,7 @@ function WebMcpInquiryForm() {
         <span className="inline-block text-xs uppercase tracking-wider text-pink-600 mb-4">
           Ask an Expert
         </span>
-        <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6">
+        <h2 className="font-serif text-4xl md:text-5xl font-light text-gray-900 mb-6" id="section">
           Questions About This Safari?
         </h2>
         <p className="text-lg text-gray-600 leading-relaxed">

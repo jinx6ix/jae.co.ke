@@ -161,6 +161,10 @@ export default async function KenyaSafariPackagesPage() {
     <main id="main-content" className="min-h-screen bg-background">
       <JsonLd data={schema} id="kenya-packages-schema" />
 
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={ { __html: JSON.stringify({ "@context": "https://schema.org", "@type": "SpeakableSpecification", "cssSelector": ["#kenya-safari-packages", "#common-questions-kenya-safari-packages"] } ) } }
+        />
       <section className="relative overflow-hidden border-b border-border bg-secondary/40">
         <div className="container mx-auto max-w-7xl px-4 py-12 md:px-6 lg:px-8">
           <Breadcrumbs
@@ -231,7 +235,7 @@ export default async function KenyaSafariPackagesPage() {
         </Suspense>
 
         <section className="my-12">
-          <h2 className="font-serif text-3xl font-bold text-foreground mb-4">
+          <h2 className="font-serif text-3xl font-bold text-foreground mb-4" id="section">
             Kenya Safari Tiers Compared
           </h2>
           <ComparisonTable
@@ -248,6 +252,146 @@ export default async function KenyaSafariPackagesPage() {
               { rowHeader: "Luxury Fly-In", price: "$2,800 – $3,500", vehicle: "Wilson flights + private conservancy 4x4", lodging: "Boutique conservancy tented suites" },
             ]}
           />
+        </section>          {/* ========== RELATED SAFARIS — INTERNAL LINKING ========== */}
+          <section id="related-safaris-kenya-safari-packages" className="mb-24">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Related Experiences
+              </span>
+              <h2 id="related-kenya-safari-packages" className="font-serif text-4xl md:text-5xl font-bold text-balance">
+                Combine Your Kenya Safari Packages With
+              </h2>
+              <p className="text-gray-600">
+                Pair your safari with complementary East Africa experiences.
+              </p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <a href="/great-migration-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Great Migration Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Mara River crossings 2027</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/amboseli-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Amboseli Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Elephants & Kilimanjaro</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/short-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Short Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">1-3 day Nairobi tours</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/big-five" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Big Five Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Lion, leopard, elephant, rhino, buffalo</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+            </div>
+          </section>
+
+           
+
+        {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
+        <section id="common-questions" className="my-12 bg-muted/50 rounded-3xl p-8 md:p-12">
+          <div className="text-center max-w-3xl mx-auto mb-8">
+            <span className="inline-block text-xs uppercase tracking-wider text-primary mb-3">
+              Common Questions
+            </span>
+            <h2 id="common-questions-kenya-safari-packages" className="font-serif text-3xl font-bold text-foreground mb-4">
+              Frequently Asked Questions About Kenya Safari Packages
+            </h2>
+            <p className="text-gray-600">
+              Expert answers to help you plan your 2027 Kenya safari package.
+            </p>
+          </div>
+          <div className="space-y-6">
+            <div>
+              <h3 id="what-is-kenya-safari-packages" className="text-xl font-semibold text-primary mb-2">
+                What are Kenya safari packages?
+              </h3>
+              <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                Kenya safari packages include 4x4 safari transport, licensed driver-guides, park fees,
+                accommodation in lodges or tented camps, and meals. Options range from budget shared
+                tours to luxury private safaris from $450 per person.
+              </p>
+            </div>
+            <div>
+              <h3 id="when-visit-kenya-safari-packages" className="text-xl font-semibold text-primary mb-2">
+                When is the best time for Kenya safari packages?
+              </h3>
+              <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                The best time is June to October for the Great Migration, or January to March for
+                calving season. Book 6-9 months ahead for peak dates and better availability.
+              </p>
+            </div>
+            <div>
+              <h3 id="kenya-safari-packages-cost" className="text-xl font-semibold text-primary mb-2">
+                How much do Kenya safari packages cost?
+              </h3>
+              <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+                Kenya safari packages start from $450 per person for shared budget tours, $980–$2,200
+                for classic private safaris, and up to $3,500 for luxury fly-in options.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-12 overflow-x-auto">
+            <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
+              <thead>
+                <tr className="bg-primary text-primary-foreground">
+                  <th className="p-5 text-left font-semibold">Feature</th>
+                  <th className="p-5 font-semibold">Kenya Safari Package</th>
+                  <th className="p-5 font-semibold">Standard Safari</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y">
+                <tr>
+                  <td className="p-5 font-medium">Guide expertise</td>
+                  <td className="p-5 text-green-600 font-semibold">Licensed Kenyan guides</td>
+                  <td className="p-5">General guides</td>
+                </tr>
+                <tr>
+                  <td className="p-5 font-medium">Vehicle type</td>
+                  <td className="p-5 text-green-600 font-semibold">4x4 Land Cruiser or pop-up van</td>
+                  <td className="p-5">Standard minivan</td>
+                </tr>
+                <tr>
+                  <td className="p-5 font-medium">Accommodation</td>
+                  <td className="p-5 text-green-600 font-semibold">Lodge or tented camp</td>
+                  <td className="p-5">Basic hotel</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <FaqBlock faqs={faqs} heading="Kenya Safari Package FAQs" />

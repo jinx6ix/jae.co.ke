@@ -217,6 +217,10 @@ function BigFiveCard({
       />
       <JsonLd data={bigFiveSchema} id="big-five-schema" />
 
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={ { __html: JSON.stringify({ "@context": "https://schema.org", "@type": "SpeakableSpecification", "cssSelector": ["#big-five", "#common-questions-big-five"] } ) } }
+        />
       {/* Hero Section */}
       <section className="relative min-h-[80vh] flex items-center bg-muted/10">
         <div className="absolute inset-0">
@@ -252,7 +256,7 @@ function BigFiveCard({
       {/* Expanded Intro */}
       <section className="py-20 bg-muted/30 border-b">
         <div className="container mx-auto px-4 max-w-5xl">
-          <h2 className="mb-10 text-center font-serif text-4xl md:text-5xl font-bold">
+          <h2 className="mb-10 text-center font-serif text-4xl md:text-5xl font-bold" id="section">
             Discover the Legendary Big Five Animals in Kenya
           </h2>
           <div className="prose prose-lg mx-auto text-muted-foreground leading-relaxed space-y-6">
@@ -281,7 +285,7 @@ function BigFiveCard({
       {/* Why Choose Us for Big Five */}
       <section className="py-20 border-b">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold">
+          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold" id="section">
             Why Choose Jae Travel for Your Big Five Safari Kenya
           </h2>
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
@@ -312,7 +316,7 @@ function BigFiveCard({
       {/* The Big Five Members - Expanded with best parks and internal links */}
       <section className="py-20 bg-muted/10">
         <div className="container mx-auto px-4">
-          <h2 className="mb-16 text-center font-serif text-4xl md:text-5xl font-bold">
+          <h2 className="mb-16 text-center font-serif text-4xl md:text-5xl font-bold" id="section">
             Meet Africa's Iconic Big Five Animals
           </h2>
           <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
@@ -358,7 +362,7 @@ function BigFiveCard({
       {/* Best Places - Expanded with Table */}
       <section className="py-20 bg-gradient-to-br from-primary/5 to-secondary/5">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold">
+          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold" id="section">
             Best Places to See the Big Five in Kenya
           </h2>
           <div className="overflow-x-auto mb-12">
@@ -410,7 +414,7 @@ function BigFiveCard({
       {/* Best Time Section - New */}
       <section className="py-20 border-b">
         <div className="container mx-auto px-4 max-w-5xl">
-          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold">
+          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold" id="section">
             Best Time for Big Five Safaris in Kenya
           </h2>
           <div className="prose prose-lg mx-auto text-muted-foreground leading-relaxed space-y-6">
@@ -438,7 +442,7 @@ function BigFiveCard({
       {/* Featured Tours - New */}
       <section className="py-20 bg-muted/10">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold">
+          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold" id="section">
             Featured Big Five Safari Packages
           </h2>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -457,7 +461,7 @@ function BigFiveCard({
       {/* Conservation Section - New */}
       <section className="py-20 bg-primary/5">
         <div className="container mx-auto px-4 max-w-5xl">
-          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold">
+          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold" id="section">
             Big Five Conservation in Kenya
           </h2>
           <div className="prose prose-lg mx-auto text-muted-foreground leading-relaxed space-y-6">
@@ -496,7 +500,7 @@ function BigFiveCard({
               />
             </div>
             <div className="relative z-10 max-w-3xl">
-              <h2 className="mb-6 font-serif text-4xl md:text-5xl font-bold">
+              <h2 className="mb-6 font-serif text-4xl md:text-5xl font-bold" id="section">
                 Wheelchair Accessible Big Five Safaris in Kenya
               </h2>
               <p className="mb-6 text-lg leading-relaxed">
@@ -516,12 +520,151 @@ function BigFiveCard({
             </div>
           </div>
         </div>
+      </section>          {/* ========== RELATED SAFARIS — INTERNAL LINKING ========== */}
+          <section id="related-safaris-big-five" className="mb-24">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+                Related Experiences
+              </span>
+              <h2 id="related-big-five" className="font-serif text-4xl md:text-5xl font-bold text-balance">
+                Combine Your Big Five With
+              </h2>
+              <p className="text-gray-600">
+                Pair your safari with complementary East Africa experiences.
+              </p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <a href="/great-migration-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Great Migration Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Migration & Big Five combined</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/amboseli-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Amboseli Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Elephant-focused viewing</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/serengeti-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Serengeti Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Predator & Big Five action</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>                <a href="/ngorongoro-safaris" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Ngorongoro Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Big Five caldera</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+            </div>
+          </section>
+
+           
+
+      {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
+      <section id="common-questions" className="py-20 bg-muted/20 rounded-3xl p-12 md:p-16 border-b">
+        <div className="text-center max-w-3xl mx-auto mb-12">
+          <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+            Common Questions
+          </span>
+          <h2 id="common-questions-big-five" className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold text-balance">
+            Frequently Asked Questions About Big Five Safaris
+          </h2>
+          <p className="text-gray-600">
+            Expert answers to help you plan your 2027 Big Five Safari in Kenya.
+          </p>
+        </div>
+        <div className="space-y-6">
+          <div>
+            <h3 id="what-is-big-five" className="text-xl font-semibold text-primary mb-2">
+              What is a Big Five Safari?
+            </h3>
+            <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+              A Big Five Safari focuses on spotting lion, leopard, elephant, rhino, and buffalo —
+              Africa's most iconic wildlife. Expert guides, 4x4 vehicles, and prime viewing locations included.
+            </p>
+          </div>
+          <div>
+            <h3 id="when-visit-big-five" className="text-xl font-semibold text-primary mb-2">
+              When is the best time for Big Five safaris?
+            </h3>
+            <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+              The best time is June to October (dry season) when animals gather at water sources,
+              or January to March for calving season. Book 6-9 months ahead.
+            </p>
+          </div>
+          <div>
+            <h3 id="big-five-cost" className="text-xl font-semibold text-primary mb-2">
+              How much does a Big Five Safari cost?
+            </h3>
+            <p className="mb-4 text-sm md:text-base text-muted-foreground leading-relaxed">
+              Big Five safaris start from $1,200 per person for private 4x4 packages including park fees,
+              accommodation, meals, and expert wildlife guides.
+            </p>
+          </div>
+        </div>
+
+        <div className="mt-12 overflow-x-auto">
+          <table className="w-full border-collapse text-sm bg-card rounded-xl overflow-hidden shadow-sm">
+            <thead>
+              <tr className="bg-primary text-primary-foreground">
+                <th className="p-5 text-left font-semibold">Feature</th>
+                <th className="p-5 font-semibold">Big Five Safari</th>
+                <th className="p-5 font-semibold">Standard Safari</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y">
+              <tr>
+                <td className="p-5 font-medium">Guide expertise</td>
+                <td className="p-5 text-green-600 font-semibold">Wildlife specialists</td>
+                <td className="p-5">General guides</td>
+              </tr>
+              <tr>
+                <td className="p-5 font-medium">Vehicle type</td>
+                <td className="p-5 text-green-600 font-semibold">Custom 4x4 safari vehicle</td>
+                <td className="p-5">Standard minivan</td>
+              </tr>
+              <tr>
+                <td className="p-5 font-medium">Accommodation</td>
+                <td className="p-5 text-green-600 font-semibold">Lodge or tented camp</td>
+                <td className="p-5">Basic hotel</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       {/* FAQ Section - Already expanded in schema */}
       <section className="py-20 bg-muted/20 border-b">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold">
+          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold" id="section">
             Frequently Asked Questions About Big Five Safaris
           </h2>
           <div className="space-y-8 max-w-4xl mx-auto">
@@ -538,7 +681,7 @@ function BigFiveCard({
       {/* Testimonials - New */}
       <section className="py-20">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold">
+          <h2 className="mb-12 text-center font-serif text-4xl md:text-5xl font-bold" id="section">
             What Our Big Five Safari Guests Say
           </h2>
           <div className="grid gap-8 md:grid-cols-3">
@@ -565,7 +708,7 @@ function BigFiveCard({
       {/* Final CTA - Enhanced */}
       <section className="py-20 bg-gradient-to-br from-primary/5 to-secondary/5">
         <div className="container mx-auto px-4 text-center max-w-4xl">
-          <h2 className="mb-8 font-serif text-4xl md:text-5xl font-bold text-balance">
+          <h2 className="mb-8 font-serif text-4xl md:text-5xl font-bold text-balance" id="section">
             Ready for Your Big Five Safari Adventure in Kenya?
           </h2>
           <p className="mx-auto mb-8 max-w-2xl text-lg text-muted-foreground leading-relaxed text-pretty">
