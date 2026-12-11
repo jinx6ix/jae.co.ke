@@ -2,9 +2,6 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "jae-co-ke",
   "compatibility_date": "2026-12-01",
-  "observability": {
-    "enabled": true
-  },
   "main": ".open-next/worker.js",
   "compatibility_flags": ["nodejs_compat"],
   "assets": {
@@ -14,10 +11,14 @@
   "observability": {
     "logs": {
       "enabled": true,
-      "invocation_logs": true
+      "head_sampling_rate": 1,
+      "invocation_logs": true,
+      "persist": true
     },
     "traces": {
-      "enabled": false
+      "enabled": false,
+      "head_sampling_rate": 1,
+      "persist": true
     }
   },
     // ...
