@@ -11,6 +11,15 @@
     "directory": ".open-next/assets",
     "binding": "ASSETS"
   },
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": false
+    }
+  },
     // ...
     "vars": {
       "GOOGLE_PLACE_ID": "ChIJAfGb6b8_1CIRON3uo0CeGuA",
