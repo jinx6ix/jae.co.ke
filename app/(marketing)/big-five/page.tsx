@@ -116,7 +116,7 @@ export const generateMetadata = async (): Promise<Metadata> => {
     description:
       "See lion, leopard, elephant, rhino & buffalo in Kenya's top parks. Wheelchair-accessible safaris with expert guides. From $450.",
     path: "/big-five",
-    image: "/big-five-hero.jpg",
+    image: "https://images.jaetravel.co.ke/Bufalo/buffalo_sun_set.webp",
     imageAlt: "Big Five animals Kenya safari - lion leopard elephant rhino buffalo",
     keywords: [
       "big five safari",

@@ -71,6 +71,7 @@ const CONFIG = {
 const pageTours = tours.filter(CONFIG.filterFn).slice(0, 8)
 
 const fallbackImages = [
+  "https://images.jaetravel.co.ke/Birds/DSC09513.avif",
   "https://images.unsplash.com/photo-1565098772267-60af42b81ef2?q=80&w=2000",
   "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?q=80&w=2000",
   "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?q=80&w=2000",
@@ -173,7 +174,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Birdwatching Safaris East Africa — 1,000+ Species",
           description: "Expert-guided birdwatching safaris in Kenya, Tanzania, Rwanda, and Uganda. 1,000+ bird species.",
-          image: "/lake-nakuru-flamingos-in-red-sunset-590x390.jpg",
+          image: "https://images.jaetravel.co.ke/Birds/DSC00361-2.avif",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("bird") || t.title?.toLowerCase().includes("bird") || t.description?.toLowerCase().includes("bird")) : [],
         }}
       />
