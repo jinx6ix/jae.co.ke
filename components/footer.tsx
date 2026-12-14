@@ -249,7 +249,7 @@ export function Footer({ sourceRatings = [] }: FooterProps) {
                 width={100}
                 height={60}
                 loading="lazy"
-                className="object-contain grayscale hover:grayscale-0 transition-all"
+                className="object-contain grayscale hover:grayscale-0 transition-all max-w-full h-auto"
               />
             </a>
             <a
@@ -266,7 +266,7 @@ export function Footer({ sourceRatings = [] }: FooterProps) {
                 width={100}
                 height={60}
                 loading="lazy"
-                className="object-contain grayscale hover:grayscale-0 transition-all"
+                className="object-contain grayscale hover:grayscale-0 transition-all max-w-full h-auto"
               />
             </a>
             <a
@@ -283,7 +283,7 @@ export function Footer({ sourceRatings = [] }: FooterProps) {
                 width={100}
                 height={60}
                 loading="lazy"
-                className="object-contain grayscale hover:grayscale-0 transition-all"
+                className="object-contain grayscale hover:grayscale-0 transition-all max-w-full h-auto"
               />
             </a>
             <a
@@ -300,7 +300,7 @@ export function Footer({ sourceRatings = [] }: FooterProps) {
                 width={100}
                 height={60}
                 loading="lazy"
-                className="object-contain grayscale hover:grayscale-0 transition-all"
+                className="object-contain grayscale hover:grayscale-0 transition-all max-w-full h-auto"
               />
             </a>
           </div>

@@ -323,7 +323,7 @@ export default function AboutClient({ faqs, teamMembers, values }: AboutClientPr
                       alt={`${member.name}, ${member.role} at JaeTravel Expeditions`}
                       width={128}
                       height={128}
-                      className="object-cover w-full h-full"
+                      className="object-cover w-full h-full max-w-full max-h-full"
                     />
                   </div>
                   <h3 className="mb-1 text-xl font-semibold">{member.name}</h3>
@@ -341,10 +341,38 @@ export default function AboutClient({ faqs, teamMembers, values }: AboutClientPr
         <div className="container mx-auto px-4 text-center">
           <h2 className="mb-12 font-serif text-4xl font-bold text-balance">Awards & Recognition</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-center">
-            <Image src="https://images.jaetravel.co.ke/affiliation/kenya-wildlife-service-logo.png" alt="Kenya Wildlife Service" width={120} height={120} />
-            <Image src="https://images.jaetravel.co.ke/affiliation/safari%20booking.jpg" alt="SafariBookings" width={120} height={120} />
-            <Image src="https://images.jaetravel.co.ke/affiliation/safarigo.png" alt="SafariGo" width={120} height={120} />
-            <Image src="https://images.jaetravel.co.ke/affiliation/tra.jpg" alt="Tourism Regulatory Authority" width={120} height={120} />
+            <Image
+              src="https://images.jaetravel.co.ke/affiliation/kenya-wildlife-service-logo.png"
+              alt="Kenya Wildlife Service"
+              width={120}
+              height={120}
+              loading="lazy"
+              className="object-contain grayscale hover:grayscale-0 transition-all max-w-full h-auto"
+            />
+            <Image
+              src="https://images.jaetravel.co.ke/affiliation/safari%20booking.jpg"
+              alt="SafariBookings"
+              width={120}
+              height={120}
+              loading="lazy"
+              className="object-contain grayscale hover:grayscale-0 transition-all max-w-full h-auto"
+            />
+            <Image
+              src="https://images.jaetravel.co.ke/affiliation/safarigo.png"
+              alt="SafariGo"
+              width={120}
+              height={120}
+              loading="lazy"
+              className="object-contain grayscale hover:grayscale-0 transition-all max-w-full h-auto"
+            />
+            <Image
+              src="https://images.jaetravel.co.ke/affiliation/tra.jpg"
+              alt="Tourism Regulatory Authority"
+              width={120}
+              height={120}
+              loading="lazy"
+              className="object-contain grayscale hover:grayscale-0 transition-all max-w-full h-auto"
+            />
           </div>
         </div>
       </section>

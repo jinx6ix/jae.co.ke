@@ -110,7 +110,7 @@ export default function HeroCarousel() {
 
   return (
     <section
-      className="relative h-screen w-full overflow-hidden"
+      className="relative h-[calc(100svh-4rem)] w-full overflow-hidden"
       role="region"
       aria-roledescription="carousel"
       aria-label="East Africa Safari Highlights"
@@ -156,19 +156,19 @@ export default function HeroCarousel() {
       {/* Navigation Arrows */}
       <button
         onClick={goToPrev}
-        className="group absolute left-4 top-1/2 -translate-y-1/2 rounded-full bg-white/20 p-2 backdrop-blur-sm transition-all hover:bg-white/40 md:left-8"
+        className="group absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-white/20 p-2 backdrop-blur-sm transition-all hover:bg-white/40 md:left-4"
         aria-label="Previous slide"
         aria-controls="carousel-slide"
       >
-        <ChevronLeft className="h-6 w-6 text-white" />
+        <ChevronLeft className="h-5 w-5 text-white" />
       </button>
       <button
         onClick={goToNext}
-        className="group absolute right-4 top-1/2 -translate-y-1/2 rounded-full bg-white/20 p-2 backdrop-blur-sm transition-all hover:bg-white/40 md:right-8"
+        className="group absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-white/20 p-2 backdrop-blur-sm transition-all hover:bg-white/40 md:right-4"
         aria-label="Next slide"
         aria-controls="carousel-slide"
       >
-        <ChevronRight className="h-6 w-6 text-white" />
+        <ChevronRight className="h-5 w-5 text-white" />
       </button>
 
       {/* Dots Indicator */}
@@ -207,7 +207,7 @@ export default function HeroCarousel() {
               "@type": "TouristAttraction",
               name: slide.title,
               description: slide.subtitle,
-              image: `https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com${slide.image}`,
+              "image": `https://images.jaetravel.co.ke${slide.image}`,
               url: `https://www.jaetravel.co.ke${slide.ctaLink}`,
               address: {
                 "@type": "PostalAddress",
