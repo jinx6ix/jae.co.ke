@@ -244,7 +244,7 @@ export function Footer({ sourceRatings = [] }: FooterProps) {
               className="opacity-80 hover:opacity-100 transition-opacity"
             >
               <Image
-                src={getImageUrl("/KWS-Logo-5e-2.png")}
+                src="https://images.jaetravel.co.ke/affiliation/kenya-wildlife-service-logo.png"
                 alt="Kenya Wildlife Service official partner logo"
                 width={100}
                 height={60}
@@ -261,9 +261,9 @@ export function Footer({ sourceRatings = [] }: FooterProps) {
               className="opacity-80 hover:opacity-100 transition-opacity"
             >
               <Image
-                src={getImageUrl("/download.png")}
+                src="https://images.jaetravel.co.ke/affiliation/tra.jpg"
                 alt="Tourism Regulatory Authority Kenya logo"
-                width={140}
+                width={100}
                 height={60}
                 loading="lazy"
                 className="object-contain grayscale hover:grayscale-0 transition-all"
@@ -278,7 +278,7 @@ export function Footer({ sourceRatings = [] }: FooterProps) {
               className="opacity-80 hover:opacity-100 transition-opacity"
             >
               <Image
-                src={getImageUrl("/images.png")}
+                src="https://images.jaetravel.co.ke/affiliation/safarigo.png"
                 alt="SafariGo partner badge"
                 width={100}
                 height={60}
@@ -295,7 +295,7 @@ export function Footer({ sourceRatings = [] }: FooterProps) {
               className="opacity-80 hover:opacity-100 transition-opacity"
             >
               <Image
-                src={getImageUrl("/download.jpeg")}
+                src="https://images.jaetravel.co.ke/affiliation/safari%20booking.jpg"
                 alt="SafariBookings verified operator badge"
                 width={100}
                 height={60}
