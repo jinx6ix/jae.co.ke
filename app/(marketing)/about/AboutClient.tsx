@@ -341,10 +341,10 @@ export default function AboutClient({ faqs, teamMembers, values }: AboutClientPr
         <div className="container mx-auto px-4 text-center">
           <h2 className="mb-12 font-serif text-4xl font-bold text-balance">Awards & Recognition</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-center">
-            <Image src="https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/beautiful_horizon.jpeg" alt="Kenya Tourism Award 2023" width={120} height={120} />
-            <Image src="https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg" alt="World Travel Awards 2024" width={120} height={120} />
-            <Image src="https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg" alt="TripAdvisor Travelers Choice" width={120} height={120} />
-            <Image src="https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/beautiful_horizon.jpeg" alt="Carbon Neutral Operator" width={120} height={120} />
+            <Image src="https://images.jaetravel.co.ke/affiliation/kenya-wildlife-service-logo.png" alt="Kenya Wildlife Service" width={120} height={120} />
+            <Image src="https://images.jaetravel.co.ke/affiliation/safari%20booking.jpg" alt="SafariBookings" width={120} height={120} />
+            <Image src="https://images.jaetravel.co.ke/affiliation/safarigo.png" alt="SafariGo" width={120} height={120} />
+            <Image src="https://images.jaetravel.co.ke/affiliation/tra.jpg" alt="Tourism Regulatory Authority" width={120} height={120} />
           </div>
         </div>
       </section>

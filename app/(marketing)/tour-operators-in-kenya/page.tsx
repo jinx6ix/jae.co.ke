@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { buildPageMetadata } from "@/lib/page-seo"
+import { buildPageMetadata } from "@/lib/page-seo";
+import Image from "next/image";
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
@@ -257,6 +258,54 @@ export default async function TourOperatorsPage() {
                 <div className="text-xs text-muted-foreground">{sub}</div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Industry Affiliations */}
+      <section className="py-12 bg-muted/30">
+        <div className="container mx-auto px-4">
+          <div className="flex flex-col items-center justify-center gap-8 md:flex-row md:items-start md:justify-center">
+            <div className="flex flex-col items-center gap-3">
+              <Image
+                src="https://images.jaetravel.co.ke/affiliation/kenya-wildlife-service-logo.png"
+                alt="Kenya Wildlife Service"
+                width={100}
+                height={100}
+                className="object-contain"
+              />
+              <span className="text-sm font-semibold text-brand-dark">Kenya Wildlife Service</span>
+            </div>
+            <div className="flex flex-col items-center gap-3">
+              <Image
+                src="https://images.jaetravel.co.ke/affiliation/safari%20booking.jpg"
+                alt="SafariBookings"
+                width={100}
+                height={100}
+                className="object-contain"
+              />
+              <span className="text-sm font-semibold text-brand-dark">SafariBookings</span>
+            </div>
+            <div className="flex flex-col items-center gap-3">
+              <Image
+                src="https://images.jaetravel.co.ke/affiliation/safarigo.png"
+                alt="SafariGo"
+                width={100}
+                height={100}
+                className="object-contain"
+              />
+              <span className="text-sm font-semibold text-brand-dark">SafariGo</span>
+            </div>
+            <div className="flex flex-col items-center gap-3">
+              <Image
+                src="https://images.jaetravel.co.ke/affiliation/tra.jpg"
+                alt="Tourism Regulatory Authority"
+                width={100}
+                height={100}
+                className="object-contain"
+              />
+              <span className="text-sm font-semibold text-brand-dark">Tourism Regulatory Authority</span>
+            </div>
           </div>
         </div>
       </section>
