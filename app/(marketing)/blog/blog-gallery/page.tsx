@@ -10,7 +10,7 @@ import { getLiveReviews } from "@/lib/reviews-live"
 import { GalleryItem } from "@/lib/gallery-data"
 
 const HERO_IMAGE =
-  "/serengeti-sunset-safari-witness-breathtaking-african-landscape-tanzanias-national-park-experience-awe-inspiring-beauty-382016699.webp"
+  "https://images.jaetravel.co.ke/Migration/DSC03720.jpg"
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Safari Photo & Video Gallery | East Africa Wildlife",

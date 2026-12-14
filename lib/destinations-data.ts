@@ -49,7 +49,7 @@ export const destinations: Destination[] = [
       "Family Safari Kenya",
       "Kenya Beach Holiday",
     ],
-    heroImage: "/kenya-safari-landscape.jpg",
+    heroImage: "https://images.jaetravel.co.ke/destination%20flags/kenya.avif",
     bestFor: [
       "First-time safari travelers",
       "Wildlife photography enthusiasts",
@@ -96,7 +96,7 @@ export const destinations: Destination[] = [
       "East Africa Safari",
       "Tanzania Beach Safari",
     ],
-    heroImage: "/tanzania-serengeti.jpg",
+    heroImage: "https://images.jaetravel.co.ke/destination%20flags/tanzania.jpg",
     bestFor: [
       "Adventure seekers",
       "Migration safari enthusiasts",
@@ -143,7 +143,7 @@ export const destinations: Destination[] = [
       "Conservation Tourism",
       "East Africa Destinations",
     ],
-    heroImage: "/rwanda-mountain-gorillas.jpg",
+    heroImage: "https://images.jaetravel.co.ke/destination%20flags/rwanda.jpg",
     bestFor: [
       "Primate lovers",
       "Eco-tourism travelers",
@@ -190,7 +190,7 @@ export const destinations: Destination[] = [
       "Budget Safari Uganda",
       "Primate Safaris Uganda",
     ],
-    heroImage: "/uganda-wildlife.jpg",
+    heroImage: "https://images.jaetravel.co.ke/destination%20flags/uganda.avif",
     bestFor: [
       "Adventure travelers",
       "Budget safari tourists",
