@@ -820,6 +820,50 @@ const jsonLd = {
 
            
           
+          {/* ========== BIRD GALLERY ========== */}
+          <section className="py-20 border-b" id="bird-gallery">
+            <div className="container mx-auto px-4">
+              <h2 className="mb-16 text-center font-serif text-4xl md:text-5xl font-bold">
+                East Africa's Birdlife in Focus
+              </h2>
+              <div className="grid gap-6 md:grid-cols-3 lg:grid-cols-4">
+                {[
+                  "https://images.jaetravel.co.ke/Birds/DSC00361.avif",
+                  "https://images.jaetravel.co.ke/Birds/DSC00445.avif",
+                  "https://images.jaetravel.co.ke/Birds/DSC00459.avif",
+                  "https://images.jaetravel.co.ke/Birds/DSC06168.avif",
+                  "https://images.jaetravel.co.ke/Birds/DSC07334.avif",
+                  "https://images.jaetravel.co.ke/Birds/DSC07335.avif",
+                  "https://images.jaetravel.co.ke/Birds/DSC08297.avif",
+                  "https://images.jaetravel.co.ke/Birds/DSC09127.avif",
+                  "https://images.jaetravel.co.ke/Birds/DSC09467.avif",
+                  "https://images.jaetravel.co.ke/Birds/DSC09502.avif",
+                  "https://images.jaetravel.co.ke/Birds/DSC09504.avif",
+                ].map((src, i) => (
+                  <div key={i} className="group overflow-hidden rounded-xl border bg-card shadow-sm transition-all hover:shadow-xl">
+                    <div className="relative h-64">
+                      <Image
+                        src={src}
+                        alt={`Birdlife East Africa ${i + 1}`}
+                        fill
+                        className="object-cover transition-transform group-hover:scale-105"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/30 to-transparent" />
+                      <div className="absolute bottom-4 left-4 right-4">
+                        <h3 className="text-xl font-bold text-white">Birdlife East Africa</h3>
+                      </div>
+                    </div>
+                    <div className="p-4">
+                      <p className="text-sm text-muted-foreground">
+                        Native bird species photographed across Kenya&rsquo;s Rift Valley and savanna reserves.
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+
           {/* ========== FAQ SECTION ========== */}
           <section className="mb-40">
             <FaqSection />

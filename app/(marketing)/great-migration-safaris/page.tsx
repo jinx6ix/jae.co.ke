@@ -74,7 +74,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
   path: "/great-migration-safaris",
-  image: "/media/1-day-maasai-mara-1200x630.webp",
+  image: "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
   imageAlt: "Great Migration Wildebeest Crossing Mara River",
   keywords: [
     "great migration safaris 2027",
@@ -166,7 +166,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Great Migration Safaris East Africa 2027",
           description: "Witness the greatest wildlife spectacle on Earth. Masai Mara and Serengeti packages.",
-          image: "/media/1-day-maasai-mara-1200x630.webp",
+          image: "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("migration") || t.title?.toLowerCase().includes("migration") || t.description?.toLowerCase().includes("migration")) : [],
         }}
       />

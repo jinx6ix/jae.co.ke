@@ -264,7 +264,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Flamingo Safari Tours Kenya — Lake Nakuru & Bogoria",
           description: "See millions of flamingos on Kenya's Rift Valley lakes. Lake Nakuru, Lake Bogoria safari tours.",
-          image: "/media/lake-nakuru-flamingos-in-red-sunset-590x390.webp",
+          image: "https://images.jaetravel.co.ke/Flamingo/flamingoes.webp",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("flamingo") || t.title?.toLowerCase().includes("flamingo") || t.description?.toLowerCase().includes("flamingo")) : [],
         }}
       />

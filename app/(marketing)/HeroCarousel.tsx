@@ -22,7 +22,7 @@ type Slide = {
 const slides: Slide[] = [
   {
     id: "masai-mara",
-    image: "/masai-mara-migration.jpg",
+    image: "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
     alt: "Golden sunset over Masai Mara with wildebeest migration in Kenya",
     title: "Witness the Great Migration",
     subtitle: "7 million hooves thunder across the Masai Mara — the world's greatest wildlife spectacle",
@@ -52,7 +52,7 @@ const slides: Slide[] = [
   },
   {
     id: "serengeti",
-    image: "/Serengeti-National-Park-Africa-Kenya-Safaris2.jpg",
+    image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
     alt: "Endless plains of Serengeti with wildebeest migration in Tanzania",
     title: "Serengeti National Park",
     subtitle: "Home to the Big Five and the dramatic river crossings of the Great Migration",

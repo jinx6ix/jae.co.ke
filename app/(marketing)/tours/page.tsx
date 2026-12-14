@@ -19,7 +19,7 @@ import { QAHeading } from "@/components/QAHeading"
 import { FaqBlock } from "@/components/FaqBlock"
 import { Button } from "@/components/ui/button"
 
-const HERO_IMAGE = "/masai-mara-migration.jpg"
+const HERO_IMAGE = "https://images.jaetravel.co.ke/Migration/DSC03720.jpg"
 
 export const metadata: Metadata = buildPageMetadata({
   title: "East Africa Safari Tours & Accessible Trips | JaeTravel",

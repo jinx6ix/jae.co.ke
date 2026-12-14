@@ -200,7 +200,7 @@ function BigFiveCard({
   const featuredBigFiveTours = tours.filter(t => t.tags?.includes('big-five')).slice(0, 3) || [
     { id: 'big-five-mara', title: '7-Day Big Five Masai Mara', price: 2850, duration: '7 days', image: '/Big-5.jpg' },
     { id: 'big-five-amboseli', title: '5-Day Amboseli Elephant Focus', price: 1950, duration: '5 days', image: '/african-lions-uganda-1024x683.webp' },
-    { id: 'big-five-tsavo', title: '6-Day Tsavo Big Five Adventure', price: 2450, duration: '6 days', image: '/Inverdoorn-54.jpg' },
+    { id: 'big-five-tsavo', title: '6-Day Tsavo Big Five Adventure', price: 2450, duration: '6 days', image: 'https://images.jaetravel.co.ke/Lion/DSC00135.jpg' },
   ];
 
   return (
@@ -211,7 +211,7 @@ function BigFiveCard({
         categoryOpts={{
           title: "Big Five Safari Tours Kenya & Tanzania",
           description: "See all Big Five (lion, leopard, elephant, buffalo, rhino) on Kenya and Tanzania safari tours.",
-          image: "/masai-mara-safari.jpg",
+          image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("five") || t.title?.toLowerCase().includes("five") || t.description?.toLowerCase().includes("five")) : [],
         }}
       />
@@ -324,35 +324,35 @@ function BigFiveCard({
               name="Lion"
               description="The apex predator and symbol of strength. Prides dominate the savannah, offering dramatic hunts and family interactions during game drives."
               icon={Binoculars}
-              image="/Inverdoorn-54.jpg"
+              image="https://images.jaetravel.co.ke/Lion/DSC00135.jpg"
               bestParks={["Kenya", "Tanzania", "Uganda"]}
             />
             <BigFiveCard
               name="Leopard"
               description="Master of stealth with stunning rosette patterns. Often spotted in trees or rocky outcrops — a highlight of nocturnal game drives."
               icon={Search}
-              image="/African_leopard_male_(cropped).jpg"
+              image="https://images.jaetravel.co.ke/Leopard/leopard_stare.webp"
               bestParks={["Kenya", "Tanzania", "Rwanda"]}
             />
             <BigFiveCard
               name="Elephant"
               description="Intelligent giants with complex social structures. Witness matriarch-led herds and calves playing — especially rewarding in large groups."
               icon={Globe}
-              image="/African_Bush_Elephant.jpg"
+              image="https://images.jaetravel.co.ke/Lion/DSC00183.jpg"
               bestParks={["Kenya", "Tanzania", "Rwanda"]}
             />
             <BigFiveCard
               name="Rhinoceros"
               description="Ancient survivors facing conservation challenges. See protected black and white rhinos in secure sanctuaries with expert rangers."
               icon={Shield}
-              image="/images (1).jpg"
+              image="https://images.jaetravel.co.ke/Rhino/DSC08131.jpg"
               bestParks={["Kenya", "Rwanda", "Tanzania"]}
             />
             <BigFiveCard
               name="Cape Buffalo"
               description="Known for their strength and herd mentality. Often encountered in massive groups, providing intense close-up safari experiences."
               icon={UsersIcon}
-              image="/images (2).jpg"
+              image="https://images.jaetravel.co.ke/Bufalo/buffalo_sun_set.webp"
               bestParks={["Kenya", "Uganda", "Tanzania"]}
             />
           </div>
@@ -586,7 +586,51 @@ function BigFiveCard({
             </div>
           </section>
 
-           
+          
+
+      {/* ========== BIG FIVE GALLERY ========== */}
+      <section className="py-20 border-b" id="big-five-gallery">
+        <div className="container mx-auto px-4">
+          <h2 className="mb-16 text-center font-serif text-4xl md:text-5xl font-bold">
+            More Big Five Wildlife Photography
+          </h2>
+          <div className="grid gap-6 md:grid-cols-3 lg:grid-cols-4">
+            {[
+              "https://images.jaetravel.co.ke/Rhino/DSC08145.jpg",
+              "https://images.jaetravel.co.ke/Lion/DSC00183.jpg",
+              "https://images.jaetravel.co.ke/Lion/DSC06397.jpg",
+              "https://images.jaetravel.co.ke/Lion/DSC06400.jpg",
+              "https://images.jaetravel.co.ke/Lion/DSC07717-2.jpg",
+              "https://images.jaetravel.co.ke/Leopard/DSC08480-2.webp",
+              "https://images.jaetravel.co.ke/Leopard/DSC08641%20(1).webp",
+              "https://images.jaetravel.co.ke/Zebra/DSC08710-2.jpg",
+              "https://images.jaetravel.co.ke/Jackal/Jackal_stare.webp",
+              "https://images.jaetravel.co.ke/Jackal/Jackal_n_vultures.webp",
+              "https://images.jaetravel.co.ke/Jackal/jackal.webp",
+            ].map((src, i) => (
+              <div key={i} className="group overflow-hidden rounded-xl border bg-card shadow-sm transition-all hover:shadow-xl">
+                <div className="relative h-64">
+                  <Image
+                    src={src}
+                    alt={`Big Five wildlife ${i + 1}`}
+                    fill
+                    className="object-cover transition-transform group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/30 to-transparent" />
+                  <div className="absolute bottom-4 left-4 right-4">
+                    <h3 className="text-xl font-bold text-white">Big Five Wildlife</h3>
+                  </div>
+                </div>
+                <div className="p-4">
+                  <p className="text-sm text-muted-foreground">
+                    Photographed across Kenya&rsquo;s Masai Mara, Amboseli, and Tsavo reserves.
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* ========== ANSWER TARGETING — FEATURED SNIPPETS & PAA ========== */}
       <section id="common-questions" className="py-20 bg-muted/20 rounded-3xl p-12 md:p-16 border-b">
