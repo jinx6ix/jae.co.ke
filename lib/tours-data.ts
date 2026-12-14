@@ -2498,7 +2498,7 @@ export const tours: Tour[] = [
   {
     "id": "50",
     "slug": "carnivore-experience",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/carnivore-restaurant.jpg",
+    "image": "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
     "title": "Carnivore Experience",
     "description": "Indulge in a unique dining adventure at the famous Carnivore Restaurant in Nairobi, featuring exotic game meats and vibrant Kenyan hospitality.",
     shortDescription: "Half-day dining experience",
@@ -2548,7 +2548,7 @@ export const tours: Tour[] = [
   {
     "id": "51",
     "slug": "safari-madoa-doa",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Viaje-a-Kenia-Masai-Mara-32.jpg",
+    "image": "https://images.jaetravel.co.ke/Lion/DSC00183.jpg",
     "title": "Safari Madoa Doa",
     "description": "Embark on an exclusive safari adventure through Kenya's premier wildlife reserves, spotting the Big Five in their natural habitat.",
     shortDescription: "7-day exclusive wildlife safari",
@@ -2599,7 +2599,7 @@ export const tours: Tour[] = [
   {
     "id": "52",
     "slug": "best-of-zanzibar",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (9).jpg",
+    "image": "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
     "title": "Best of Zanzibar",
     "description": "Discover the tropical paradise of Zanzibar with its pristine beaches, historic Stone Town, and vibrant spice tours.",
     shortDescription: "8-day Zanzibar exploration",
@@ -2650,7 +2650,7 @@ export const tours: Tour[] = [
   {
     "id": "53",
     "slug": "classic-sky-safari-2",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (8).jpg",
+    "image": "https://images.jaetravel.co.ke/Lion/DSC06397.jpg",
     "title": "Classic Sky Safari 2",
     "description": "Soar above East Africa's iconic landscapes on a luxury sky safari, visiting Amboseli, Meru, and the Maasai Mara.",
     shortDescription: "10-day luxury air safari",
@@ -2701,7 +2701,7 @@ export const tours: Tour[] = [
   {
     "id": "54",
     "slug": "nairobi-national-park-tour",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/caption.jpg",
+    "image": "https://images.jaetravel.co.ke/Lion/DSC06400.jpg",
     "title": "Nairobi National Park Tour",
     "description": "Explore Nairobi National Park, a unique wildlife haven near the city, home to rhinos, lions, and stunning savanna views.",
     shortDescription: "Half-day wildlife tour",
@@ -2751,7 +2751,7 @@ export const tours: Tour[] = [
   {
     "id": "55",
     "slug": "visit-a-thousand-hills-distilleries",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (7).jpg",
+    "image": "https://images.jaetravel.co.ke/elephant/elephant_portrait.jpeg",
     "title": "Visit a Thousand Hills Distilleries",
     "description": "Experience Rwanda's artisanal spirit scene with a tour of Thousand Hills Distilleries, tasting premium local beverages.",
     shortDescription: "Half-day distillery tour",
@@ -2801,7 +2801,7 @@ export const tours: Tour[] = [
   {
     "id": "56",
     "slug": "this-is-africa-nyamirambo-womens-center",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/nyamirambo-women-s-center.jpg",
+    "image": "https://images.jaetravel.co.ke/Rhino/DSC08131.jpg",
     "title": "This is Africa Nyamirambo Women's Center",
     "description": "Immerse yourself in Rwandan culture with a visit to Nyamirambo Women's Center, exploring local crafts and community initiatives.",
     shortDescription: "Half-day cultural tour",
@@ -2851,7 +2851,7 @@ export const tours: Tour[] = [
   {
     "id": "57",
     "slug": "relaxation-at-the-beach",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (6).jpg",
+    "image": "https://images.jaetravel.co.ke/Zebra/DSC08710-2.jpg",
     "title": "5-Day Diani & Kenya Coast Beach Retreat",
     "description": "Unwind on Kenya's white-sand South Coast in Diani after your safari, with beachfront resorts, Wasini dhow snorkeling, and SGR or flight transfers.",
     shortDescription: "5-day Diani Beach coastal retreat in Kenya",
@@ -2901,7 +2901,7 @@ export const tours: Tour[] = [
   {
     "id": "58",
     "slug": "safari-dwika",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (5).jpg",
+    "image": "https://images.jaetravel.co.ke/Leopard/leopard_stare.webp",
     "title": "Safari Dwika",
     "description": "Join an adventurous safari through Tanzania's iconic parks, witnessing diverse wildlife and stunning landscapes.",
     shortDescription: "7-day Tanzania safari adventure",
@@ -3007,7 +3007,7 @@ export const tours: Tour[] = [
   {
     "id": "60",
     "slug": "rwanda-accessible-gorilla-safari",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (3).jpg",
+    "image": "https://images.jaetravel.co.ke/Rhino/DSC08145.jpg",
     "title": "Rwanda Accessible Gorilla Safari",
     "description": "Experience the magic of mountain gorillas in Volcanoes National Park on a tour designed for accessibility. Shorter treks, vehicle support, and premium accommodations ensure a comfortable yet unforgettable primate encounter.",
     "shortDescription": "4-day accessible gorilla trek in Rwanda",
@@ -3064,7 +3064,7 @@ export const tours: Tour[] = [
   {
     "id": "61",
     "slug": "big-five-masai-mara",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Big-5.jpg",
+    "image": "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
     "title": "7-Day Big Five Masai Mara",
     "description": "Embark on an extraordinary 7-day safari in the world-famous Masai Mara, home to the highest concentration of Big Five game in Kenya. Experience the drama of the African wilderness and witness lions, elephants, leopards, buffalo, and rhinos in their natural habitat.",
     "shortDescription": "7-day Big Five safari in Kenya's Masai Mara",
@@ -3122,7 +3122,7 @@ export const tours: Tour[] = [
   {
     "id": "62",
     "slug": "big-five-amboseli-elephant",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/african-lions-uganda-1024x683.webp",
+    "image": "https://images.jaetravel.co.ke/elephant/elephant_portrait.jpeg",
     "title": "5-Day Amboseli Elephant Focus",
     "description": "Discover the majestic elephants of Amboseli against the breathtaking backdrop of Mount Kilimanjaro. This 5-day specialized safari focuses on Africa's largest elephant herds, offering unparalleled photography opportunities and intimate encounters with these gentle giants.",
     "shortDescription": "5-day elephant-focused safari in Amboseli",
@@ -3180,7 +3180,7 @@ export const tours: Tour[] = [
   {
     "id": "63",
     "slug": "big-five-tsavo-adventure",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Inverdoorn-54.jpg",
+    "image": "https://images.jaetravel.co.ke/Lion/DSC07717-2.jpg",
     "title": "6-Day Tsavo Big Five Adventure",
     "description": "Explore Kenya's largest national park, Tsavo, divided into Tsavo East and Tsavo West. This 6-day adventure takes you through red elephant country, volcanic landscapes, and lush riverine forests in search of the Big Five and Tsavo's famous maneless lions.",
     "shortDescription": "6-day Big Five safari across Tsavo East & West",
@@ -3239,7 +3239,7 @@ export const tours: Tour[] = [
   {
     "id": "64",
     "slug": "uganda-accessible-primate-safari",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (10).jpg",
+    "image": "https://images.jaetravel.co.ke/Rhino/DSC08145.jpg",
     "title": "5-Day Uganda Accessible Primate Safari",
     "description": "Experience Uganda's incredible primates on this wheelchair-accessible safari designed for travelers with reduced mobility. Track chimpanzees in Kibale Forest, search for golden monkeys, and enjoy adapted game drives in Queen Elizabeth National Park. Specially modified vehicles, accessible lodges, and trained guides ensure a comfortable and unforgettable primate adventure.",
     "shortDescription": "Wheelchair-accessible chimpanzee tracking & primate safari",
@@ -3302,7 +3302,7 @@ export const tours: Tour[] = [
 {
   "id": "66",
   "slug": "from-nairobi-maasai-mara-1-day-safari",
-  "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/bbc661354c745efe824cad3249204c2159b382a4700756bedb8b9ac407c5662d.avif",
+  "image": "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
   "title": "1-Day Maasai Mara Day Trip from Nairobi",
   "description": "Explore the Maasai Mara on a 1-day safari from Nairobi with two game drives and a packed lunch inside the reserve. Optional Maasai village visit available.",
   "price": 420,
