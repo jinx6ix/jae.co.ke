@@ -75,7 +75,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
   path: "/amboseli-safaris",
-  image: "/media/Amboseli-National-Park-1200x630.webp",
+  image: "https://images.jaetravel.co.ke/elephant/elephant_portrait.jpeg",
   imageAlt: "Elephants with Mount Kilimanjaro Amboseli Kenya",
   keywords: [
     "amboseli safaris 2027",
@@ -161,7 +161,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Amboseli National Park Safaris Kenya",
           description: "Amboseli safari with Kilimanjaro views. Elephant herds, Big Five, and luxury lodges.",
-          image: "/media/Amboseli-National-Park-1200x630.webp",
+          image: "https://images.jaetravel.co.ke/elephant/elephant_portrait.jpeg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("amboseli") || t.title?.toLowerCase().includes("amboseli") || t.description?.toLowerCase().includes("amboseli")) : [],
         }}
       />

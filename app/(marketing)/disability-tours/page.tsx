@@ -289,7 +289,7 @@ const schema = {
         {
           "@type": "ImageObject",
           "contentUrl":
-            "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images/accessible-safari-wheelchair.jpg",
+            "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/imageshttps://images.jaetravel.co.ke/Lion/DSC00135.jpg",
           "name": "Hydraulic Lift Wheelchair Accessible Safari Vehicle Kenya",
           "description":
             "Custom 4x4 with 400kg hydraulic lift for wheelchair accessible safari Kenya 2027",
@@ -833,7 +833,7 @@ export default async function DisabilityToursPage() {
         categoryOpts={{
           title: "Disability-Friendly Safari Tours East Africa",
           description: "Inclusive safari experiences for travelers with disabilities. Adapted vehicles, accessible lodges.",
-          image: "/wheelchair-accessible-tanzania-safari.webp",
+          image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("accessible") || t.title?.toLowerCase().includes("accessible") || t.description?.toLowerCase().includes("accessible")) : [],
         }}
       />
@@ -856,7 +856,7 @@ export default async function DisabilityToursPage() {
       <section className="relative flex min-h-[80vh] items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/accessible-safari-wheelchair.jpg"
+            src="https://images.jaetravel.co.ke/Lion/DSC00135.jpg"
             alt="Wheelchair user on hydraulic lift wheelchair accessible safari vehicle Kenya 2027 – Masai Mara game drive with JaeTravel"
             fill
             className="object-cover brightness-50"
@@ -943,7 +943,7 @@ export default async function DisabilityToursPage() {
             </div>
             <div className="relative h-96 overflow-hidden rounded-xl shadow-xl">
               <Image
-                src="/1d4b068a-3c99-4055-8496-78e638eb1011.jpg"
+                src="https://images.jaetravel.co.ke/landcruisers/Land_cruiser.jpeg"
                 alt="Group enjoying wheelchair accessible safari game drive in Kenya with adapted vehicle"
                 fill
                 className="object-cover"
@@ -1423,7 +1423,7 @@ export default async function DisabilityToursPage() {
                 disability: "T6 Paraplegic – Full-time Wheelchair User",
                 text: "The hydraulic lift vehicle was a game-changer. I saw cheetahs hunting at eye level from my wheelchair.",
                 rating: 5,
-                image: "/testimonial-david.jpg",
+                image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/beautiful_horizon.jpeg",
               },
               {
                 name: "Maria Rodriguez",
@@ -1431,7 +1431,7 @@ export default async function DisabilityToursPage() {
                 disability: "Limited Mobility – Uses Walker and Wheelchair",
                 text: "Accessible lodge in Serengeti had ramps to veranda and roll-in showers. Watched elephants at sunset every night.",
                 rating: 5,
-                image: "/testimonial-maria.jpg",
+                image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/beautiful_horizon.jpeg",
               },
               {
                 name: "James Wilson",
@@ -1439,7 +1439,7 @@ export default async function DisabilityToursPage() {
                 disability: "Wheelchair User – Gorilla Trekking Experience",
                 text: "I cried when I saw the silverback gorilla from my adapted sedan chair. Truly life-changing.",
                 rating: 5,
-                image: "/testimonial-james.jpg",
+                image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/beautiful_horizon.jpeg",
               },
             ].map((t, i) => (
               <Card key={i} className="border-2">

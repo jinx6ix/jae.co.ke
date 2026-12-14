@@ -148,7 +148,7 @@ const jsonLd = {
         categoryOpts={{
           title: "East Africa Beach Holidays — Zanzibar & Diani",
           description: "Combine safari and beach on Kenya and Tanzania's Indian Ocean coast. Zanzibar, Diani Beach packages.",
-          image: "/media/Mombasa-beach-2-1960x800-1200x630.webp",
+          image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("beach") || t.title?.toLowerCase().includes("beach") || t.description?.toLowerCase().includes("beach")) : [],
         }}
       />

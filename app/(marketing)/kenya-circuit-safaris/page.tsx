@@ -139,7 +139,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Kenya Circuit Safari Packages 2027",
           description: "Complete Kenya circuit safaris covering Masai Mara, Amboseli, Tsavo, Nakuru and more.",
-          image: "/kenya-safari-landscape.jpg",
+          image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("kenya") || t.title?.toLowerCase().includes("kenya") || t.description?.toLowerCase().includes("kenya")) : [],
         }}
       />

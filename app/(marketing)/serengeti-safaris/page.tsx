@@ -67,7 +67,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
   path: "/serengeti-safaris",
-  image: "/og/serengeti-safaris-2027.jpg",
+  image: "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
   imageAlt: "Serengeti Great Migration Safari",
   keywords: [
     "serengeti safaris 2027",
@@ -231,7 +231,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Serengeti Safari Tours Tanzania 2027",
           description: "Complete Serengeti safari packages. Great Migration, Big Five, and luxury tented camps.",
-          image: "/tanzania-serengeti.jpg",
+          image: "https://images.jaetravel.co.ke/Migration/wildbeest_migration.jpeg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("serengeti") || t.title?.toLowerCase().includes("serengeti") || t.description?.toLowerCase().includes("serengeti")) : [],
         }}
       />

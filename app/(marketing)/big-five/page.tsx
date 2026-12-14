@@ -86,7 +86,7 @@ const bigFiveSchema = {
       "@id": "https://www.jaetravel.co.ke/big-five/#masai-mara-trip",
       "name": "7-Day Big Five Masai Mara Safari – Wheelchair Accessible",
       "description": "Ultimate Big Five experience in Masai Mara with daily game drives, adapted safari vehicles, and luxury accessible lodges.",
-      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Big-5.jpg",
+      "image": "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
       "offers": {
         "@type": "Offer",
         "url": "https://www.jaetravel.co.ke/tours/masai-mara-safari-adventure",
@@ -198,8 +198,8 @@ function BigFiveCard({
     export default function BigFivePage() {
   // Mock featured Big Five tours - filter from tours data or hardcode
   const featuredBigFiveTours = tours.filter(t => t.tags?.includes('big-five')).slice(0, 3) || [
-    { id: 'big-five-mara', title: '7-Day Big Five Masai Mara', price: 2850, duration: '7 days', image: '/Big-5.jpg' },
-    { id: 'big-five-amboseli', title: '5-Day Amboseli Elephant Focus', price: 1950, duration: '5 days', image: '/african-lions-uganda-1024x683.webp' },
+    { id: 'big-five-mara', title: '7-Day Big Five Masai Mara', price: 2850, duration: '7 days', image: 'https://images.jaetravel.co.ke/Lion/DSC00135.jpg' },
+    { id: 'big-five-amboseli', title: '5-Day Amboseli Elephant Focus', price: 1950, duration: '5 days', image: 'https://images.jaetravel.co.ke/Lion/DSC00183.jpg' },
     { id: 'big-five-tsavo', title: '6-Day Tsavo Big Five Adventure', price: 2450, duration: '6 days', image: 'https://images.jaetravel.co.ke/Lion/DSC00135.jpg' },
   ];
 
@@ -493,7 +493,7 @@ function BigFiveCard({
           <div className="rounded-3xl bg-primary p-10 md:p-16 text-primary-foreground overflow-hidden relative">
             <div className="absolute right-0 top-0 h-full w-1/3 opacity-20 md:w-1/2">
               <Image
-                src="/accessible-game-drive.jpg"
+                src="https://images.jaetravel.co.ke/Lion/DSC00135.jpg"
                 alt="Wheelchair user spotting Big Five on accessible safari vehicle in Kenya"
                 fill
                 className="object-cover"

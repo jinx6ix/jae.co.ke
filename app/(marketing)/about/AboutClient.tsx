@@ -104,7 +104,7 @@ export default function AboutClient({ faqs, teamMembers, values }: AboutClientPr
       <section className="relative flex min-h-[70vh] items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/african-safari-team-with-tourists.jpg"
+            src="https://images.jaetravel.co.ke/Lion/DSC00135.jpg"
             alt="JaeTravel team guiding accessible safari group in Masai Mara, Kenya"
             fill
             className="object-cover brightness-50"
@@ -230,7 +230,7 @@ export default function AboutClient({ faqs, teamMembers, values }: AboutClientPr
             </div>
             <div className="relative h-96 lg:h-full rounded-2xl overflow-hidden shadow-xl">
               <Image
-                src="/safari-guides-with-tourists-in-africa.jpg"
+                src="https://images.jaetravel.co.ke/landcruisers/Land_cruiser.jpeg"
                 alt="JaeTravel guide helping wheelchair guest during accessible safari in Kenya"
                 fill
                 className="object-cover"
@@ -341,10 +341,10 @@ export default function AboutClient({ faqs, teamMembers, values }: AboutClientPr
         <div className="container mx-auto px-4 text-center">
           <h2 className="mb-12 font-serif text-4xl font-bold text-balance">Awards & Recognition</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-center">
-            <Image src="/awards/kenya-tourism-award.png" alt="Kenya Tourism Award 2023" width={120} height={120} />
-            <Image src="/awards/world-travel-awards.png" alt="World Travel Awards 2024" width={120} height={120} />
-            <Image src="/awards/tripadvisor-choice.png" alt="TripAdvisor Travelers Choice" width={120} height={120} />
-            <Image src="/awards/carbon-neutral.png" alt="Carbon Neutral Operator" width={120} height={120} />
+            <Image src="https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/beautiful_horizon.jpeg" alt="Kenya Tourism Award 2023" width={120} height={120} />
+            <Image src="https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg" alt="World Travel Awards 2024" width={120} height={120} />
+            <Image src="https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg" alt="TripAdvisor Travelers Choice" width={120} height={120} />
+            <Image src="https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/beautiful_horizon.jpeg" alt="Carbon Neutral Operator" width={120} height={120} />
           </div>
         </div>
       </section>

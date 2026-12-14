@@ -44,7 +44,7 @@ export const tours: Tour[] = [
   {
     id: "kenya-masai-mara",
     slug: "masai-mara-luxury-safari",
-    image: "/masai-mara-migration.jpg",
+    image: "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
     title: "5-Day Masai Mara Luxury Fly-In Safari",
     description: "Fly directly from Nairobi to private Masai Mara conservancies for five days of luxury tented suites, off-road big cat tracking, and sundowners.",
     shortDescription: "5-day fly-in luxury conservancy safari in Masai Mara",
@@ -94,7 +94,7 @@ export const tours: Tour[] = [
   {
     id: "kenya-amboseli",
     slug: "amboseli-safari",
-    image: "/Amboseli-National-Park-Elephantsssss.jpg",
+    image: "https://images.jaetravel.co.ke/elephant/elephant_portrait.jpeg",
     title: "4-Day Amboseli Luxury Lodge Safari",
     description: "Stay inside Amboseli National Park at luxury lodges with direct views of Mount Kilimanjaro, private 4x4 game drives, and Sinet Delta picnics.",
     shortDescription: "4-day luxury Kilimanjaro-view lodge safari in Amboseli",
@@ -140,7 +140,7 @@ export const tours: Tour[] = [
   {
     id: "tanzania-serengeti",
     slug: "serengeti-migration-tour",
-    image: "/Serengeti-National-Park-Africa-Kenya-Safaris2.jpg",
+    image: "https://images.jaetravel.co.ke/Migration/wildbeest_migration.jpeg",
     title: "7-Day Serengeti Great Migration Fly-In Safari",
     description: "Follow the Great Migration herds across Ndutu or Kogatende by light aircraft with luxury seasonal camps and front-row Mara River crossing drives.",
     shortDescription: "7-day seasonal fly-in migration safari in Serengeti",
@@ -188,7 +188,7 @@ export const tours: Tour[] = [
   {
     id: "tanzania-ngorongoro",
     slug: "ngorongoro-crater-safari",
-    image: "/Ngorongoro-Crater.jpg",
+    image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
     title: "3-Day Ngorongoro Crater Rim Luxury Safari",
     description: "Stay perched on the Ngorongoro Crater rim for early-morning descent onto the caldera floor, spotting black rhino, lions, and flamingos.",
     shortDescription: "3-day crater rim luxury lodge safari in Ngorongoro",
@@ -234,7 +234,7 @@ export const tours: Tour[] = [
   {
     id: "uganda-bwindi",
     slug: "bwindi-gorilla-trek",
-    image: "/bwindi-forest-uganda-gorilla-safaris.jpg",
+    image: "https://images.jaetravel.co.ke/rwanda/gorilla%20trekking/Gorilla-Trekking-Rwanda-Gorilla-Troop-750x450.jpg",
     title: "3-Day Bwindi Fly-In Gorilla Safari",
     description: "Fly into Bwindi Impenetrable Forest for a 3-day mountain gorilla trek with permits, forest lodge stays, and local tracker support.",
     shortDescription: "3-day fly-in mountain gorilla trek in Bwindi",
@@ -280,7 +280,7 @@ export const tours: Tour[] = [
   {
     id: "rwanda-volcanoes",
     slug: "volcanoes-national-park-safari",
-    image: "/Volcanoes-National-Park-Rwanda-Natural-World-Kenya-Safaris.jpg",
+    image: "https://images.jaetravel.co.ke/rwanda/gorilla%20trekking/gorilla-trekking-in-rwanda-DSC04170-scaled.jpg",
     title: "3-Day Luxury Volcanoes Gorilla Safari",
     description: "Private boutique lodge stay near Kinigi with guaranteed Rwanda gorilla permit, Ellen DeGeneres Campus visit, and executive Kigali transfers.",
     shortDescription: "3-day luxury boutique gorilla safari in Volcanoes NP",
@@ -328,7 +328,7 @@ export const tours: Tour[] = [
   {
     id: "1",
     slug: "masai-mara-safari-adventure",
-    image: "/magestic-maasai-serengeti.jpg",
+    image: "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
     title: "5-Day Classic Masai Mara Overland Safari",
     description: "Drive through the Great Rift Valley for five days of Big Five game drives inside Masai Mara National Reserve with mid-range tented camps.",
     shortDescription: "5-day classic overland road safari in Masai Mara",
@@ -374,7 +374,7 @@ export const tours: Tour[] = [
   {
     id: "2",
     slug: "amboseli-elephant-safari",
-    image: "/amboseli-elephants-00007.jpg",
+    image: "https://images.jaetravel.co.ke/elephant/elephant_portrait.jpeg",
     title: "4-Day Amboseli Elephant Road Safari",
     description: "Affordable 4-day road trip from Nairobi to Amboseli National Park focusing on elephant herds, marsh birdlife, and Mount Kilimanjaro views.",
     shortDescription: "4-day classic road safari in Amboseli",
@@ -420,7 +420,7 @@ export const tours: Tour[] = [
   {
     id: "3",
     slug: "samburu-game-reserve",
-    image: "/Samburu_National_Reserve,_Kenya-26December2012.jpg",
+    image: "https://images.jaetravel.co.ke/Zebra/DSC08710-2.jpg",
     title: "Samburu Game Reserve",
     description: "Discover unique wildlife in the northern frontier.",
     shortDescription: "3-day northern Kenya safari",
@@ -514,7 +514,7 @@ export const tours: Tour[] = [
   {
     id: "5",
     slug: "tsavo-east-west-adventure",
-    image: "/tsavo-west-national-park-chyulu-gate.jpg.webp",
+    image: "https://images.jaetravel.co.ke/Lion/DSC07717-2.jpg",
     title: "Tsavo East & West Safari",
     description: "Explore Kenya's largest national park.",
     shortDescription: "6-day Tsavo wilderness adventure",
@@ -560,7 +560,7 @@ export const tours: Tour[] = [
   {
     id: "6",
     slug: "mombasa-coastal-safari",
-    image: "/Mombasa-beach-2-1960x800.webp",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg",
     title: "Mombasa Beach & Safari",
     description: "Combine safari adventures with beach relaxation.",
     shortDescription: "7-day safari and beach combo",
@@ -606,7 +606,7 @@ export const tours: Tour[] = [
   {
     id: "7",
     slug: "mount-kenya-climbing-expedition",
-    image: "/mt-kenya.jpg",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/beautiful_horizon.jpeg",
     title: "Mount Kenya Climbing",
     description: "Challenge yourself with Africa's second highest peak.",
     shortDescription: "5-day mountain climbing expedition",
@@ -652,7 +652,7 @@ export const tours: Tour[] = [
   {
     id: "8",
     slug: "laikipia-conservancy",
-    image: "/laikipia-kenya-photography-safari.jpg",
+    image: "https://images.jaetravel.co.ke/Rhino/DSC08131.jpg",
     title: "Laikipia Conservancy",
     description: "Experience conservation in action.",
     shortDescription: "4-day conservation safari",
@@ -698,7 +698,7 @@ export const tours: Tour[] = [
   {
     id: "9",
     slug: "hell-gate-lake-naivasha-adventure",
-    image: "/Hells-Gate-National-Park.jpg",
+    image: "https://images.jaetravel.co.ke/Birds/DSC00361.avif",
     title: "Hell's Gate Adventure",
     description: "Bike and hike through dramatic landscapes.",
     shortDescription: "2-day biking and hiking adventure",
@@ -744,7 +744,7 @@ export const tours: Tour[] = [
   {
     id: "10",
     slug: "maasai-cultural-experience",
-    image: "/magestic-maasai-serengeti.jpg",
+    image: "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
     title: "Maasai Cultural Experience",
     description: "Immerse yourself in Maasai culture.",
     shortDescription: "3-day cultural immersion",
@@ -790,7 +790,7 @@ export const tours: Tour[] = [
   {
     id: "11",
     slug: "aberdare-national-park-safari",
-    image: "/Aberdare.jpg",
+    image: "https://images.jaetravel.co.ke/elephant/elephant_over_horizon.jpeg",
     title: "Aberdare National Park",
     description: "Mountain forest safari experience.",
     shortDescription: "3-day mountain forest safari",
@@ -836,7 +836,7 @@ export const tours: Tour[] = [
   {
     id: "12",
     slug: "diani-beach-safari-combo",
-    image: "/Kenia-Mombasa-Diani-Beach-Leopard-Beach-Resort-strand-long-beach-LBR_1.jpg",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/beautiful_horizon.jpeg",
     title: "Diani Beach Safari Combo",
     description: "Ultimate Kenya safari and beach experience.",
     shortDescription: "8-day luxury safari and beach",
@@ -882,7 +882,7 @@ export const tours: Tour[] = [
   {
     id: "13",
     slug: "serengeti-wildlife-safari",
-    image: "/serengeti-day-trip.jpeg",
+    image: "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
     title: "7-Day Classic Serengeti Overland Safari",
     description: "Overland 4x4 route from Arusha across Central Seronera and Southern Serengeti, staying in comfortable mid-range camps with full-board meals.",
     shortDescription: "7-day classic overland safari across Serengeti",
@@ -928,7 +928,7 @@ export const tours: Tour[] = [
   {
     id: "14",
     slug: "ngorongoro-crater-tour",
-    image: "/Ngorongoro-Crater.jpg",
+    image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
     title: "3-Day Ngorongoro Crater Explorer",
     description: "Value 3-day road tour from Arusha with Karatu lodge accommodation and a full-day game drive across the Ngorongoro Crater floor.",
     shortDescription: "3-day value crater floor game drive from Arusha",
@@ -974,7 +974,7 @@ export const tours: Tour[] = [
   {
     id: "15",
     slug: "kilimanjaro-climbing-expedition",
-    image: "/kilimanjaro-moutain-climbing.jpg",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/beautiful_horizon.jpeg",
     title: "Kilimanjaro Climbing",
     description: "Conquer Africa's highest peak.",
     shortDescription: "9-day summit expedition",
@@ -1020,7 +1020,7 @@ export const tours: Tour[] = [
   {
     id: "16",
     slug: "tarangire-national-park-safari",
-    image: "/boabab-tarangire-national-park.jpg",
+    image: "https://images.jaetravel.co.ke/elephant/elephant_portrait.jpeg",
     title: "Tarangire Elephant Safari",
     description: "See large herds of elephants.",
     shortDescription: "4-day elephant-focused safari",
@@ -1066,7 +1066,7 @@ export const tours: Tour[] = [
   {
     id: "17",
     slug: "lake-manyara-national-park-safari",
-    image: "/Lake Manyara banner.jpg",
+    image: "https://images.jaetravel.co.ke/Birds/DSC00361.avif",
     title: "Lake Manyara Tree Climbing Lions",
     description: "Witness unique tree-climbing lions.",
     shortDescription: "2-day lake and forest safari",
@@ -1112,7 +1112,7 @@ export const tours: Tour[] = [
   {
     id: "18",
     slug: "zanzibar-beach-holiday",
-    image: "/zanzibar-stone-town-view-min-800x600.jpg",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg",
     title: "Zanzibar Spice Island",
     description: "Explore the spice island paradise.",
     shortDescription: "5-day beach and culture holiday",
@@ -1158,7 +1158,7 @@ export const tours: Tour[] = [
   {
     id: "19",
     slug: "ruaha-national-park-safari",
-    image: "/ruaha-national-park-featured.jpg",
+    image: "https://images.jaetravel.co.ke/Lion/DSC00183.jpg",
     title: "Ruaha National Park",
     description: "Tanzania's largest national park.",
     shortDescription: "6-day remote wilderness safari",
@@ -1204,7 +1204,7 @@ export const tours: Tour[] = [
   {
     id: "20",
     slug: "selous-game-reserve-safari",
-    image: "/SELOUS-GAME-RESERVE.jpg",
+    image: "https://images.jaetravel.co.ke/Lion/DSC00183.jpg",
     title: "Selous Game Reserve",
     description: "Africa's largest game reserve.",
     shortDescription: "5-day boat and walking safari",
@@ -1250,7 +1250,7 @@ export const tours: Tour[] = [
   {
     id: "21",
     slug: "mikumi-national-park",
-    image: "/Mikumi2017.jpg",
+    image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
     title: "Mikumi National Park",
     description: "Accessible wildlife viewing.",
     shortDescription: "3-day easy-access safari",
@@ -1296,7 +1296,7 @@ export const tours: Tour[] = [
   {
     id: "22",
     slug: "arusha-cultural-tour",
-    image: "/Cultural-Heritage-Centre-Arusha-Tanzania.jpg",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg",
     title: "Arusha Cultural Tour",
     description: "Experience local Tanzanian culture.",
     shortDescription: "2-day cultural immersion",
@@ -1342,7 +1342,7 @@ export const tours: Tour[] = [
   {
     id: "23",
     slug: "katavi-national-park-safari",
-    image: "/Katavi-National-Park-600x400.png",
+    image: "https://images.jaetravel.co.ke/Bufalo/buffalo.jpeg",
     title: "Katavi National Park",
     description: "Remote wilderness experience.",
     shortDescription: "4-day remote park safari",
@@ -1388,7 +1388,7 @@ export const tours: Tour[] = [
   {
     id: "24",
     slug: "mahale-mountains-national-park-chimpanzee-trekking",
-    image: "/Chimp-Group-Mahale-Mountain-JEP_8612.jpg",
+    image: "https://images.jaetravel.co.ke/monkeys/monkey_and_baby.jpeg",
     title: "Mahale Chimpanzee Trek",
     description: "Trek with wild chimpanzees.",
     shortDescription: "6-day chimpanzee trekking",
@@ -1434,7 +1434,7 @@ export const tours: Tour[] = [
   {
     id: "25",
     slug: "pemba-island-diving",
-    image: "/Pemba-Island-15.jpg",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/beautiful_horizon.jpeg",
     title: "Pemba Island Diving",
     description: "World-class diving experience.",
     shortDescription: "4-day diving expedition",
@@ -1480,7 +1480,7 @@ export const tours: Tour[] = [
   {
     id: "26",
     slug: "stone-town-heritage-tour",
-    image: "/31719088_tourists-on-a-typical-narrow-street-in-stone-town-zanzibar-e1713023620250.jpg",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg",
     title: "Stone Town Heritage Tour",
     description: "Explore UNESCO World Heritage site.",
     shortDescription: "2-day heritage exploration",
@@ -1526,7 +1526,7 @@ export const tours: Tour[] = [
   {
     id: "27",
     slug: "northern-circuit-safari",
-    image: "/Game-Drive-north-of-Serengeti-National-Park.jpg",
+    image: "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
     title: "Northern Circuit Safari",
     description: "Complete northern Tanzania experience.",
     shortDescription: "10-day comprehensive safari",
@@ -1572,7 +1572,7 @@ export const tours: Tour[] = [
   {
     id: "28",
     slug: "gorilla-trekking-experience",
-    image: "/gorilla-trekking-experience-13.jpg",
+    image: "https://images.jaetravel.co.ke/rwanda/gorilla%20trekking/Gorilla-Trekking-Rwanda-Gorilla-Troop-750x450.jpg",
     title: "3-Day Classic Rwanda Gorilla Trek",
     description: "Mid-range 3-day Rwanda gorilla expedition from Kigali featuring comfortable guesthouse stays, guaranteed permit, and Iby'iwacu village visit.",
     shortDescription: "3-day mid-range Rwanda gorilla trekking trip",
@@ -1618,7 +1618,7 @@ export const tours: Tour[] = [
   {
     id: "29",
     slug: "nyungwe-forest-canopy-walk",
-    image: "/nyungwe-forests.jpg",
+    image: "https://images.jaetravel.co.ke/monkeys/monkey_and_baby.jpeg",
     title: "Nyungwe Forest Canopy Walk",
     description: "Walk among the treetops.",
     shortDescription: "2-day forest adventure",
@@ -1664,7 +1664,7 @@ export const tours: Tour[] = [
   {
     id: "30",
     slug: "lake-kivu-relaxation",
-    image: "/Lake-Kivu-Islands.jpg",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg",
     title: "Lake Kivu Relaxation",
     description: "Relax by Africa's great lake.",
     shortDescription: "3-day lake retreat",
@@ -1710,7 +1710,7 @@ export const tours: Tour[] = [
   {
     id: "31",
     slug: "akagera-national-park-safari",
-    image: "/Akagera-national-park-1-750x450.jpg",
+    image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
     title: "Akagera National Park",
     description: "Rwanda's only savanna park.",
     shortDescription: "2-day savanna safari",
@@ -1756,7 +1756,7 @@ export const tours: Tour[] = [
   {
     id: "32",
     slug: "kigali-city-tour",
-    image: "/kigali-photo-600x300.jpg",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg",
     title: "Kigali City Tour",
     description: "Explore the clean city of Kigali.",
     shortDescription: "1-day city exploration",
@@ -1802,7 +1802,7 @@ export const tours: Tour[] = [
   {
     id: "33",
     slug: "golden-monkey-tracking",
-    image: "/golden-monkey-trekking.jpg",
+    image: "https://images.jaetravel.co.ke/monkeys/monkey_and_baby.jpeg",
     title: "Golden Monkey Tracking",
     description: "Track rare golden monkeys.",
     shortDescription: "2-day primate tracking",
@@ -1848,7 +1848,7 @@ export const tours: Tour[] = [
   {
     id: "34",
     slug: "bwindi-gorilla-trekking",
-    image: "/Magical-encounters-with-the-mountain-gorillas-of-Bwindi.jpg",
+    image: "https://images.jaetravel.co.ke/rwanda/gorilla%20trekking/Gorilla-Trekking-Rwanda-Gorilla-Troop-750x450.jpg",
     title: "4-Day Classic Bwindi Gorilla Trek",
     description: "Road transfer from Kigali or Entebbe for a 4-day Bwindi mountain gorilla trek with park permits and full-board eco-lodges.",
     shortDescription: "4-day overland Bwindi gorilla trekking tour",
@@ -1894,7 +1894,7 @@ export const tours: Tour[] = [
   {
     id: "35",
     slug: "queen-elizabeth-national-park-safari",
-    image: "/Queen-Elizabeth-National-Park.jpg",
+    image: "https://images.jaetravel.co.ke/Zebra/DSC08710-2.jpg",
     title: "Queen Elizabeth Safari",
     description: "Diverse wildlife in scenic landscapes at Queen Elizabeth National Park.",
     shortDescription: "5-day diverse wildlife safari",
@@ -1940,7 +1940,7 @@ export const tours: Tour[] = [
   {
     id: "36",
     slug: "murchison-falls-national-park-safari",
-    image: "/murchison-falls.webp",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg",
     title: "Murchison Falls Adventure",
     description: "Witness the powerful Murchison Falls.",
     shortDescription: "4-day falls and wildlife safari",
@@ -1986,7 +1986,7 @@ export const tours: Tour[] = [
   {
     id: "37",
     slug: "kibale-national-park-chimpanzee-trekking",
-    image: "/kibale-national-park-chimpanzees-uganda-590x390.jpg",
+    image: "https://images.jaetravel.co.ke/monkeys/monkey_and_baby.jpeg",
     title: "Kibale Chimpanzee Tracking",
     description: "Track our closest relatives.",
     shortDescription: "3-day chimpanzee tracking",
@@ -2032,7 +2032,7 @@ export const tours: Tour[] = [
   {
     id: "38",
     slug: "lake-mburo-national-park-safari",
-    image: "/lake-mburo-national-park.jpg",
+    image: "https://images.jaetravel.co.ke/Zebra/DSC08710-2.jpg",
     title: "Lake Mburo National Park",
     description: "Compact park with diverse wildlife.",
     shortDescription: "2-day compact safari",
@@ -2078,7 +2078,7 @@ export const tours: Tour[] = [
   {
     id: "39",
     slug: "rwenzori-mountains-hiking",
-    image: "/Rwenzori-Mountains-03_1600p.jpg",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/beautiful_horizon.jpeg",
     title: "Rwenzori Mountains Hiking",
     description: "Hike the Mountains of the Moon.",
     shortDescription: "7-day mountain trekking",
@@ -2124,7 +2124,7 @@ export const tours: Tour[] = [
   {
     id: "40",
     slug: "jinja-adventure-tour",
-    image: "/6-days-gorilla-tracking-and-rafting-jinja.jpg",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg",
     title: "Jinja White Water Rafting",
     description: "Adventure at the source of the Nile.",
     shortDescription: "2-day adventure activities",
@@ -2170,7 +2170,7 @@ export const tours: Tour[] = [
   {
     id: "41",
     slug: "lake-bunyonyi-relaxation-tour",
-    image: "/lake_bunyonyi__uganda-the-pearl-of-africa.webp",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg",
     title: "Lake Bunyonyi Relaxation",
     description: "Relax by Uganda's deepest lake.",
     shortDescription: "3-day lake retreat",
@@ -2216,7 +2216,7 @@ export const tours: Tour[] = [
   {
     id: "42",
     slug: "ssese-islands-beach-holiday",
-    image: "/Travel-to-Ssese-islands.jpg",
+    image: "https://images.jaetravel.co.ke/beautifu%20sunrise%20and%20sunset%20scene/sunset.jpeg",
     title: "Ssese Islands Beach Holiday",
     description: "Beach paradise on Lake Victoria.",
     shortDescription: "4-day island beach holiday",
@@ -2309,7 +2309,7 @@ export const tours: Tour[] = [
   {
     id: "44",
     slug: "kenya-disability-safari",
-    image: "/wheelchair-accessible-tanzania-safari.webp",
+    image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
     title: "Accessible Kenya Safari Experience",
     description: "A fully accessible safari experience designed for travelers with mobility challenges, featuring wheelchair-accessible vehicles, accommodations, and tailored wildlife viewing.",
     shortDescription: "7-day accessible safari",
@@ -2355,7 +2355,7 @@ export const tours: Tour[] = [
   {
     id: "45",
     slug: "accessible-masai-mara-safari",
-    image: "/Tineke-in-Kenya.png",
+    image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
     title: "4-Day Accessible Masai Mara Experience",
     description: "A focused accessible safari in the Masai Mara with wheelchair-adapted vehicles, accessible tented camps, and front-row seats to the Great Migration.",
     shortDescription: "4-day accessible Masai Mara",
@@ -2401,7 +2401,7 @@ export const tours: Tour[] = [
   {
     id: "46",
     slug: "tanzania-accessible-safari",
-    image: "/WhatsApp-Image-2025-01-15-at-12.06.45-PM.webp",
+    image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
     title: "Tanzania Accessible Safari Adventure",
     description: "An inclusive journey through Tanzania's Serengeti and Ngorongoro Crater with adapted safari vehicles, accessible lodges, and unforgettable wildlife encounters.",
     shortDescription: "8-day accessible Tanzania safari",
@@ -2447,7 +2447,7 @@ export const tours: Tour[] = [
   {
     id: "49",
     slug: "east-africa-grand-accessible-safari",
-    image: "/ngorongoro-header-3.jpg",
+    image: "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
     title: "East Africa Grand Accessible Safari",
     description: "The ultimate East African accessible safari across Kenya and Tanzania, combining Maasai Mara, Serengeti, and Ngorongoro with premium accessible accommodations.",
     shortDescription: "12-day multi-country accessible safari",

@@ -32,7 +32,7 @@ const slides: Slide[] = [
   },
   {
     id: "gorilla-trekking",
-    image: "/golden-monkey-trekking.jpg",
+    image: "https://images.jaetravel.co.ke/monkeys/monkey_and_baby.jpeg",
     alt: "Mountain gorilla family in Volcanoes National Park, Rwanda",
     title: "Gorilla Trekking in Rwanda",
     subtitle: "Face-to-face with endangered mountain gorillas in the misty Volcanoes National Park",
@@ -42,7 +42,7 @@ const slides: Slide[] = [
   },
   {
     id: "accessible-safari",
-    image: "/accessible-safari-wheelchair.jpg",
+    image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
     alt: "Wheelchair user enjoying game drive in accessible 4x4 safari vehicle in Kenya",
     title: "Accessible Safaris for All",
     subtitle: "Wheelchair-friendly vehicles, lodges, and expert guides — adventure without barriers",

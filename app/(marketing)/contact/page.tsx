@@ -9,7 +9,7 @@ export const metadata: Metadata = buildPageMetadata({
   description:
     "Contact East Africa's leading wheelchair-accessible safari operator. Book Kenya, Tanzania, Rwanda & Uganda safaris via WhatsApp, email or phone.",
   path: "/contact",
-  image: "/contact-hero.jpg",
+  image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
   imageAlt: "Jae Travel Expeditions - Contact Us for Accessible Safaris",
   keywords: [
     "contact Jae Travel",

@@ -136,7 +136,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Tanzania Circuit Safari Tours 2027",
           description: "Tanzania northern circuit safaris: Serengeti, Ngorongoro, Tarangire, and Kilimanjaro.",
-          image: "/tanzania-serengeti.jpg",
+          image: "https://images.jaetravel.co.ke/Migration/wildbeest_migration.jpeg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("tanzania") || t.title?.toLowerCase().includes("tanzania") || t.description?.toLowerCase().includes("tanzania")) : [],
         }}
       />

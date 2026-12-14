@@ -317,7 +317,7 @@ const services = [
     title: "Airport Transfers",
     description: "Reliable pickup and dropoff services from all major airports in Kenya, Tanzania, Rwanda and Uganda",
     features: ["Flight monitoring", "Meet & greet", "Luggage assistance", "24/7 service"],
-    image: "/1WhatsApp Image 2025-11-18 at 4.42.53 PM.jpeg",
+    image: "https://images.jaetravel.co.ke/landcruisers/Land_cruiser.jpeg",
     price: "From $35/trip",
     vehicles: ["Sedans", "Vans", "Minibuses", "Luxury Cars"]
   },
@@ -327,7 +327,7 @@ const services = [
     title: "Safari Tour Transport",
     description: "Specialized vehicles for national parks and game reserves across East Africa",
     features: ["Pop-up roof vehicles", "Experienced guides", "Cooler boxes", "All-terrain capability"],
-    image: "/14.jpeg",
+    image: "https://images.jaetravel.co.ke/landcruisers/land_cruiser_2.jpeg",
     price: "From $120/day",
     vehicles: ["4x4 Land Cruisers", "Safari Vans", "Custom Safari Vehicles"]
   },
@@ -337,7 +337,7 @@ const services = [
     title: "Group Transportation",
     description: "Comfortable transport for large groups and tour packages throughout East Africa",
     features: ["Spacious seating", "Luggage capacity", "AC throughout", "Entertainment systems"],
-    image: "/waaa.jpg",
+    image: "https://images.jaetravel.co.ke/landcruisers/landcruiser3_side.jpeg",
     price: "From $150/day",
     vehicles: ["Minibuses", "Coaches", "Custom Buses"]
   },
@@ -347,7 +347,7 @@ const services = [
     title: "City Tour Transport",
     description: "Explore urban attractions with knowledgeable local drivers across East African cities",
     features: ["Local guides", "Flexible itineraries", "Multiple stops", "Cultural insights"],
-    image: "/WhatsApp Image 2025-11-18 at 4.42.53 PM (2).jpeg",
+    image: "https://images.jaetravel.co.ke/landcruisers/back_land_cruiser.jpeg",
     price: "From $50/half-day",
     vehicles: ["Comfortable Sedans", "Spacious SUVs", "Luxury Vans"]
   }
@@ -357,22 +357,22 @@ const destinations = [
   {
     name: "Kenya",
     trips: "Safari Tours",
-    image: "/kenya-safari-landscape.jpg"
+    image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
   },
   {
     name: "Tanzania", 
     trips: "Wildlife Safaris",
-    image: "/tanzania-serengeti.jpg"
+    image: "https://images.jaetravel.co.ke/Migration/wildbeest_migration.jpeg",
   },
   {
     name: "Rwanda",
     trips: "City & Cultural Tours",
-    image: "/rwanda-mountain-gorillas.jpg"
+    image: "https://images.jaetravel.co.ke/rwanda/gorilla%20trekking/Gorilla-Trekking-Rwanda-Gorilla-Troop-750x450.jpg",
   },
   {
     name: "Uganda",
     trips: "Gorilla Trekking",
-    image: "/uganda-wildlife.jpg"
+    image: "https://images.jaetravel.co.ke/monkeys/monkey_and_baby.jpeg",
   },
 ]
 

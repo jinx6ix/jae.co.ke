@@ -134,7 +134,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Uganda Safari Tours 2027 — Gorillas & Wildlife",
           description: "Uganda circuit safaris covering Bwindi gorillas, Kibale chimps, Queen Elizabeth, and Murchison Falls.",
-          image: "/uganda-wildlife.jpg",
+          image: "https://images.jaetravel.co.ke/monkeys/monkey_and_baby.jpeg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("uganda") || t.title?.toLowerCase().includes("uganda") || t.description?.toLowerCase().includes("uganda")) : [],
         }}
       />

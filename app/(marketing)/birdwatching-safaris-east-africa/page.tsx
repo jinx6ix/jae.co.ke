@@ -83,7 +83,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
   path: "/birdwatching-safaris-east-africa",
-  image: "/og/birdwatching-east-africa-2027.jpg",
+  image: "https://images.jaetravel.co.ke/Birds/DSC00361-2.avif",
   imageAlt: "Birdwatching Safari East Africa - Flamingos at Lake Nakuru",
   keywords: [
     "birdwatching safaris east africa 2027",

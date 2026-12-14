@@ -108,7 +108,7 @@ const aboutPageSchema = {
       "worksFor": {
         "@id": "https://www.jaetravel.co.ke/#organization"
       },
-      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/team/james-kimani.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://images.jaetravel.co.ke/Cerval%20Cat/cerval_cat_stare.webp",
       "description": "Born in the Maasai Mara region with 22+ years guiding experience. Founded JaeTravel in 2008 to make safaris accessible to all."
     },
     {
@@ -119,7 +119,7 @@ const aboutPageSchema = {
       "worksFor": {
         "@id": "https://www.jaetravel.co.ke/#organization"
       },
-      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/team/sarah-mwangi.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://images.jaetravel.co.ke/Cheetah/cheetah_stare.webp",
       "description": "Expert in inclusive tourism design, ensuring every guest enjoys a seamless and memorable safari experience."
     },
     {
@@ -130,7 +130,7 @@ const aboutPageSchema = {
       "worksFor": {
         "@id": "https://www.jaetravel.co.ke/#organization"
       },
-      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/team/david-ochieng.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://images.jaetravel.co.ke/Cheetah/cheetah_stretching.webp",
       "description": "Leads our responsible tourism initiatives, partnering with local communities and conservation projects."
     },
     {
@@ -141,7 +141,7 @@ const aboutPageSchema = {
       "worksFor": {
         "@id": "https://www.jaetravel.co.ke/#organization"
       },
-      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/team/amina-hassan.jpg",
+      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://images.jaetravel.co.ke/Cheetah/cheetah_walk_stare.webp",
       "description": "Oversees flawless operations and guest experiences in Tanzania and Rwanda."
     },
 
@@ -215,7 +215,7 @@ export const metadata: Metadata = buildPageMetadata({
   description:
     "Discover JaeTravel Expeditions, a trusted safari operator in East Africa offering accessible, sustainable wildlife tours since 2008.",
   path: "/about",
-  image: "/african-safari-team-with-tourists.jpg",
+  image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
   imageAlt: "About JaeTravel Expeditions — East Africa safari team",
   keywords: [
     "about jaetravel expeditions",
@@ -285,25 +285,25 @@ const teamMembers = [
     name: "Antony Waititu",
     role: "Founder & Chief Safari Guide",
     bio: "Born in the Maasai Mara region, James has 22+ years guiding experience. He founded JaeTravel in 2008 to make safaris accessible to all. Fluent in English, Swahili, and Maa.",
-    image: "/team/james-kimani.jpg",
+    image: "https://images.jaetravel.co.ke/Cerval%20Cat/cerval_cat_stare.webp",
   },
   {
     name: "Sarah Mwangi",
     role: "Head of Accessibility & Guest Experience",
     bio: "Sarah pioneered our wheelchair safari program in 2015. A certified accessibility consultant, she ensures every guest — regardless of ability — has a seamless, dignified adventure.",
-    image: "/team/sarah-mwangi.jpg",
+    image: "https://images.jaetravel.co.ke/Cheetah/cheetah_stare.webp",
   },
   {
     name: "David Ochieng",
     role: "Director of Conservation & Community",
     bio: "David leads partnerships with anti-poaching units and community schools. He ensures every JaeTravel safari leaves a positive impact on wildlife and people.",
-    image: "/team/david-ochieng.jpg",
+    image: "https://images.jaetravel.co.ke/Cheetah/cheetah_stretching.webp",
   },
   {
     name: "Amina Hassan",
     role: "Operations Manager – Tanzania & Rwanda",
     bio: "Based in Arusha, Amina coordinates all Tanzania and Rwanda trips. She's an expert in gorilla permits and accessible Serengeti logistics.",
-    image: "/team/amina-hassan.jpg",
+    image: "https://images.jaetravel.co.ke/Cheetah/cheetah_walk_stare.webp",
   },
 ]
 

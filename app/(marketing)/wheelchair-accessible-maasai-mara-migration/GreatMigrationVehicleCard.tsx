@@ -14,7 +14,7 @@ export default function GreatMigrationVehicleCard() {
         <div className="grid lg:grid-cols-2 gap-16 items-center max-w-7xl mx-auto">
           <div className="order-2 lg:order-1">
             <Image
-              src="/WhatsApp Image 2025-09-02 at 11.43.25 AM.jpeg"
+              src="https://images.jaetravel.co.ke/landcruisers/land_cruiser_2.jpeg"
               alt="Wheelchair accessible 4x4 Land Cruiser with hydraulic lift and pop-up roof at Mara River crossing during Great Migration"
               width={800}
               height={600}

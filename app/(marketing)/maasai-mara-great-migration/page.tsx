@@ -336,7 +336,7 @@ const renderContent = (content: string) => {
         categoryOpts={{
           title: "Masai Mara Great Migration Safari 2027",
           description: "Witness the Great Wildebeest Migration in Masai Mara. 1.5M wildebeest cross July-October.",
-          image: "/masai-mara-migration.jpg",
+          image: "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("mara") || t.title?.toLowerCase().includes("mara") || t.description?.toLowerCase().includes("mara")) : [],
         }}
       />

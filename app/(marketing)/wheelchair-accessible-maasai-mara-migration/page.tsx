@@ -14,7 +14,7 @@ export const generateMetadata = (): Metadata => (buildPageMetadata({
   description:
     "Experience the 2027 Maasai Mara Great Migration on a wheelchair-accessible safari. See Mara River crossings with expert guides and adapted 4x4 vehicles.",
   path: "/wheelchair-accessible-maasai-mara-migration",
-  image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/masai-mara-migration.jpg",
+  image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://images.jaetravel.co.ke/Migration/DSC03720.jpg",
   imageAlt: "Maasai Mara Great Migration river crossing with wildebeest herds",
   keywords: [
     "maasai mara great migration 2027",
@@ -233,7 +233,7 @@ For real-time migration updates and detailed seasonal analysis from JaeTravel Ex
         categoryOpts={{
           title: "Wheelchair Accessible Masai Mara Great Migration Safari",
           description: "Experience the Great Migration in an accessible 4x4 with hydraulic lift. Fully inclusive wildlife safari.",
-          image: "/masai-mara-wheelchair-height.jpg",
+          image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("wheelchair") || t.title?.toLowerCase().includes("wheelchair") || t.description?.toLowerCase().includes("wheelchair")) : [],
         }}
       />

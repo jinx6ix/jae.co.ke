@@ -135,7 +135,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Short Safaris Kenya — 1-3 Day Tours from Nairobi",
           description: "Quick safari getaways from Nairobi. 1, 2 and 3 day safaris to Masai Mara, Amboseli, Nakuru.",
-          image: "/morning-game-drive.jpg",
+          image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("short") || t.title?.toLowerCase().includes("short") || t.description?.toLowerCase().includes("short")) : [],
         }}
       />

@@ -140,7 +140,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Adventure Trekking Tours East Africa",
           description: "Mountain trekking, hiking, and adventure tours in East Africa. Kilimanjaro, Mount Kenya, and more.",
-          image: "/media/Chimp-Group-Mahale-Mountain-JEP_8612-1200x630.webp",
+          image: "https://images.jaetravel.co.ke/monkeys/monkey_and_baby.jpeg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("trek") || t.title?.toLowerCase().includes("trek") || t.description?.toLowerCase().includes("trek")) : [],
         }}
       />

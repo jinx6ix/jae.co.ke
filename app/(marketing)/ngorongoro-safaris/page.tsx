@@ -147,7 +147,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Ngorongoro Crater Safari Tours Tanzania",
           description: "Ngorongoro Crater safaris. World's largest intact volcanic caldera with highest wildlife density.",
-          image: "/ngorongoro-header-3.jpg",
+          image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("ngorongoro") || t.title?.toLowerCase().includes("ngorongoro") || t.description?.toLowerCase().includes("ngorongoro")) : [],
         }}
       />

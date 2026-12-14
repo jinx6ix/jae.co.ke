@@ -50,7 +50,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
   path: "/gorilla-trekking-tours",
-  image: "/media/gorilla-trekking-difficulty-1200x630.webp",
+  image: "https://images.jaetravel.co.ke/rwanda/gorilla%20trekking/Gorilla-Trekking-Rwanda-Gorilla-Troop-750x450.jpg",
   imageAlt: "Mountain Gorilla Trekking in Uganda",
   keywords: [
     "gorilla trekking tours 2027",
@@ -186,7 +186,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Gorilla Trekking Tours Rwanda & Uganda 2027",
           description: "Mountain gorilla trekking in Rwanda's Volcanoes NP and Uganda's Bwindi Forest. Expert guides, permits included.",
-          image: "/media/gorilla-trekking-difficulty-1200x630.webp",
+          image: "https://images.jaetravel.co.ke/rwanda/gorilla%20trekking/Gorilla-Trekking-Rwanda-Gorilla-Troop-750x450.jpg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("gorilla") || t.title?.toLowerCase().includes("gorilla") || t.description?.toLowerCase().includes("gorilla")) : [],
         }}
       />

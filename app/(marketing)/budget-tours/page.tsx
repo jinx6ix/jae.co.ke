@@ -352,7 +352,7 @@ export default async function BudgetToursPage() {
       <section className="relative flex min-h-[80vh] items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/fantasticafrica-20240806-0001.jpg"
+            src="https://images.jaetravel.co.ke/Migration/DSC03720.jpg"
             alt="Wildebeest migration game viewing in Masai Mara National Reserve - budget safaris Kenya, cheap safaris in Kenya"
             fill
             className="object-cover brightness-50"

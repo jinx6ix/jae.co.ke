@@ -147,7 +147,7 @@ const vehicleHireSchema = {
       "@id": "https://www.jaetravel.co.ke/vehicle-hire/#airport-transfer",
       "name": "Nairobi Airport Transfer (JKIA / Wilson)",
       "description": "Reliable door-to-door airport transfer service with meet & greet, professional driver, bottled water, and Wi-Fi.",
-      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/vehicle-hire/airport-transfer-vehicle.jpg",
+      "image": "https://images.jaetravel.co.ke/landcruisers/Land_cruiser.jpeg",
       "brand": { "@type": "Brand", "name": "Jae Travel Expeditions" },
       "offers": {
         "@type": "Offer",
@@ -163,7 +163,7 @@ const vehicleHireSchema = {
       "@id": "https://www.jaetravel.co.ke/vehicle-hire/#land-cruiser",
       "name": "Luxury 4x4 Safari Vehicle Rental - Toyota Land Cruiser",
       "description": "Fully equipped Toyota Land Cruiser with pop-up roof, fridge, charging ports, and experienced driver-guide. Perfect for safaris and long-distance travel.",
-      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/vehicle-hire/land-cruiser-safari-vehicle.jpg",
+      "image": "https://images.jaetravel.co.ke/landcruisers/land_cruiser_2.jpeg",
       "brand": { "@type": "Brand", "name": "Toyota" },
       "offers": {
         "@type": "Offer",
@@ -183,7 +183,7 @@ const vehicleHireSchema = {
       "@id": "https://www.jaetravel.co.ke/vehicle-hire/#private-driver",
       "name": "Private Driver Service",
       "description": "Professional English-speaking driver available for any vehicle type or duration. Safe, knowledgeable, and courteous.",
-      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/vehicle-hire/private-driver.jpg",
+      "image": "https://images.jaetravel.co.ke/landcruisers/landcruiser3_side.jpeg",
       "offers": {
         "@type": "Offer",
         "url": "https://www.jaetravel.co.ke/vehicle-hire",
@@ -202,7 +202,7 @@ const vehicleHireSchema = {
       "@id": "https://www.jaetravel.co.ke/vehicle-hire/#group-transfer",
       "name": "Corporate & Group Transfers",
       "description": "Minivans, minibuses, and coaches for groups of any size with professional drivers. Ideal for corporate events, tours, and large parties.",
-      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/vehicle-hire/group-minivan.jpg",
+      "image": "https://images.jaetravel.co.ke/landcruisers/back_land_cruiser.jpeg",
       "offers": {
         "@type": "Offer",
         "url": "https://www.jaetravel.co.ke/vehicle-hire",

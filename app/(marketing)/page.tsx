@@ -194,7 +194,7 @@ export const generateMetadata = async (): Promise<Metadata> => {
         // /public, so this preview rendered broken. The dynamic OG
         // route generates a real card instead.
         "/api/og?title=Wheelchair%20Accessible%20Safaris%20Kenya&subtitle=Adapted%204x4%20Land%20Cruisers%2C%20barrier-free%20lodges%20and%20Masai%20Mara%20Great%20Migration%20tours",
-        "/accessible-safari-wheelchair.jpg"
+        "https://images.jaetravel.co.ke/Lion/DSC00135.jpg"
       ],
       type: "website",
       locale: "en_US",
@@ -670,7 +670,7 @@ export default function HomePage() {
           <div className="relative overflow-hidden rounded-2xl bg-primary p-8 text-primary-foreground md:p-12">
             <div className="absolute right-0 top-0 h-full w-1/3 opacity-20">
               <DynamicImage
-                src="/accessible-safari-wheelchair.jpg"
+                src="https://images.jaetravel.co.ke/Lion/DSC00135.jpg"
                 alt="Wheelchair user enjoying game drive on accessible safari vehicle in Kenya"
                 fill
                 className="object-cover object-left"

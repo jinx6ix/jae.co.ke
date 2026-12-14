@@ -142,7 +142,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Cultural Tours East Africa — Maasai, Swahili & More",
           description: "Authentic cultural experiences in East Africa. Maasai village visits, Swahili heritage, and local immersion.",
-          image: "/media/safari-guides-with-tourists-in-africa.webp",
+          image: "https://images.jaetravel.co.ke/landcruisers/Land_cruiser.jpeg",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("cultural") || t.title?.toLowerCase().includes("cultural") || t.description?.toLowerCase().includes("cultural")) : [],
         }}
       />
