@@ -607,6 +607,8 @@ function BigFiveCard({
               "https://images.jaetravel.co.ke/Jackal/Jackal_stare.webp",
               "https://images.jaetravel.co.ke/Jackal/Jackal_n_vultures.webp",
               "https://images.jaetravel.co.ke/Jackal/jackal.webp",
+              "https://images.jaetravel.co.ke/elephant/elephant_portrait.jpeg",
+              "https://images.jaetravel.co.ke/giraffee/baby_giraffee.jpeg",
             ].map((src, i) => (
               <div key={i} className="group overflow-hidden rounded-xl border bg-card shadow-sm transition-all hover:shadow-xl">
                 <div className="relative h-64">
