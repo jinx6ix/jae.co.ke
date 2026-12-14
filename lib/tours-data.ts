@@ -466,7 +466,7 @@ export const tours: Tour[] = [
   {
     id: "4",
     slug: "lake-nakuru-flamingo-spectacle",
-    image: "https://images.jaetravel.co.ke/Birds/DSC00436.avif",
+    image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Birds/DSC00436.avif",
     title: "Lake Nakuru Flamingo Tour",
     description: "Witness thousands of flamingos in their natural habitat.",
     shortDescription: "2-day bird watching safari",
@@ -2262,7 +2262,7 @@ export const tours: Tour[] = [
   {
     id: "43",
     slug: "lake-naivasha-boat-safari",
-    image: "https://images.jaetravel.co.ke/Birds/DSC00458.avif",
+    image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Birds/DSC00458.avif",
     title: "Lake Naivasha Boat Safari",
     description: "Boat safari on freshwater Lake Naivasha with hippos, birds, and Crescent Island walking safari.",
     shortDescription: "1-day boat and walking safari",
@@ -2599,7 +2599,7 @@ export const tours: Tour[] = [
   {
     "id": "52",
     "slug": "best-of-zanzibar",
-    "image": "/images (9).jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (9).jpg",
     "title": "Best of Zanzibar",
     "description": "Discover the tropical paradise of Zanzibar with its pristine beaches, historic Stone Town, and vibrant spice tours.",
     shortDescription: "8-day Zanzibar exploration",
@@ -2650,7 +2650,7 @@ export const tours: Tour[] = [
   {
     "id": "53",
     "slug": "classic-sky-safari-2",
-    "image": "/images (8).jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (8).jpg",
     "title": "Classic Sky Safari 2",
     "description": "Soar above East Africa's iconic landscapes on a luxury sky safari, visiting Amboseli, Meru, and the Maasai Mara.",
     shortDescription: "10-day luxury air safari",
@@ -2751,7 +2751,7 @@ export const tours: Tour[] = [
   {
     "id": "55",
     "slug": "visit-a-thousand-hills-distilleries",
-    "image": "/images (7).jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (7).jpg",
     "title": "Visit a Thousand Hills Distilleries",
     "description": "Experience Rwanda's artisanal spirit scene with a tour of Thousand Hills Distilleries, tasting premium local beverages.",
     shortDescription: "Half-day distillery tour",
@@ -2851,7 +2851,7 @@ export const tours: Tour[] = [
   {
     "id": "57",
     "slug": "relaxation-at-the-beach",
-    "image": "/images (6).jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (6).jpg",
     "title": "5-Day Diani & Kenya Coast Beach Retreat",
     "description": "Unwind on Kenya's white-sand South Coast in Diani after your safari, with beachfront resorts, Wasini dhow snorkeling, and SGR or flight transfers.",
     shortDescription: "5-day Diani Beach coastal retreat in Kenya",
@@ -2901,7 +2901,7 @@ export const tours: Tour[] = [
   {
     "id": "58",
     "slug": "safari-dwika",
-    "image": "/images (5).jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (5).jpg",
     "title": "Safari Dwika",
     "description": "Join an adventurous safari through Tanzania's iconic parks, witnessing diverse wildlife and stunning landscapes.",
     shortDescription: "7-day Tanzania safari adventure",
@@ -2952,7 +2952,7 @@ export const tours: Tour[] = [
   {
     "id": "59",
     "slug": "lake-nakuru-rhino-sanctuary",
-    "image": "https://images.jaetravel.co.ke/rhino.webp",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/rhino.webp",
     "title": "Lake Nakuru Rhino Sanctuary Experience",
     "description": "Explore the famous Lake Nakuru National Park, a protected sanctuary for black and white rhinos, and witness thousands of flamingos along the soda lake shores.",
     "shortDescription": "3-day rhino & birding safari in Kenya",
@@ -3007,7 +3007,7 @@ export const tours: Tour[] = [
   {
     "id": "60",
     "slug": "rwanda-accessible-gorilla-safari",
-    "image": "/images (3).jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (3).jpg",
     "title": "Rwanda Accessible Gorilla Safari",
     "description": "Experience the magic of mountain gorillas in Volcanoes National Park on a tour designed for accessibility. Shorter treks, vehicle support, and premium accommodations ensure a comfortable yet unforgettable primate encounter.",
     "shortDescription": "4-day accessible gorilla trek in Rwanda",
@@ -3239,7 +3239,7 @@ export const tours: Tour[] = [
   {
     "id": "64",
     "slug": "uganda-accessible-primate-safari",
-    "image": "/images (10).jpg",
+    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/images (10).jpg",
     "title": "5-Day Uganda Accessible Primate Safari",
     "description": "Experience Uganda's incredible primates on this wheelchair-accessible safari designed for travelers with reduced mobility. Track chimpanzees in Kibale Forest, search for golden monkeys, and enjoy adapted game drives in Queen Elizabeth National Park. Specially modified vehicles, accessible lodges, and trained guides ensure a comfortable and unforgettable primate adventure.",
     "shortDescription": "Wheelchair-accessible chimpanzee tracking & primate safari",

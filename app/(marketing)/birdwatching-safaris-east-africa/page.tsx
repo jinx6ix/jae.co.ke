@@ -3,6 +3,7 @@ import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
 import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/page-seo";
 import Link from "next/link"
+import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { 
   Calendar, 
@@ -71,7 +72,7 @@ const CONFIG = {
 const pageTours = tours.filter(CONFIG.filterFn).slice(0, 8)
 
 const fallbackImages = [
-  "https://images.jaetravel.co.ke/Birds/DSC09513.avif",
+  "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Birds/DSC09513.avif",
   "https://images.unsplash.com/photo-1565098772267-60af42b81ef2?q=80&w=2000",
   "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?q=80&w=2000",
   "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?q=80&w=2000",
@@ -174,7 +175,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Birdwatching Safaris East Africa — 1,000+ Species",
           description: "Expert-guided birdwatching safaris in Kenya, Tanzania, Rwanda, and Uganda. 1,000+ bird species.",
-          image: "https://images.jaetravel.co.ke/Birds/DSC00361-2.avif",
+          image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Birds/DSC00361-2.avif",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("bird") || t.title?.toLowerCase().includes("bird") || t.description?.toLowerCase().includes("bird")) : [],
         }}
       />
@@ -185,6 +186,36 @@ const jsonLd = {
           type="application/ld+json"
           dangerouslySetInnerHTML={ { __html: JSON.stringify({ "@context": "https://schema.org", "@type": "SpeakableSpecification", "cssSelector": ["#birdwatching-safaris-east-africa", "#why-choose-us-birdwatching-safaris-east-africa", "#birding-hotspots", "#migratory-seasons", "#birdwatching-safari-packages", "#expert-guides", "#pro-tips-birdwatching", "#ready-for-birdwatching", "#common-questions-birdwatching-safaris-east-africa"] } ) } }
         />
+      {/* Hero Section */}
+      <section className="relative min-h-[80vh] flex items-center bg-muted/10" id="birdwatching-safaris-east-africa">
+        <div className="absolute inset-0">
+          <Image
+            src="https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Birds/DSC00361-2.avif"
+            alt="Birdwatching Safari East Africa - Flamingos at Lake Nakuru"
+            fill
+            className="object-cover brightness-[0.75]"
+            priority
+          />
+        </div>
+        <div className="container relative z-10 mx-auto px-4 text-center text-white">
+          <h1 className="mb-6 font-serif text-4xl md:text-6xl font-bold text-balance">
+            Birdwatching Safaris East Africa
+            <br />
+            <span className="text-primary">1,400+ Bird Species</span>
+          </h1>
+          <p className="mx-auto mb-10 max-w-3xl text-xl md:text-2xl text-white/90 leading-relaxed">
+            Expert-guided birdwatching safaris in Kenya, Tanzania, Rwanda, and Uganda. See flamingos, shoebills &amp; migratory birds across the Rift Valley&rsquo;s premier birding hotspots.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button size="lg" asChild>
+              <Link href="/contact">Book Your Birding Safari</Link>
+            </Button>
+            <Button size="lg" variant="outline" className="bg-white/10 backdrop-blur-sm border-white text-white hover:bg-white/20" asChild>
+              <Link href="/tours">Explore Birdwatching Packages</Link>
+            </Button>
+          </div>
+        </div>
+      </section>
       <div className="min-h-screen bg-white">
         <div className="container mx-auto px-6 md:px-8 lg:px-12 py-8 md:py-16 max-w-7xl">
           
