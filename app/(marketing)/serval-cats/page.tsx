@@ -89,7 +89,7 @@ const servalSchema = {
       name: "Serval Cat & Small Predator Safari Kenya",
       description:
         "Dedicated serval cat viewing safari with expert tracking across Kenya's savanna and wetland reserves.",
-      image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cerval%20Cat/cerval_cat_stare.webp",
+      image: "https://images.jaetravel.co.ke/Cerval%20Cat/cerval_cat_stare.webp",
       offers: {
         "@type": "Offer",
         url: "https://www.jaetravel.co.ke/tours",
@@ -108,7 +108,7 @@ export const generateMetadata = async (): Promise<Metadata> => {
     description:
       "See the graceful serval cat on a dedicated Kenya safari. Expert-guided game drives in the Masai Mara and savanna reserves offer the best chance to spot this elusive, long-legged small cat. Wheelchair accessible.",
     path: "/serval-cats",
-    image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cerval%20Cat/cerval_cat_stare.webp",
+    image: "https://images.jaetravel.co.ke/Cerval%20Cat/cerval_cat_stare.webp",
     imageAlt: "Serval cat staring on safari in Kenya",
     keywords: [
       "serval cat safari kenya",
@@ -134,7 +134,7 @@ export default function ServalCatsPage() {
           title: "Serval Cats Safari Kenya | Small Wild Cat Viewing",
           description:
             "See the graceful serval cat on a dedicated Kenya safari. Expert-guided game drives with the best chance to spot this elusive small cat.",
-          image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cerval%20Cat/cerval_cat_stare.webp",
+          image: "https://images.jaetravel.co.ke/Cerval%20Cat/cerval_cat_stare.webp",
           tours: [],
         }}
       />
@@ -160,7 +160,7 @@ export default function ServalCatsPage() {
       <section className="relative min-h-[80vh] flex items-center bg-muted/10">
         <div className="absolute inset-0">
           <Image
-            src="https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cerval%20Cat/cerval_cat_stare.webp"
+            src="https://images.jaetravel.co.ke/Cerval%20Cat/cerval_cat_stare.webp"
             alt="Serval cat staring on safari in Kenya"
             fill
             className="object-cover brightness-[0.75]"
@@ -226,7 +226,7 @@ export default function ServalCatsPage() {
             <div className="group overflow-hidden rounded-xl border bg-card shadow-sm transition-all hover:shadow-xl">
               <div className="relative h-64">
                 <Image
-                  src="https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cerval%20Cat/cerval_cat_stare.webp"
+                  src="https://images.jaetravel.co.ke/Cerval%20Cat/cerval_cat_stare.webp"
                   alt="Serval cat staring on safari in Kenya"
                   fill
                   className="object-cover transition-transform group-hover:scale-105"
@@ -246,7 +246,7 @@ export default function ServalCatsPage() {
             <div className="group overflow-hidden rounded-xl border bg-card shadow-sm transition-all hover:shadow-xl">
               <div className="relative h-64">
                 <Image
-                  src="https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cerval%20Cat/cerval_cat_walk.webp"
+                  src="https://images.jaetravel.co.ke/Cerval%20Cat/cerval_cat_walk.webp"
                   alt="Serval cat walking on safari in Kenya"
                   fill
                   className="object-cover transition-transform group-hover:scale-105"

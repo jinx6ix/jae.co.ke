@@ -466,7 +466,7 @@ export const tours: Tour[] = [
   {
     id: "4",
     slug: "lake-nakuru-flamingo-spectacle",
-    image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Birds/DSC00436.avif",
+    image: "https://images.jaetravel.co.ke/Birds/DSC00436.avif",
     title: "Lake Nakuru Flamingo Tour",
     description: "Witness thousands of flamingos in their natural habitat.",
     shortDescription: "2-day bird watching safari",
@@ -2262,7 +2262,7 @@ export const tours: Tour[] = [
   {
     id: "43",
     slug: "lake-naivasha-boat-safari",
-    image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Birds/DSC00458.avif",
+    image: "https://images.jaetravel.co.ke/Birds/DSC00458.avif",
     title: "Lake Naivasha Boat Safari",
     description: "Boat safari on freshwater Lake Naivasha with hippos, birds, and Crescent Island walking safari.",
     shortDescription: "1-day boat and walking safari",
@@ -2952,7 +2952,7 @@ export const tours: Tour[] = [
   {
     "id": "59",
     "slug": "lake-nakuru-rhino-sanctuary",
-    "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/rhino.webp",
+    "image": "https://images.jaetravel.co.ke/rhino.webp",
     "title": "Lake Nakuru Rhino Sanctuary Experience",
     "description": "Explore the famous Lake Nakuru National Park, a protected sanctuary for black and white rhinos, and witness thousands of flamingos along the soda lake shores.",
     "shortDescription": "3-day rhino & birding safari in Kenya",

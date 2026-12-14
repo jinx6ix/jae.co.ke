@@ -72,7 +72,7 @@ const CONFIG = {
 const pageTours = tours.filter(CONFIG.filterFn).slice(0, 8)
 
 const fallbackImages = [
-  "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Birds/DSC09513.avif",
+  "https://images.jaetravel.co.ke/Birds/DSC09513.avif",
   "https://images.unsplash.com/photo-1565098772267-60af42b81ef2?q=80&w=2000",
   "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?q=80&w=2000",
   "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?q=80&w=2000",
@@ -175,7 +175,7 @@ const jsonLd = {
         categoryOpts={{
           title: "Birdwatching Safaris East Africa — 1,000+ Species",
           description: "Expert-guided birdwatching safaris in Kenya, Tanzania, Rwanda, and Uganda. 1,000+ bird species.",
-          image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Birds/DSC00361-2.avif",
+          image: "https://images.jaetravel.co.ke/Birds/DSC00361-2.avif",
           tours: tours.filter ? tours.filter((t: any) => t.slug?.includes("bird") || t.title?.toLowerCase().includes("bird") || t.description?.toLowerCase().includes("bird")) : [],
         }}
       />
@@ -190,7 +190,7 @@ const jsonLd = {
       <section className="relative min-h-[80vh] flex items-center bg-muted/10" id="birdwatching-safaris-east-africa">
         <div className="absolute inset-0">
           <Image
-            src="https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Birds/DSC00361-2.avif"
+            src="https://images.jaetravel.co.ke/Birds/DSC00361-2.avif"
             alt="Birdwatching Safari East Africa - Flamingos at Lake Nakuru"
             fill
             className="object-cover brightness-[0.75]"

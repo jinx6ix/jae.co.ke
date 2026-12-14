@@ -116,7 +116,7 @@ export const generateMetadata = async (): Promise<Metadata> => {
     description:
       "See lion, leopard, elephant, rhino & buffalo in Kenya's top parks. Wheelchair-accessible safaris with expert guides. From $450.",
     path: "/big-five",
-    image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Bufalo/buffalo_sun_set.webp",
+    image: "https://images.jaetravel.co.ke/Bufalo/buffalo_sun_set.webp",
     imageAlt: "Big Five animals Kenya safari - lion leopard elephant rhino buffalo",
     keywords: [
       "big five safari",
@@ -225,7 +225,7 @@ function BigFiveCard({
       <section className="relative min-h-[80vh] flex items-center bg-muted/10">
         <div className="absolute inset-0">
           <Image
-            src="https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Bufalo/buffalo_sun_set.webp"
+            src="https://images.jaetravel.co.ke/Bufalo/buffalo_sun_set.webp"
             alt="Big Five animals Kenya safari - lion leopard elephant rhino buffalo"
             fill
             className="object-cover brightness-[0.75]"

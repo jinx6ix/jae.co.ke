@@ -89,7 +89,7 @@ const cheetahSchema = {
       name: "Cheetah & Predator Safari Kenya",
       description:
         "Dedicated cheetah viewing safari with expert tracking across the Masai Mara and Kenya&rsquo;s predator-rich reserves.",
-      image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cheetah/cheetah_stare.webp",
+      image: "https://images.jaetravel.co.ke/Cheetah/cheetah_stare.webp",
       offers: {
         "@type": "Offer",
         url: "https://www.jaetravel.co.ke/tours",
@@ -108,7 +108,7 @@ export const generateMetadata = async (): Promise<Metadata> => {
     description:
       "See cheetahs on a dedicated Kenya safari. The Masai Mara hosts Africa&rsquo;s highest cheetah density — expert-guided game drives offer the best chance to witness these speedsters in action. Wheelchair accessible.",
     path: "/cheetahs",
-    image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cheetah/cheetah_stare.webp",
+    image: "https://images.jaetravel.co.ke/Cheetah/cheetah_stare.webp",
     imageAlt: "Cheetah staring on safari in Kenya",
     keywords: [
       "cheetah safari kenya",
@@ -134,7 +134,7 @@ export default function CheetahsPage() {
           title: "Cheetah Safari Kenya | Fastest Land Animal Viewing",
           description:
             "See cheetahs on a dedicated Kenya safari. Expert-guided game drives in the Masai Mara offer the best chance to witness these speedsters.",
-          image: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cheetah/cheetah_stare.webp",
+          image: "https://images.jaetravel.co.ke/Cheetah/cheetah_stare.webp",
           tours: [],
         }}
       />
@@ -160,7 +160,7 @@ export default function CheetahsPage() {
       <section className="relative min-h-[80vh] flex items-center bg-muted/10">
         <div className="absolute inset-0">
           <Image
-            src="https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cheetah/cheetah_stare.webp"
+            src="https://images.jaetravel.co.ke/Cheetah/cheetah_stare.webp"
             alt="Cheetah staring on safari in Kenya"
             fill
             className="object-cover brightness-[0.75]"
@@ -224,7 +224,7 @@ export default function CheetahsPage() {
             <div className="group overflow-hidden rounded-xl border bg-card shadow-sm transition-all hover:shadow-xl">
               <div className="relative h-64">
                 <Image
-                  src="https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cheetah/cheetah_stare.webp"
+                  src="https://images.jaetravel.co.ke/Cheetah/cheetah_stare.webp"
                   alt="Cheetah staring on safari in Kenya"
                   fill
                   className="object-cover transition-transform group-hover:scale-105"
@@ -244,7 +244,7 @@ export default function CheetahsPage() {
             <div className="group overflow-hidden rounded-xl border bg-card shadow-sm transition-all hover:shadow-xl">
               <div className="relative h-64">
                 <Image
-                  src="https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cheetah/cheetah_stretching.webp"
+                  src="https://images.jaetravel.co.ke/Cheetah/cheetah_stretching.webp"
                   alt="Cheetah stretching on safari in Kenya"
                   fill
                   className="object-cover transition-transform group-hover:scale-105"
@@ -263,7 +263,7 @@ export default function CheetahsPage() {
             <div className="group overflow-hidden rounded-xl border bg-card shadow-sm transition-all hover:shadow-xl">
               <div className="relative h-64">
                 <Image
-                  src="https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/Cheetah/cheetah_walk_stare.webp"
+                  src="https://images.jaetravel.co.ke/Cheetah/cheetah_walk_stare.webp"
                   alt="Cheetah walking and staring on safari in Kenya"
                   fill
                   className="object-cover transition-transform group-hover:scale-105"
