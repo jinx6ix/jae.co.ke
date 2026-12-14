@@ -225,7 +225,7 @@ export function InternationalPhoneInput({
 
       {/* Country Dropdown */}
       {isOpen && (
-        <div className="absolute left-0 top-full z-50 mt-1 w-72 rounded-lg border border-orange-200 bg-white shadow-xl">
+        <div className="absolute left-0 top-full z-50 mt-1 w-72 max-w-[calc(100vw-1rem)] rounded-lg border border-orange-200 bg-white shadow-xl">
           <div className="p-2 border-b border-gray-100">
             <div className="relative">
               <Search className="absolute left-2.5 top-2.5 h-4 w-4 text-gray-400" />

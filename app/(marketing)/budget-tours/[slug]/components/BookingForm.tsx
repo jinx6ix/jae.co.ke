@@ -263,7 +263,7 @@ export default function BookingForm({
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-8 rounded-xl border border-orange-200 bg-white p-8 shadow-sm scroll-mt-24">
+    <form onSubmit={handleSubmit} className="max-w-lg mx-auto space-y-7 rounded-xl border border-orange-200 bg-white px-4 py-5 md:px-6 md:py-8 shadow-sm scroll-mt-24">
       <div className="text-center sm:text-left">
         <h3 className="text-2xl font-bold text-orange-800">
           Book <span className="text-orange-600">{tourTitle}</span>

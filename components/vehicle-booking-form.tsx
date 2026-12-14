@@ -131,7 +131,7 @@ export function VehicleBookingForm({ vehicleName, pricePerDay, vehicleId }: Vehi
     <form
       id="vehicle-booking-form"
       onSubmit={handleSubmit}
-      className="space-y-6 rounded-xl border border-orange-200 bg-orange-50/50 p-6 shadow-sm"
+      className="max-w-lg mx-auto space-y-5 rounded-xl border border-orange-200 bg-orange-50/50 px-4 py-5 md:px-6 md:py-6 shadow-sm"
       data-toolname="bookVehicle"
       data-tooldescription="Submit safari vehicle rental booking or inquiry with travel dates and pickup location"
     >

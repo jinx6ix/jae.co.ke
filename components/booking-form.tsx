@@ -459,7 +459,7 @@ export default function BookingForm({
     <form
       onSubmit={handleSubmit}
       id="tour-booking-form"
-      className="space-y-6 rounded-lg border border-border bg-card p-6"
+      className="max-w-lg mx-auto space-y-5 rounded-xl border border-border bg-card px-4 py-5 md:px-6 md:py-6"
       data-toolname="bookTour"
       data-tooldescription="Submit a safari tour booking or enquiry with travel dates, traveller count, and contact details"
     >
