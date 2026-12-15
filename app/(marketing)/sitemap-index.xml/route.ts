@@ -27,6 +27,10 @@ export async function GET() {
       loc: `${BASE}/sitemap-images.xml`,
       lastmod: today,
     },
+    {
+      loc: `${BASE}/sitemap-videos.xml`,
+      lastmod: today,
+    },
   ]
 
   const body = `<?xml version="1.0" encoding="UTF-8"?>
