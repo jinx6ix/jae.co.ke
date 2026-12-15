@@ -133,6 +133,7 @@ const nextConfig: NextConfig = {
       { source: '/vehicles/premium-accessible', destination: '/vehicle-hire/wheelchair-accessible-vehicle', permanent: true },
       { source: '/vehicles/:slug', destination: '/vehicle-hire/:slug', permanent: true },
       { source: '/toyota-landcruiser', destination: '/vehicle-hire/toyota-landcruiser', permanent: true },
+      { source: '/accessible-safari-report-2026', destination: '/accessible-safari-report-2027', permanent: true },
       { source: '/toyota-prado', destination: '/vehicle-hire/toyota-prado', permanent: true },
       { source: '/wheelchair-vehicle', destination: '/vehicle-hire/wheelchair-accessible-vehicle', permanent: true },
       { source: '/wheelchair-accessible-safari-landcruiser', destination: '/vehicle-hire/wheelchair-accessible-vehicle', permanent: true },

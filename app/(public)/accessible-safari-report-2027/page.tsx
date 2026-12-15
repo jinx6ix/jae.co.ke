@@ -7,7 +7,7 @@ import { JsonLd } from '@/components/JsonLd';
 export const metadata: Metadata = buildPageMetadata({
   title: 'Kenya Accessible Safari Report 2027 | JaeTravel Expeditions',
   description: 'The state of accessible safari tourism in Kenya: challenges, gaps, and emerging solutions for mobility-impaired travellers. Read the 2027 accessibility report.',
-  path: '/accessible-safari-report-2026',
+  path: '/accessible-safari-report-2027',
   image: '/og-image.jpg',
   imageAlt: 'Kenya Accessible Safari Report 2027 - JaeTravel Expeditions',
 });
