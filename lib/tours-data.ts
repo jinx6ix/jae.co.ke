@@ -3369,7 +3369,7 @@ export const tours: Tour[] = [
   "itinerary": "Day 1: Arrival in Kigali Airport and drive to Uganda in Bwindi Rushaga Sector (5 hours drive). Met by our representative and driver guide, transfer to Bwindi with a hot lunch stop at Sooko Café, crossing the border to Uganda. Check in and rest, ready for the next day's trek. Overnight at Gorilla Safari Lodge or Icumbi Gorilla Lodge (Full Board). Day 2: Gorilla trekking in Bwindi. Early breakfast, briefing, then hike in groups of 8 with an experienced guide to find a habituated gorilla family. Spend one hour observing natural behaviors. Optional evening community walk. Overnight at Gorilla Safari Lodge or Icumbi Gorilla Lodge (Full Board). Day 3: Drive back to Rwanda to Rubavu, sunset boatride (4 hours drive). Relaxed breakfast, transfer to Rwanda border, stop in Kinigi to visit the Ellen Campus for the Dian Fossey Foundation. Proceed to Rubavu on Lake Kivu for lunch, then enjoy a 1 hour 30 minute sunset boat ride on Lake Kivu before dinner. Overnight at Rubona Hill Deluxe or Chalet rooms (Full Board). Day 4: Departure. After breakfast, settle extras and check out. Drive to Kigali for last-minute souvenir shopping and lunch, then depart from Kigali Airport.",
   "bookingUrl": "/booking/uganda-rwanda-gorilla-trekking-kivu-boatride",
   "region": "East Africa",
-  "country": "Multi-Country",
+  "country": "Rwanda",
   "metaTitle": "4-Day Uganda Rwanda Gorilla Trekking & Kivu Boatride | JaeTravel",
   "metaDescription": "4-day cross-border gorilla trekking safari from Kigali to Bwindi (Uganda) and Lake Kivu (Rwanda). Mountain gorilla permit, Rushaga trekking, sunset boat ride, Dian Fossey Ellen Campus visit, full-board lodges.",
   "keywords": [
@@ -3431,7 +3431,7 @@ export const tours: Tour[] = [
   "itinerary": "Day 1: Arrival in Kigali Airport. Welcomed by our representative outside customs and immigration, introduced to your driver guide who transfers you to your hotel for an overnight stay. Overnight at Kigali Marriott Hotel or The Hideaway Boutique Hotel (Bed & Breakfast). Day 2: Drive to Uganda in Bwindi Rushaga Sector (5 hours drive). After breakfast, check out and visit the Kigali Genocide Memorial & Museum. Journey to Uganda, Bwindi National Park, with a hot lunch stop at Sooko Café before crossing the border to Uganda. Check in and rest, ready for the next day's trek. Overnight at Gorilla Safari Lodge or Icumbi Gorilla Lodge (Full Board). Day 3: Gorilla trekking. After an early breakfast, gear up with hiking boots, gaiters, backpack with water and snacks, rain jacket or poncho. Head to the trekking point for briefing, placed in groups of 8, and hike with an experienced guide to find a habituated gorilla family. Spend one hour observing natural behaviors. Optional evening community walk. Overnight at Gorilla Safari Lodge or Icumbi Gorilla Lodge (Full Board). Day 4: Drive back to Rwanda and depart (5 hours drive). Relaxed breakfast, transfer to Rwanda border, stop in Kinigi to visit the Ellen Campus for the Dian Fossey Foundation. Proceed to Kigali for last-minute souvenir shopping and lunch, then depart from Kigali Airport.",
   "bookingUrl": "/booking/gorilla-trekking-bwindi-via-rwanda",
   "region": "East Africa",
-  "country": "Multi-Country",
+  "country": "Rwanda",
   "metaTitle": "4-Day Gorilla Trekking in Bwindi via Rwanda | JaeTravel",
   "metaDescription": "4-day gorilla trekking safari from Kigali to Bwindi Rushaga (Uganda) via Rwanda. Gorilla permit, Kigali Genocide Memorial, Dian Fossey Ellen Campus visit, full-board eco-lodges.",
   "keywords": [

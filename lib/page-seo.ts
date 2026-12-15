@@ -77,14 +77,18 @@ export function buildPageMetadata({
   const finalTitle = buildTitle(title)
   const finalDescription = buildDescription(description)
 
-  // Always produce a hero-backed 1200x630 social card so shared links look
-  // editorial and never depend on missing /public files.
-  const ogImage = buildHeroOgUrl({
-    title: finalTitle.replace(/\s*\|\s*JaeTravel(\s+Expeditions)?$/i, ""),
-    subtitle: finalDescription,
-    image,
-    badge,
-  })
+  // Resolve the page's hero image to an absolute URL so shared links show
+  // the page's own hero photography directly. We do NOT route through
+  // /api/og (next/og ImageResponse / Satori returns HTTP 500 on this
+  // Cloudflare + OpenNext deployment). Fall back to /og-image.jpg when
+  // the page has no hero image.
+  const heroImageUrl = (() => {
+    if (!image) return `${SITE_BASE}/og-image.jpg`
+    const resolved = getImageUrl(image)
+    return resolved.startsWith("http")
+      ? resolved
+      : `${SITE_BASE}${resolved.startsWith("/") ? resolved : `/${resolved}`}`
+  })()
 
   return {
     title: { absolute: finalTitle },
@@ -112,7 +116,7 @@ export function buildPageMetadata({
         : {}),
       images: [
         {
-          url: ogImage,
+          url: heroImageUrl,
           width: 1200,
           height: 630,
           alt: imageAlt ?? finalTitle,
@@ -123,7 +127,7 @@ export function buildPageMetadata({
       card: "summary_large_image",
       title: finalTitle,
       description: finalDescription,
-      images: [ogImage],
+      images: [heroImageUrl],
       creator: "@jaetravelkenya",
       site: "@jaetravelkenya",
     },
