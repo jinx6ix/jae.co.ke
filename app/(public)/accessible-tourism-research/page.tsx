@@ -74,6 +74,7 @@ export const metadata: Metadata = {
     title: 'Accessible Tourism Research Kenya | Verified Accessibility Data',
     description:
       'Evidence-based research on wheelchair access in the Kenya safari ecosystem. Verified accessibility data for national parks, lodges, vehicles, and tour operators.',
+    images: [BASE_URL + '/og-image.jpg'],
   },
 };
 

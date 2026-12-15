@@ -3354,11 +3354,131 @@ export const tours: Tour[] = [
   "shortDescription": "Explore the Maasai Mara on a 1-day safari from Nairobi with two game drives and a packed lunch inside the reserve. Optional Maasai village visit available.",
   location: "",
   checkInText: ""
+},
+{
+  "id": "uganda-rwanda-kivu-gorilla-trekking",
+  "slug": "uganda-rwanda-gorilla-trekking-kivu-boatride",
+  "image": "https://images.jaetravel.co.ke/rwanda/gorilla%20trekking/Gorilla-Trekking-Rwanda-Gorilla-Troop-750x450.jpg",
+  "title": "4-Day Uganda Rwanda Gorilla Trekking & Kivu Boatride Experience",
+  "description": "4-day cross-border gorilla trekking safari from Kigali to Bwindi Impenetrable Forest (Uganda) and Lake Kivu (Rwanda). Includes one mountain gorilla permit, Rushaga sector trekking, sunset boat ride on Lake Kivu, Dian Fossey Ellen Campus visit, and full-board lodge stays.",
+  "shortDescription": "4-day Uganda & Rwanda gorilla trekking with Lake Kivu sunset boatride",
+  "price": 2572,
+  "currency": "USD",
+  "rating": 4.9,
+  "reviewCount": 21,
+  "itinerary": "Day 1: Arrival in Kigali Airport and drive to Uganda in Bwindi Rushaga Sector (5 hours drive). Met by our representative and driver guide, transfer to Bwindi with a hot lunch stop at Sooko Café, crossing the border to Uganda. Check in and rest, ready for the next day's trek. Overnight at Gorilla Safari Lodge or Icumbi Gorilla Lodge (Full Board). Day 2: Gorilla trekking in Bwindi. Early breakfast, briefing, then hike in groups of 8 with an experienced guide to find a habituated gorilla family. Spend one hour observing natural behaviors. Optional evening community walk. Overnight at Gorilla Safari Lodge or Icumbi Gorilla Lodge (Full Board). Day 3: Drive back to Rwanda to Rubavu, sunset boatride (4 hours drive). Relaxed breakfast, transfer to Rwanda border, stop in Kinigi to visit the Ellen Campus for the Dian Fossey Foundation. Proceed to Rubavu on Lake Kivu for lunch, then enjoy a 1 hour 30 minute sunset boat ride on Lake Kivu before dinner. Overnight at Rubona Hill Deluxe or Chalet rooms (Full Board). Day 4: Departure. After breakfast, settle extras and check out. Drive to Kigali for last-minute souvenir shopping and lunch, then depart from Kigali Airport.",
+  "bookingUrl": "/booking/uganda-rwanda-gorilla-trekking-kivu-boatride",
+  "region": "East Africa",
+  "country": "Multi-Country",
+  "metaTitle": "4-Day Uganda Rwanda Gorilla Trekking & Kivu Boatride | JaeTravel",
+  "metaDescription": "4-day cross-border gorilla trekking safari from Kigali to Bwindi (Uganda) and Lake Kivu (Rwanda). Mountain gorilla permit, Rushaga trekking, sunset boat ride, Dian Fossey Ellen Campus visit, full-board lodges.",
+  "keywords": [
+    "Uganda Rwanda Gorilla Trekking",
+    "Bwindi Gorilla Safari",
+    "Lake Kivu Boatride",
+    "Gorilla Trekking East Africa",
+    "Rwanda Uganda Safari",
+    "Mountain Gorilla Permit"
+  ],
+  "url": "/tours/uganda-rwanda-gorilla-trekking-kivu-boatride",
+  "duration": "4 Days",
+  "highlights": [
+    "Mountain gorilla trekking in Bwindi Rushaga sector",
+    "One hour with a habituated gorilla family",
+    "Sunset boat ride on Lake Kivu with canapes and drinks",
+    "Dian Fossey Ellen Campus visit",
+    "Gorilla trekking permit included ($800 value)",
+    "Cross-border Uganda and Rwanda safari"
+  ],
+  "included": [
+    "Meet and greet on arrival",
+    "Private airport and inter-hotel transfers from day 1 to last day",
+    "Stays at hotels/lodges and meals mentioned in the program (excluding alcoholic and soft drinks)",
+    "Exclusive use of a SUV / Safari Landcruiser 4x4 with WiFi where receptive",
+    "Services of a professional, experienced English-speaking driver guide",
+    "Bottled mineral water in the vehicle during the tour",
+    "1 Gorilla trekking permit per person at $800",
+    "All activities, park entry fees, visits and extra meals mentioned in the itinerary",
+    "Emergency Medical Evacuation Services",
+    "Sunset boat ride with canapes and drinks",
+    "Ellen Campus visit"
+  ],
+  "excluded": [
+    "International airline tickets",
+    "Entry visa fees - $50 per person to Rwanda and Uganda each",
+    "Optional extras whilst in Kigali",
+    "Tips and gratuities",
+    "Personal expenses such as telephone calls, porter-age, travel insurance, etc."
+  ],
+  "difficulty": "Challenging",
+  "groupSize": "Maximum 8 per gorilla group",
+  "category": "Primate Trekking",
+  "tags": ["Uganda", "Rwanda", "Gorilla Trekking", "Lake Kivu", "Bwindi", "Multi-Country"],
+  "location": "",
+  "checkInText": ""
+},
+{
+  "id": "gorilla-trekking-bwindi-via-rwanda",
+  "slug": "gorilla-trekking-bwindi-via-rwanda",
+  "image": "https://images.jaetravel.co.ke/rwanda/gorilla%20trekking/gorilla-trekking-in-rwanda-DSC04170-scaled.jpg",
+  "title": "4-Day Gorilla Trekking in Bwindi via Rwanda",
+  "description": "4-day gorilla trekking safari from Kigali (Rwanda) to Bwindi Impenetrable Forest (Uganda) via the Rushaga sector. Includes Kigali Genocide Memorial visit, one mountain gorilla permit, Dian Fossey Ellen Campus visit, and full-board eco-lodge stays.",
+  "shortDescription": "4-day gorilla trekking in Bwindi via Rwanda from Kigali",
+  "price": 2489,
+  "currency": "USD",
+  "rating": 4.9,
+  "reviewCount": 21,
+  "itinerary": "Day 1: Arrival in Kigali Airport. Welcomed by our representative outside customs and immigration, introduced to your driver guide who transfers you to your hotel for an overnight stay. Overnight at Kigali Marriott Hotel or The Hideaway Boutique Hotel (Bed & Breakfast). Day 2: Drive to Uganda in Bwindi Rushaga Sector (5 hours drive). After breakfast, check out and visit the Kigali Genocide Memorial & Museum. Journey to Uganda, Bwindi National Park, with a hot lunch stop at Sooko Café before crossing the border to Uganda. Check in and rest, ready for the next day's trek. Overnight at Gorilla Safari Lodge or Icumbi Gorilla Lodge (Full Board). Day 3: Gorilla trekking. After an early breakfast, gear up with hiking boots, gaiters, backpack with water and snacks, rain jacket or poncho. Head to the trekking point for briefing, placed in groups of 8, and hike with an experienced guide to find a habituated gorilla family. Spend one hour observing natural behaviors. Optional evening community walk. Overnight at Gorilla Safari Lodge or Icumbi Gorilla Lodge (Full Board). Day 4: Drive back to Rwanda and depart (5 hours drive). Relaxed breakfast, transfer to Rwanda border, stop in Kinigi to visit the Ellen Campus for the Dian Fossey Foundation. Proceed to Kigali for last-minute souvenir shopping and lunch, then depart from Kigali Airport.",
+  "bookingUrl": "/booking/gorilla-trekking-bwindi-via-rwanda",
+  "region": "East Africa",
+  "country": "Multi-Country",
+  "metaTitle": "4-Day Gorilla Trekking in Bwindi via Rwanda | JaeTravel",
+  "metaDescription": "4-day gorilla trekking safari from Kigali to Bwindi Rushaga (Uganda) via Rwanda. Gorilla permit, Kigali Genocide Memorial, Dian Fossey Ellen Campus visit, full-board eco-lodges.",
+  "keywords": [
+    "Gorilla Trekking Bwindi",
+    "Bwindi via Rwanda",
+    "Uganda Gorilla Safari",
+    "Kigali Genocide Memorial",
+    "Dian Fossey Ellen Campus",
+    "Mountain Gorilla Trekking"
+  ],
+  "url": "/tours/gorilla-trekking-bwindi-via-rwanda",
+  "duration": "4 Days",
+  "highlights": [
+    "Mountain gorilla trekking in Bwindi Rushaga sector",
+    "One hour with a habituated gorilla family",
+    "Kigali Genocide Memorial & Museum visit",
+    "Dian Fossey Ellen Campus visit",
+    "Gorilla trekking permit included ($800 value)",
+    "Rwanda and Uganda cross-border safari"
+  ],
+  "included": [
+    "Meet and greet on arrival",
+    "Private airport and inter-hotel transfers from day 1 to last day",
+    "Stays at hotels/lodges and meals mentioned in the program (excluding alcoholic and soft drinks)",
+    "Exclusive use of a SUV / Safari Landcruiser 4x4 with WiFi where receptive",
+    "Services of a professional, experienced English-speaking driver guide",
+    "Bottled mineral water in the vehicle during the tour",
+    "1 Gorilla trekking permit per person at $800",
+    "All activities, park entry fees, visits and extra meals mentioned in the itinerary",
+    "Emergency Medical Evacuation Services",
+    "Visit to Genocide Memorial",
+    "Ellen Campus visit"
+  ],
+  "excluded": [
+    "International airline tickets",
+    "Entry visa fees - $50 per person to Rwanda and Uganda each",
+    "Optional extras whilst in Kigali",
+    "Tips and gratuities",
+    "Personal expenses such as telephone calls, porter-age, travel insurance, etc."
+  ],
+  "difficulty": "Challenging",
+  "groupSize": "Maximum 8 per gorilla group",
+  "category": "Primate Trekking",
+  "tags": ["Uganda", "Rwanda", "Gorilla Trekking", "Bwindi", "Kigali", "Multi-Country"],
+  "location": "",
+  "checkInText": ""
 }
-
-
-  
-
 ];
 
 export const disabilityTours = tours.filter(

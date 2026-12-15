@@ -1,15 +1,16 @@
 import type { Metadata } from 'next';
+import { buildPageMetadata } from '@/lib/page-seo';
 import { AccessibleNav } from '@/components/AccessibleNav';
 import { CitationWidget } from '@/components/CitationWidget';
 import { JsonLd } from '@/components/JsonLd';
 
-export const metadata: Metadata = {
-  title: 'Kenya Accessible Safari Report 2027',
-  description: 'The state of accessible safari tourism in Kenya: challenges, and emerging solutions.',
-  alternates: {
-      canonical: 'https://www.jaetravel.co.ke/accessible-safari-report-2027',
-  },
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Kenya Accessible Safari Report 2027 | JaeTravel Expeditions',
+  description: 'The state of accessible safari tourism in Kenya: challenges, gaps, and emerging solutions for mobility-impaired travellers. Read the 2027 accessibility report.',
+  path: '/accessible-safari-report-2026',
+  image: '/og-image.jpg',
+  imageAlt: 'Kenya Accessible Safari Report 2027 - JaeTravel Expeditions',
+});
 
 export default function AccessibleSafariReport2027Page() {
   return (

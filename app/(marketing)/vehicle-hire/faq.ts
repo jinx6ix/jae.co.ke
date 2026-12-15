@@ -3,6 +3,7 @@
 // JSON-LD schema read from this module. No drift possible.
 
 import type { Metadata } from "next"
+import { buildPageMetadata } from "@/lib/page-seo"
 
 export interface FAQItem {
   q: string
@@ -150,12 +151,18 @@ export function buildFAQSchema() {
 
 /** Build metadata for the page (title, description, etc). */
 export function buildVehicleHireMetadata(): Metadata {
-  return {
+  return buildPageMetadata({
     title: "Safari Vehicle Hire Kenya | 4x4 Safari Vehicle Rental",
-    description:
-      "Hire safari vehicles in Kenya from $80 per day. 4x4 Land Cruisers and tour vans for Masai Mara, Amboseli and Tsavo, with driver or self-drive.",
-    alternates: {
-      canonical: "https://www.jaetravel.co.ke/vehicle-hire",
-    },
-  }
+    description: "Hire safari vehicles in Kenya from $80 per day. 4x4 Land Cruisers and tour vans for Masai Mara, Amboseli and Tsavo, with driver or self-drive.",
+    path: "/vehicle-hire",
+    image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
+    imageAlt: "Safari vehicle hire fleet - JaeTravel Expeditions",
+    keywords: [
+      "safari vehicle hire Kenya",
+      "4x4 safari vehicle rental",
+      "Land Cruiser hire Kenya",
+      "safari van hire East Africa",
+      "JaeTravel Expeditions",
+    ],
+  })
 }

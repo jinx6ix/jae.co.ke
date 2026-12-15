@@ -1,15 +1,16 @@
 import type { Metadata } from 'next';
+import { buildPageMetadata } from '@/lib/page-seo';
 import { AccessibleNav } from '@/components/AccessibleNav';
 import { CitationWidget } from '@/components/CitationWidget';
 import { JsonLd } from '@/components/JsonLd';
 
-export const metadata: Metadata = {
-  title: 'Accessible Safaris Directory',
-  description: 'Verified accessible safari packages for travellers with mobility limitations.',
-  alternates: {
-      canonical: 'https://www.jaetravel.co.ke/accessible-safaris',
-  },
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Accessible Safaris Directory | JaeTravel Expeditions',
+  description: 'Verified accessible safari packages for travellers with mobility limitations across Kenya, Tanzania, Rwanda, and Uganda. Book wheelchair-accessible vehicles and lodges with JaeTravel Expeditions.',
+  path: '/accessible-safaris',
+  image: '/og-image.jpg',
+  imageAlt: 'Accessible Safaris Directory - JaeTravel Expeditions',
+});
 
 export default function AccessibleSafarisPage() {
   return (

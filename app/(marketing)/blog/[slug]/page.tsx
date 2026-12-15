@@ -48,6 +48,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: post.metaTitle || post.title,
     description: post.metaDescription || post.excerpt,
     path: `/blog/${post.slug}`,
+    image: post.image,
     imageAlt: post.title,
     badge: `${post.category} · ${author.name}`,
     keywords: post.keywords,

@@ -1,15 +1,16 @@
 import type { Metadata } from 'next';
+import { buildPageMetadata } from '@/lib/page-seo';
 import { AccessibleNav } from '@/components/AccessibleNav';
 import { CitationWidget } from '@/components/CitationWidget';
 import { JsonLd } from '@/components/JsonLd';
 
-export const metadata: Metadata = {
-  title: 'JaeTravel Accessible Safari Verification Methodology (JASM-1.0)',
-  description: 'Rigorous verification methodology for accessibility claims in the Kenya safari ecosystem.',
-  alternates: {
-      canonical: 'https://www.jaetravel.co.ke/accessible-safari-methodology',
-  },
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Accessible Safari Verification Methodology | JaeTravel Expeditions',
+  description: 'Rigorous verification methodology for accessibility claims in the Kenya safari ecosystem. JASM-1.0 covers on-site audits, documentary evidence, and operator confirmations.',
+  path: '/accessible-safari-methodology',
+  image: '/og-image.jpg',
+  imageAlt: 'Accessible Safari Verification Methodology - JaeTravel',
+});
 
 export default function AccessibleSafariMethodologyPage() {
   return (

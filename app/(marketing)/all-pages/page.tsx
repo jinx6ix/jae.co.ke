@@ -1,10 +1,15 @@
+import type { Metadata } from 'next'
 import { getAllPagesPath } from '@/lib/all-pages'
+import { buildPageMetadata } from '@/lib/page-seo'
 import Link from 'next/link'
 
-export const metadata = {
-  title: 'All Pages',
-  description: 'A directory of all pages on the website.',
-}
+export const metadata: Metadata = buildPageMetadata({
+  title: 'All Pages | JaeTravel Expeditions',
+  description: 'Browse the complete directory of JaeTravel Expeditions pages — accessible safaris, vehicle hire, tour packages, and destination guides across Kenya, Tanzania, Rwanda, and Uganda.',
+  path: '/all-pages',
+  image: '/og-image.jpg',
+  imageAlt: 'All Pages - JaeTravel Expeditions',
+})
 
 export default async function AllPages() {
   const pages = await getAllPagesPath()

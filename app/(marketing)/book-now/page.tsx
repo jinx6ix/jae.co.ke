@@ -271,6 +271,8 @@ export const metadata: Metadata = buildPageMetadata({
   title: 'Book Now | Vehicle Rental & Transfers | JaeTravel Expeditions',
   description: 'Book luxury vehicle rentals, airport transfers, and private transportation across East Africa. 24/7 service with professional drivers.',
   path: "/book-now",
+  image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
+  imageAlt: "Book Now - vehicle rental and transfers - JaeTravel Expeditions",
   keywords: 'vehicle rental, airport transfer, private driver, East Africa transport, luxury cars, Nairobi transfers',
 });
 

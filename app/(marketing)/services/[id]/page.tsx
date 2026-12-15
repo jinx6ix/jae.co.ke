@@ -4,6 +4,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { ArrowLeft, CheckCircle, Car, Map, Plane, Building, Mountain, Palmtree } from "lucide-react"
+import { buildPageMetadata } from "@/lib/page-seo"
 
 const services = {
   "self-drive": {
@@ -155,16 +156,15 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     }
   }
 
-  return {
-    title: `${service.title} Kenya Tanzania | East Africa Transportation Services`,
+  const pagePath = `/services/${params.id}`
+  return buildPageMetadata({
+    title: `${service.title} | East Africa Transportation`,
     description: `${service.description}. Professional ${service.title.toLowerCase()} services across Kenya, Tanzania, Rwanda and Uganda. Book online today.`,
+    path: pagePath,
+    image: service.image,
+    imageAlt: service.title,
     keywords: service.keywords,
-    openGraph: {
-      title: `${service.title} | East Africa Transportation`,
-      description: service.description,
-      images: [service.image],
-    },
-  }
+  })
 }
 
 export default function ServiceDetailPage({ params }: PageProps) {

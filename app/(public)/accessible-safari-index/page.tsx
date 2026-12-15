@@ -1,15 +1,16 @@
 import type { Metadata } from 'next';
+import { buildPageMetadata } from '@/lib/page-seo';
 import { AccessibleNav } from '@/components/AccessibleNav';
 import { CitationWidget } from '@/components/CitationWidget';
 import { JsonLd } from '@/components/JsonLd';
 
-export const metadata: Metadata = {
-  title: 'Kenya Accessible Safari Index 2027',
-  description: 'Evidence-based index of wheelchair accessible safari vehicles and destinations in Kenya.',
-  alternates: {
-      canonical: 'https://www.jaetravel.co.ke/accessible-safari-index',
-  },
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Kenya Accessible Safari Index | JaeTravel Expeditions',
+  description: 'Evidence-based index of wheelchair accessible safari vehicles and destinations in Kenya. Explore verified parks, lodges, and adapted vehicles for mobility-impaired travellers.',
+  path: '/accessible-safari-index',
+  image: '/og-image.jpg',
+  imageAlt: 'Kenya Accessible Safari Index - JaeTravel Expeditions',
+});
 
 export default function AccessibleSafariIndexPage() {
   return (

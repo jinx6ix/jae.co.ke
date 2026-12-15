@@ -21,6 +21,8 @@ export const metadata: Metadata = buildPageMetadata({
   title: "Privacy Policy | JaeTravel Expeditions",
   description: "How JaeTravel Expeditions collects, uses, and protects your personal data — including our use of cookies, analytics, and third-party services.",
   path: "/privacy",
+  image: "/og-image.jpg",
+  imageAlt: "Privacy Policy - JaeTravel Expeditions",
 })
 
 const lastUpdated = "2027-09-02"

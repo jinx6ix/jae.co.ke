@@ -7,6 +7,8 @@ export const metadata: Metadata = buildPageMetadata({
   description:
     "Read our return, refund, and cancellation policies for bookings with Jae Travel Expeditions in East Africa.",
   path: "/return-policy",
+  image: "/og-image.jpg",
+  imageAlt: "Return and Refund Policy - JaeTravel Expeditions",
   keywords: [
     "return policy Jae Travel",
     "refund policy Kenya safari",

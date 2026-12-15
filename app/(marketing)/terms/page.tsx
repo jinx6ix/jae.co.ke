@@ -7,6 +7,8 @@ export const metadata: Metadata = buildPageMetadata({
   description:
     "Read the terms and conditions for booking transportation, vehicle hire, airport transfers, and safari tours with Jae Travel Expeditions in Kenya, Tanzania, Rwanda, and Uganda.",
   path: "/terms",
+  image: "/og-image.jpg",
+  imageAlt: "Terms and Conditions - JaeTravel Expeditions",
   keywords: [
     "terms and conditions Jae Travel",
     "booking terms Kenya safari",
