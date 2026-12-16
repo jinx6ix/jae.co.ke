@@ -55,16 +55,16 @@ const CONFIG = {
 const pageTours = tours.filter(CONFIG.filterFn).slice(0, 8)
 
 const fallbackImages = [
-  "/media/WhatsApp Image 2027-11-23 at 12.58.46 PM.webp",
-  "/media/WhatsApp Image 2027-11-23 at 12.59.05 PM.webp",
-  "/media/WhatsApp Image 2027-11-23 at 12.59.28 PM.webp",
-  "/media/WhatsApp Image 2027-11-23 at 1.01.52 PM.webp",
+  "https://images.jaetravel.co.ke/Birds/DSC00436.avif",
+  "https://images.jaetravel.co.ke/Birds/DSC00436.avif",
+  "https://images.jaetravel.co.ke/Birds/DSC00436.avif",
+  "https://images.jaetravel.co.ke/Birds/DSC00436.avif",
 ]
 
 // Optimized hero images
 const heroImages = {
-  desktop: "https://images.jaetravel.co.ke/Birds/DSC08296.avif",
-  mobile: "https://images.jaetravel.co.ke/Birds/DSC08296.avif",
+  desktop: "https://images.jaetravel.co.ke/Birds/DSC00436.avif",
+  mobile: "https://images.jaetravel.co.ke/Birds/DSC00436.avif",
   alt: "Thousands of pink flamingos wading in Lake Nakuru, Kenya - Jae Travel Expeditions flamingo safari tour"
 }
 
@@ -72,7 +72,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: CONFIG.title,
   description: CONFIG.description,
   path: "/flamingo-safari-tours",
-  image: "https://images.jaetravel.co.ke/Birds/DSC08296.avif",
+  image: "https://images.jaetravel.co.ke/Birds/DSC00436.avif",
   imageAlt: "Thousands of pink flamingos wading in Lake Nakuru, Kenya",
   keywords: [
     "flamingo safari tours 2027",

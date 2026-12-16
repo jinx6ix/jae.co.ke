@@ -2952,7 +2952,7 @@ export const tours: Tour[] = [
   {
     "id": "59",
     "slug": "lake-nakuru-rhino-sanctuary",
-    "image": "https://images.jaetravel.co.ke/rhino.webp",
+    "image": "https://images.jaetravel.co.ke/Birds/DSC00436.avif",
     "title": "Lake Nakuru Rhino Sanctuary Experience",
     "description": "Explore the famous Lake Nakuru National Park, a protected sanctuary for black and white rhinos, and witness thousands of flamingos along the soda lake shores.",
     "shortDescription": "3-day rhino & birding safari in Kenya",
