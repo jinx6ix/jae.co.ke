@@ -289,7 +289,7 @@ const faqItems = vehicleHireFAQs
               </Link>
             </Button>
             <Button size="lg" variant="outline" className="text-base px-8" asChild>
-              <Link href="https://wa.me/254XXXXXXXXX" target="_blank" rel="noopener noreferrer">
+              <Link href="https://wa.me/254726485228" target="_blank" rel="noopener noreferrer">
                 <PhoneCall className="mr-2 h-5 w-5" /> WhatsApp Us
               </Link>
             </Button>
@@ -669,7 +669,7 @@ const faqItems = vehicleHireFAQs
               asChild
             >
               <Link
-                href="https://wa.me/254XXXXXXXXX"
+                href="https://wa.me/254726485228"
                 target="_blank"
                 rel="noopener noreferrer"
               >

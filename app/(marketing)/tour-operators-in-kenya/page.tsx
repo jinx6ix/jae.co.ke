@@ -19,6 +19,7 @@ import {
   Star,
   Compass,
   Car,
+  FileText,
 } from "lucide-react"
 
 const BASE_URL = "https://www.jaetravel.co.ke"
@@ -184,6 +185,11 @@ export default async function TourOperatorsPage() {
           </div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-orange/10 border border-brand-orange/30 text-brand-orange text-xs font-semibold tracking-wider uppercase mb-6">
             <Shield className="h-3 w-3" /> TRA Class C License · Expires Dec 2026
+          </div>
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-orange/10 border border-brand-orange/30 text-brand-orange text-xs font-semibold tracking-wider uppercase mb-6">
+            <a href="https://images.jaetravel.co.ke/documents/Jae%20TRA%20License%202026.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-brand-orange hover:underline">
+              <FileText className="h-3 w-3" /> TRA Licence PDF
+            </a>
           </div>
           <h1 id="hero-heading" className="mb-6 font-serif text-5xl md:text-7xl font-bold text-white tracking-tight leading-tight">
             Tour Operators in Kenya
