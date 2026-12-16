@@ -153,7 +153,7 @@ export function buildFAQSchema() {
 export function buildVehicleHireMetadata(): Metadata {
   return buildPageMetadata({
     title: "Safari Vehicle Hire Kenya | 4x4 Safari Vehicle Rental",
-    description: "Hire safari vehicles in Kenya from $80 per day. 4x4 Land Cruisers and tour vans for Masai Mara, Amboseli and Tsavo, with driver or self-drive.",
+    description: "Hire safari vehicles in Kenya from $80/day. Toyota Land Cruisers, safari vans & 4x4s for Masai Mara, Amboseli, Tsavo. Driver or self-drive. Free Nairobi pickup.",
     path: "/vehicle-hire",
     image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
     imageAlt: "Safari vehicle hire fleet - JaeTravel Expeditions",
