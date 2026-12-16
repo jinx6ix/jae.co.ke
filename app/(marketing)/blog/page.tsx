@@ -19,6 +19,7 @@ const blogOgImage = (post: (typeof blogPosts)[number]) =>
     title: post.title,
     subtitle: post.excerpt,
     badge: `${post.category} · ${post.updatedAt || post.publishedAt}`,
+    image: post.image,
   })
 
 const blogFaqs = [

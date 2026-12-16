@@ -84,6 +84,7 @@ export default async function BlogPostPage({ params }: PageProps) {
     title: post.title,
     subtitle: post.metaDescription || post.excerpt,
     badge: `${post.category} · ${readingTime}`,
+    image: post.image,
   })
 
   const relatedPosts = blogPosts
