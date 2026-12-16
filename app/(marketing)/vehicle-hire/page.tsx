@@ -49,7 +49,7 @@ async function StructuredData() {
     // this preview rendered broken. The dynamic OG route generates a
     // real 1200x630 card instead.
     image: `${BASE_URL}/api/og?title=Safari%20Vehicle%20Hire%20Kenya&subtitle=4x4%20Land%20Cruisers%20and%20tour%20vans%20with%20driver%20or%20self-drive`,
-    telephone: "+254-XXX-XXX-XXX",
+    telephone: "+254726485228",
     email: "info@jaetravel.co.ke",
     address: {
       "@type": "PostalAddress",

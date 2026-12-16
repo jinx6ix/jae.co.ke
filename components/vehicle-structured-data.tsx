@@ -146,7 +146,7 @@ export function VehicleStructuredData({ vehicle }: Props) {
     url: BASE_URL,
     logo: `${BASE_URL}/logo.png`,
     image: `${BASE_URL}/og-image.jpg`,
-    telephone: "+254-XXX-XXX-XXX",
+    telephone: "+254726485228",
     email: "info@jaetravel.co.ke",
     address: {
       "@type": "PostalAddress",
