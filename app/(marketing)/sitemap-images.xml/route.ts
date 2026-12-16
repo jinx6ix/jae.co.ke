@@ -137,6 +137,20 @@ export async function GET() {
     })
   }
 
+  // Standalone content pages (not in data files)
+  const standalonePages: Array<{ path: string; image: string; title: string }> = [
+    { path: '/vehicle-hire/land-cruiser-vs-safari-van', image: 'https://images.jaetravel.co.ke/Lion/DSC00135.jpg', title: 'Toyota Land Cruiser vs Safari Van' },
+    { path: '/budget-tours/cheap-masai-mara-packages', image: 'https://images.jaetravel.co.ke/Migration/DSC03720.jpg', title: 'Cheap Masai Mara Safari Packages' },
+    { path: '/safari/1-day-amboseli', image: 'https://images.jaetravel.co.ke/elephant/elephant_portrait.jpeg', title: '1-Day Amboseli Safari from Nairobi' },
+    { path: '/safari/nairobi-lake-bunyonyi-uganda', image: 'https://images.jaetravel.co.ke/Lion/DSC00135.jpg', title: 'Nairobi to Lake Bunyonyi Uganda Safari' },
+  ]
+  for (const p of standalonePages) {
+    records.push({
+      pageUrl: `${BASE}${p.path}`,
+      images: [{ loc: absUrl(p.image), title: p.title, caption: '' }],
+    })
+  }
+
   // Dedupe on pageUrl; merge images from duplicates if they ever appear.
   const byUrl = new Map<string, PageRecord>()
   for (const r of records) {

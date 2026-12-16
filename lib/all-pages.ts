@@ -55,6 +55,11 @@ export async function getAllPagesPath() {
     { path: '/accessible-safari-methodology', title: 'Accessible Safari Methodology' },
     { path: '/accessible-safari-report-2027', title: 'Kenya Accessible Safari Report 2027' },
     { path: '/accessible-safaris', title: 'Accessible Safaris' },
+    { path: '/vehicle-hire/land-cruiser-vs-safari-van', title: 'Toyota Land Cruiser vs Safari Van' },
+    { path: '/budget-tours/cheap-masai-mara-packages', title: 'Cheap Masai Mara Safari Packages' },
+    { path: '/safari/1-day-amboseli', title: '1-Day Amboseli Safari from Nairobi' },
+    { path: '/why-book-nairobi-operator', title: 'Why Book a Nairobi-Based Operator' },
+    { path: '/safari/nairobi-lake-bunyonyi-uganda', title: 'Nairobi to Lake Bunyonyi Uganda Safari' },
   ];
 
   const dynamicEntries = [
