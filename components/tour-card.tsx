@@ -21,12 +21,14 @@ export function TourCard({ tour, showOriginalPrice = false }: TourCardProps) {
   const canonicalUrl =
     tour.url && tour.url.startsWith("/budget-tours/")
       ? tour.url
-      : `/tours/${tour.slug}`
+      : `/tours/${tour.slug}`;
 
   const isAccessible =
     Boolean(tour.isAccessible) ||
     tour.slug.includes("accessible") ||
-    tour.slug.includes("disability")
+    tour.slug.includes("disability");
+
+  const imageSrc = getImageUrl(tour.image);
 
   const summary =
     tour.shortDescription ||
@@ -38,7 +40,7 @@ export function TourCard({ tour, showOriginalPrice = false }: TourCardProps) {
     <article className="editorial-card group flex flex-col overflow-hidden rounded-xl">
       <Link href={canonicalUrl} className="block relative aspect-[4/3] overflow-hidden bg-secondary">
         <Image
-          src={getImageUrl(tour.image || "/logos/logo.jpg")}
+          src={imageSrc}
           alt={`${tour.title} — ${tour.duration || "East Africa"} safari in ${tour.country}`}
           fill
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
