@@ -78,7 +78,7 @@ async function StructuredData() {
         closes: "14:00",
       },
     ],
-    priceRange: "$80–$180/day",
+    priceRange: "$250–$300/day",
     currenciesAccepted: "USD, KES",
     paymentAccepted: "Credit Card, Bank Transfer, M-Pesa",
     areaServed: [
@@ -180,7 +180,7 @@ async function StructuredData() {
     url: `${BASE_URL}/vehicle-hire`,
     name: "Safari Vehicle Hire Kenya | 4x4 Land Cruiser & Tour Van Rental",
     description:
-      "Hire safari vehicles in Kenya. 4x4 Land Cruisers and tour vans for Masai Mara, Amboseli and Tsavo from $80/day.",
+      "Hire safari vehicles in Kenya. 4x4 Land Cruisers and tour vans for Masai Mara, Amboseli and Tsavo from $250/day. 2027 contract rates include fuel, driver allowance, and park fees.",
     inLanguage: "en",
     isPartOf: { "@id": `${BASE_URL}#website` },
     about: { "@id": `${BASE_URL}#organization` },
@@ -274,7 +274,7 @@ const faqItems = vehicleHireFAQs
                       <span className="block text-primary mt-2">Land Cruisers & Tour Vans</span>
                     </h1>
                     <AnswerSummary id="vehicle-hire-answer-summary">
-                      Reliable 4x4 safari vehicles for tour companies, private guides, and independent travellers across Masai Mara, Amboseli, and Tsavo — with driver or self-drive. From $80/day, fully insured with 24/7 roadside assistance. Choose from Land Cruisers, tour vans, and rooftop tent vehicles for Kenya, Tanzania, and Uganda.
+                      Reliable 4x4 safari vehicles for tour companies, private guides, and independent travellers across Masai Mara, Amboseli, and Tsavo — with driver or self-drive. From $250/day, fully insured with 24/7 roadside assistance. Choose from Land Cruisers, tour vans, and rooftop tent vehicles for Kenya, Tanzania, and Uganda. 2027 contract rates include fuel, driver allowance, and park fees (200 kms/day).
                     </AnswerSummary>
 
                     {/* Definition pattern for answer targeting */}
@@ -358,11 +358,11 @@ const faqItems = vehicleHireFAQs
             <p>
               Every vehicle in our fleet is meticulously maintained, fully insured, and equipped
               with GPS, first-aid kits, and 24/7 breakdown support. Choose from our{" "}
-              <strong className="text-foreground">Toyota Land Cruiser Prado TX</strong> (from $95/day),
+              <strong className="text-foreground">Toyota Land Cruiser Prado TX</strong> (from $250/day),
               the heavy-duty{" "}
               <strong className="text-foreground">Land Cruiser 78 Series</strong> for groups (from
-              $120/day), or our budget-friendly{" "}
-              <strong className="text-foreground">Toyota Hiace Safari Van</strong> (from $80/day), or our{" "}
+              $300/day), or our budget-friendly{" "}
+              <strong className="text-foreground">Toyota Hiace Safari Van</strong> (from $200/day), or our{" "}
               <Link
                 href="/vehicle-hire/wheelchair-accessible-vehicle"
                 className="text-primary underline-offset-4 hover:underline"
@@ -392,7 +392,7 @@ const faqItems = vehicleHireFAQs
           </h2>
           <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
             All vehicles include comprehensive insurance, GPS, and 24/7 roadside support.
-            Prices are in USD per day excluding fuel.
+            2027 contract rates include fuel, driver allowance, and park fees (200 kms/day).
           </p>
 
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -454,7 +454,70 @@ const faqItems = vehicleHireFAQs
             </table>
           </div>
           <p className="text-xs text-muted-foreground mt-4 text-center">
-            * Driver guide: +$50–$80/day. Fuel excluded. Cross-border permits available on request.
+            * 2027 contract rates include fuel, driver allowance, and park entrance fees (driver & vehicle).
+            Rates based on 200 kms/day average; extra kms charged if exceeded. Driver guide supplement applies.
+            Cross-border permits available on request.
+          </p>
+        </div>
+      </section>
+
+      {/* ── TRANSFER RATES ────────────────────────────────────────────────── */}
+      <section className="py-16 bg-background border-t border-border" aria-labelledby="transfer-heading">
+        <div className="container mx-auto px-4 max-w-4xl">
+          <h2 id="transfer-heading" className="text-3xl md:text-4xl font-bold text-center mb-3">
+            Airport Transfers & Disposal Rates
+          </h2>
+          <p className="text-center text-muted-foreground mb-10">
+            Per vehicle, one way. 2027 contract rates. Includes fuel and driver.
+          </p>
+          <div className="overflow-x-auto rounded-xl border border-border shadow-sm">
+            <table className="w-full text-sm">
+              <thead className="bg-primary text-white">
+                <tr>
+                  <th className="text-left px-5 py-4 font-semibold">Route / Service</th>
+                  <th className="text-right px-5 py-4 font-semibold">Rate (USD)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="bg-background">
+                  <td className="px-5 py-4 font-medium">JKIA → Town Hotel</td>
+                  <td className="text-right px-5 py-4 font-bold text-primary">$95</td>
+                </tr>
+                <tr className="bg-muted/30">
+                  <td className="px-5 py-4 font-medium">JKIA → Out of Town Hotel</td>
+                  <td className="text-right px-5 py-4 font-bold text-primary">$115</td>
+                </tr>
+                <tr className="bg-background">
+                  <td className="px-5 py-4 font-medium">JKIA → Wilson Airport</td>
+                  <td className="text-right px-5 py-4 font-bold text-primary">$95</td>
+                </tr>
+                <tr className="bg-muted/30">
+                  <td className="px-5 py-4 font-medium">Wilson → Town Hotel</td>
+                  <td className="text-right px-5 py-4 font-bold text-primary">$95</td>
+                </tr>
+                <tr className="bg-background">
+                  <td className="px-5 py-4 font-medium">Wilson → Out of Town Hotel</td>
+                  <td className="text-right px-5 py-4 font-bold text-primary">$130</td>
+                </tr>
+                <tr className="bg-muted/30">
+                  <td className="px-5 py-4 font-medium">Dinner Disposal</td>
+                  <td className="text-right px-5 py-4 font-bold text-primary">$140</td>
+                </tr>
+                <tr className="bg-background">
+                  <td className="px-5 py-4 font-medium">Half Day Disposal (up to 6 hrs)</td>
+                  <td className="text-right px-5 py-4 font-bold text-primary">$200</td>
+                </tr>
+                <tr className="bg-muted/30">
+                  <td className="px-5 py-4 font-medium">Full Day Town Disposal (max 9 hrs & 120 kms)</td>
+                  <td className="text-right px-5 py-4 font-bold text-primary">$260</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-muted-foreground mt-4 text-center">
+            Peak season rates apply 01 Jul–30 Sep 2027 & 20 Dec 2027–02 Jan 2028.
+            Language-speaking guides (German, Spanish, Japanese, French): +$25/day.
+            Wheelchair ramp supplement: +$50/day. Photographic conversion supplement: +$50/day.
           </p>
         </div>
       </section>
