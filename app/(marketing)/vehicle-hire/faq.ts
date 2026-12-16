@@ -152,7 +152,7 @@ export function buildFAQSchema() {
 /** Build metadata for the page (title, description, etc). */
 export function buildVehicleHireMetadata(): Metadata {
   return buildPageMetadata({
-    title: "Toyota Land Cruiser Safari Hire Kenya | 4x4 Vehicle Rental",
+    title: "Toyota Land Cruiser Safari Hire Kenya | Nairobi-Based 4x4 Rentals",
     description: "Toyota Land Cruiser 4x4 safari hire in Kenya from $80/day. Open roof game viewing, driver or self-drive. Best for Masai Mara, Amboseli & Tsavo. Book with WhatsApp.",
     path: "/vehicle-hire",
     image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
