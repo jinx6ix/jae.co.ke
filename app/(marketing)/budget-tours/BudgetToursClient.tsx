@@ -39,18 +39,9 @@ export default function BudgetToursClient() {
 
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {tours.map((tour) => (
-            <TourCard 
-              key={tour.id} 
-              tour={{
-                ...tour,
-                currency: "USD",
-                region: "East Africa",
-                metaTitle: tour.title,
-                location: tour.country,
-                checkInText: tour.departure,
-                tags: tour.keywords?.slice(0, 4) ?? [],
-                difficulty: "Moderate",
-              } as any}
+            <TourCard
+              key={tour.id}
+              tour={tour as any}
             />
           ))}
         </div>
