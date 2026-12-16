@@ -182,6 +182,9 @@ export default async function TourOperatorsPage() {
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-orange/10 border border-brand-orange/30 text-brand-orange text-xs font-semibold tracking-wider uppercase mb-6">
             <Check className="h-3 w-3" /> KATO & KWS Certified
           </div>
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-orange/10 border border-brand-orange/30 text-brand-orange text-xs font-semibold tracking-wider uppercase mb-6">
+            <Shield className="h-3 w-3" /> TRA Class C License · Expires Dec 2026
+          </div>
           <h1 id="hero-heading" className="mb-6 font-serif text-5xl md:text-7xl font-bold text-white tracking-tight leading-tight">
             Tour Operators in Kenya
             <br />
@@ -378,6 +381,10 @@ export default async function TourOperatorsPage() {
               <div className="flex flex-col md:flex-row gap-6 items-start">
                 <dt className="md:w-1/3 font-semibold text-brand-dark">Accessible fleet</dt>
                 <dd className="text-muted-foreground">Hydraulic lift vehicles for wheelchair users, with medical-grade restraints and trained guides.</dd>
+              </div>
+              <div className="flex flex-col md:flex-row gap-6 items-start">
+                <dt className="md:w-1/3 font-semibold text-brand-dark">TRA Class C License</dt>
+                <dd className="text-muted-foreground">Licensed by the Tourism Regulatory Authority of Kenya, valid through 31 December 2026.</dd>
               </div>
               <div className="flex flex-col md:flex-row gap-6 items-start">
                 <dt className="md:w-1/3 font-semibold text-brand-dark">East Africa coverage</dt>

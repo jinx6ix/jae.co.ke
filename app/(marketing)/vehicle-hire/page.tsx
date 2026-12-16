@@ -19,7 +19,7 @@ import VehicleCard from "./VehicleCard"
 import { vehicleHireFAQs, buildFAQSchema } from "./faq"
 import {
   MapPin, Shield, Clock, PhoneCall, Star, CheckCircle,
-  ChevronRight, ArrowRight,
+  ChevronRight, ArrowRight, Car,
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
@@ -561,6 +561,70 @@ const faqItems = vehicleHireFAQs
             </Link>{" "}
             for cross-border permit pricing.
           </p>
+        </div>
+      </section>
+
+      {/* ── COMBINE WITH SAFARI ────────────────────────────────────────────── */}
+      <section className="py-16 bg-background" aria-labelledby="combine-heading">
+        <div className="container mx-auto px-4 max-w-5xl">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <span className="inline-block text-xs uppercase tracking-wider text-primary mb-4">
+              Combine Your Vehicle Hire With a Safari
+            </span>
+            <h2 id="combine-heading" className="text-3xl md:text-4xl font-bold mb-4 text-center">
+              Vehicle Hire + Safari Package
+            </h2>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              Hire a 4x4 safari vehicle from Nairobi and pair it with a guided day safari to Masai Mara or Amboseli. Perfect for short-stay travellers.
+            </p>
+          </div>
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all flex flex-col items-center text-center">
+              <div className="flex items-center justify-center w-16 h-16 rounded-full bg-amber-50 mb-4 text-amber-600">
+                <MapPin className="h-8 w-8" />
+              </div>
+              <h3 className="font-bold mb-3">1-Day Maasai Mara Safari</h3>
+              <p className="text-sm text-muted-foreground mb-4">
+                Full-day game drive from Nairobi with Big Five spotting.
+              </p>
+              <Link
+                href="/tours/from-nairobi-maasai-mara-1-day-safari"
+                className="flex items-center gap-2 text-primary text-sm font-semibold hover:underline"
+              >
+                Book 1-Day Maasai Mara <ArrowRight className="ml-1 h-4 w-4" />
+              </Link>
+            </div>
+            <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all flex flex-col items-center text-center">
+              <div className="flex items-center justify-center w-16 h-16 rounded-full bg-green-50 mb-4 text-emerald-600">
+                <MapPin className="h-8 w-8" />
+              </div>
+              <h3 className="font-bold mb-3">1-Day Amboseli Safari</h3>
+              <p className="text-sm text-muted-foreground mb-4">
+                Elephant viewing with Mount Kilimanjaro views.
+              </p>
+              <Link
+                href="/tours/1-day-amboseli-safari-from-nairobi"
+                className="flex items-center gap-2 text-primary text-sm font-semibold hover:underline"
+              >
+                Book Amboseli Day Trip <ArrowRight className="ml-1 h-4 w-4" />
+              </Link>
+            </div>
+            <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all flex flex-col items-center text-center">
+              <div className="flex items-center justify-center w-16 h-16 rounded-full bg-blue-50 mb-4 text-blue-600">
+                <Car className="h-8 w-8" />
+              </div>
+              <h3 className="font-bold mb-3">4x4 Vehicle + Driver</h3>
+              <p className="text-sm text-muted-foreground mb-4">
+                Private safari vehicle with driver-guide for multi-day circuits.
+              </p>
+              <Link
+                href="/vehicle-hire"
+                className="flex items-center gap-2 text-primary text-sm font-semibold hover:underline"
+              >
+                Browse Safari Vehicles <ArrowRight className="ml-1 h-4 w-4" />
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 

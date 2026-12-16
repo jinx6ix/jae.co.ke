@@ -152,16 +152,18 @@ export function buildFAQSchema() {
 /** Build metadata for the page (title, description, etc). */
 export function buildVehicleHireMetadata(): Metadata {
   return buildPageMetadata({
-    title: "Safari Vehicle Hire Kenya | 4x4 Safari Vehicle Rental",
-    description: "Hire safari vehicles in Kenya from $80/day. Toyota Land Cruisers, safari vans & 4x4s for Masai Mara, Amboseli, Tsavo. Driver or self-drive. Free Nairobi pickup.",
+    title: "Toyota Land Cruiser Safari Hire Kenya | 4x4 Vehicle Rental",
+    description: "Toyota Land Cruiser 4x4 safari hire in Kenya from $80/day. Open roof game viewing, driver or self-drive. Best for Masai Mara, Amboseli & Tsavo. Book with WhatsApp.",
     path: "/vehicle-hire",
     image: "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
-    imageAlt: "Safari vehicle hire fleet - JaeTravel Expeditions",
+    imageAlt: "Toyota Land Cruiser safari vehicle hire fleet - JaeTravel Expeditions",
     keywords: [
-      "safari vehicle hire Kenya",
+      "toyota land cruiser safari hire Kenya",
+      "toyota land cruiser safari",
       "4x4 safari vehicle rental",
       "Land Cruiser hire Kenya",
       "safari van hire East Africa",
+      "tourist vehicle price Kenya",
       "JaeTravel Expeditions",
     ],
   })
