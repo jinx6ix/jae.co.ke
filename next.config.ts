@@ -124,6 +124,10 @@ const nextConfig: NextConfig = {
       // ── Consolidated Destination Routes (301 -> /destinations) ──
       { source: '/destination', destination: '/destinations', permanent: true },
       { source: '/destination/:country', destination: '/destinations/:country', permanent: true },
+      { source: '/destinations/amboseli', destination: '/destinations/kenya', permanent: true },
+      { source: '/destinations/serengeti', destination: '/destinations/tanzania', permanent: true },
+      { source: '/destinations/tsavo', destination: '/destinations/kenya', permanent: true },
+      { source: '/destinations/lake-nakuru', destination: '/destinations/kenya', permanent: true },
 
       // ── Consolidated Vehicle Hire Routes (301 -> /vehicle-hire) ──
       { source: '/vehicles', destination: '/vehicle-hire', permanent: true },

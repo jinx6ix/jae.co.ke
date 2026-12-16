@@ -107,6 +107,7 @@ export const DESC_MIN = 120
  * that way deliberately); otherwise we append the brand and trim.
  */
 export function buildTitle(title: string, brand = "JaeTravel Expeditions"): string {
+  if (!title || typeof title !== "string") return brand
   const clean = title.trim().replace(/\s+/g, " ")
   if (clean.length <= TITLE_MAX && clean.length >= TITLE_MIN) return clean
   if (clean.length > TITLE_MAX) {
@@ -135,6 +136,9 @@ export function buildTitle(title: string, brand = "JaeTravel Expeditions"): stri
 
 /** Build a meta description that fits the 120-155 character window. */
 export function buildDescription(description: string): string {
+  if (!description || typeof description !== "string") {
+    return "Plan your East Africa safari with Nairobi-based JaeTravel Expeditions today."
+  }
   let clean = description.trim().replace(/\s+/g, " ")
   if (clean.length < DESC_MIN) {
     const suffix = " Plan your East Africa safari with Nairobi-based JaeTravel Expeditions today."

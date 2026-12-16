@@ -286,12 +286,12 @@ const jsonLd = {
             </div>
 
             {/* Main heading - elegant split */}
-            <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-light leading-none mb-8 text-gray-900 tracking-tight">
+            <h2 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-light leading-none mb-8 text-gray-900 tracking-tight">
               {CONFIG.h1}
               <span className="block text-emerald-600 text-4xl sm:text-5xl md:text-6xl mt-4 font-medium">
                 {CONFIG.h1Sub}
               </span>
-            </h1>
+            </h2>
 
             {/* Subtitle - elegant */}
             <p className="text-xl md:text-2xl text-gray-600 font-light max-w-4xl mx-auto mb-16 leading-relaxed">

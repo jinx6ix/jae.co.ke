@@ -148,15 +148,16 @@ interface PageProps {
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-  const service = services[params.id as keyof typeof services]
-  
+  const { id } = await params
+  const service = services[id as keyof typeof services]
+ 
   if (!service) {
     return {
       title: "Service Not Found"
     }
   }
 
-  const pagePath = `/services/${params.id}`
+  const pagePath = `/services/${id}`
   return buildPageMetadata({
     title: `${service.title} | East Africa Transportation`,
     description: `${service.description}. Professional ${service.title.toLowerCase()} services across Kenya, Tanzania, Rwanda and Uganda. Book online today.`,
@@ -167,8 +168,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   })
 }
 
-export default function ServiceDetailPage({ params }: PageProps) {
-  const service = services[params.id as keyof typeof services]
+export default async function ServiceDetailPage({ params }: PageProps) {
+  const { id } = await params
+  const service = services[id as keyof typeof services]
   const IconComponent = service?.icon || Car
 
   if (!service) {

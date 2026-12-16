@@ -56,6 +56,9 @@ export default async function GalleryPage() {
           <div className="mt-3">
             <PageDate publishedAt="2024-03-01" updatedAt="2027-12-09" />
           </div>
+          <h1 className="mt-8 text-3xl md:text-4xl font-bold font-serif text-center md:text-left text-gray-900">
+            Safari Photo &amp; Video Gallery
+          </h1>
         </div>
       </div>
 

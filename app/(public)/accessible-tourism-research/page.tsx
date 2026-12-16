@@ -26,9 +26,9 @@ const URL = BASE_URL + PATH;
 const NOW = '2027-11-27';
 
 export const metadata: Metadata = {
-  title: 'Accessible Tourism Research Kenya | Verified Accessibility Data',
+  title: 'Accessible Tourism Research Kenya',
   description:
-    'Evidence-based research on wheelchair access in the Kenya safari ecosystem. Verified accessibility data for national parks, lodges, vehicles, and tour operators.',
+    'Evidence-based research on wheelchair access in the Kenya safari ecosystem. Verified accessibility data for national parks, lodges, and tour operators.',
   keywords: [
     'accessible tourism research Kenya',
     'wheelchair access Kenya safari',

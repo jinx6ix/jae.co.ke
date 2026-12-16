@@ -60,11 +60,59 @@ export interface LiveReviews {
  * GOOGLE_PLACES_API_KEY is set and the API is reachable.
  */
 export async function getLiveReviews(): Promise<LiveReviews> {
-  const google = await getGooglePlace()
+  try {
+    const google = await getGooglePlace()
 
-  if (!google) {
-    // No key, no reachable API, or an unusable place id. Fall back to
-    // the static figures entirely.
+    if (!google) {
+      // No key, no reachable API, or an unusable place id. Fall back to
+      // the static figures entirely.
+      return {
+        reviews: getStaticReviews(),
+        sourceRatings: STATIC_SOURCE_RATINGS,
+        overall: getStaticOverallRating(),
+        hasGoogleReviewText: false,
+        hasGoogleProfile: false,
+      }
+    }
+
+    const sourceRatings: SourceRating[] = STATIC_SOURCE_RATINGS.map((source) =>
+      source.source === "google"
+        ? {
+            ...source,
+            rating: google.rating,
+            reviewCount: google.userRatingCount,
+            // The live profile's own Maps page is a better link than a
+            // text search.
+            profileUrl: google.mapsUrl,
+            hasReviewText: google.reviews.length > 0,
+          }
+        : source
+    )
+
+    const reviews = [...getStaticReviews(), ...google.reviews].sort((a, b) =>
+      b.date.localeCompare(a.date)
+    )
+
+    let weighted = 0
+    let count = 0
+    for (const source of sourceRatings) {
+      weighted += source.rating * source.reviewCount
+      count += source.reviewCount
+    }
+
+    return {
+      reviews,
+      sourceRatings,
+      overall: {
+        rating: count > 0 ? Number((weighted / count).toFixed(1)) : 0,
+        reviewCount: count,
+      },
+      hasGoogleReviewText: google.reviews.length > 0,
+      hasGoogleProfile: true,
+    }
+  } catch (error) {
+    // Never let a reviews fetch take down a page.
+    console.warn("[getLiveReviews] Unexpected error, falling back to static data:", error instanceof Error ? error.message : error)
     return {
       reviews: getStaticReviews(),
       sourceRatings: STATIC_SOURCE_RATINGS,
@@ -72,42 +120,6 @@ export async function getLiveReviews(): Promise<LiveReviews> {
       hasGoogleReviewText: false,
       hasGoogleProfile: false,
     }
-  }
-
-  const sourceRatings: SourceRating[] = STATIC_SOURCE_RATINGS.map((source) =>
-    source.source === "google"
-      ? {
-          ...source,
-          rating: google.rating,
-          reviewCount: google.userRatingCount,
-          // The live profile's own Maps page is a better link than a
-          // text search.
-          profileUrl: google.mapsUrl,
-          hasReviewText: google.reviews.length > 0,
-        }
-      : source
-  )
-
-  const reviews = [...getStaticReviews(), ...google.reviews].sort((a, b) =>
-    b.date.localeCompare(a.date)
-  )
-
-  let weighted = 0
-  let count = 0
-  for (const source of sourceRatings) {
-    weighted += source.rating * source.reviewCount
-    count += source.reviewCount
-  }
-
-  return {
-    reviews,
-    sourceRatings,
-    overall: {
-      rating: count > 0 ? Number((weighted / count).toFixed(1)) : 0,
-      reviewCount: count,
-    },
-    hasGoogleReviewText: google.reviews.length > 0,
-    hasGoogleProfile: true,
   }
 }
 

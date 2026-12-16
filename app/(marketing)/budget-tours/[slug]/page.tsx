@@ -118,7 +118,7 @@ export default async function TourDetailPage(props: Props) {
         "@id": `${absoluteUrl}#product`,
         "name": tour.title,
         "image": absoluteImageUrl,
-        "description": tour.longDescription.substring(0, 500) + "...",
+        "description": tour.longDescription ? tour.longDescription.substring(0, 500) + "..." : tour.description,
         "sku": tour.id,
         "brand": {
           "@type": "Brand",
