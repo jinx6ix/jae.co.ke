@@ -8,44 +8,7 @@ import JsonLd from "@/components/JsonLd";
 const aboutPageSchema = {
   "@context": "https://schema.org",
   "@graph": [
-    // 1. Organization + LocalBusiness (combined for rich results + stars + trust signals)
-    {
-      "@type": ["Organization", "LocalBusiness"],
-      "@id": "https://www.jaetravel.co.ke/#organization",
-      "name": "Jae Travel Expeditions",
-      "url": "https://www.jaetravel.co.ke",
-      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
-      "description": "Award-winning accessible & sustainable safari operator in Kenya, Tanzania, Rwanda & Uganda since 2008. Specializing in wheelchair-friendly safaris and responsible tourism.",
-      "telephone": "+254726485228",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "KE"
-      },
-      "foundingDate": "2008",
-      "founder": {
-        "@type": "Person",
-        "name": "James Kimani"
-      },
-      "award": [
-        "Kenya Tourism Award – Accessible Tourism 2023",
-        "World Travel Awards – Africa's Responsible Tourism 2024",
-        "TripAdvisor Travelers' Choice 2020–2025"
-      ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "bestRating": "5",
-        "reviewCount": "21"
-      },
-      "makesOffer": {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Wheelchair Accessible Safari Tours & Vehicle Hire",
-          "description": "Customized accessible safaris and adapted 4x4 vehicle rentals across East Africa."
-        }
-      }
-    },
+
 
     // 2. WebSite
     {

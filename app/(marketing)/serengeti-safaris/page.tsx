@@ -88,38 +88,7 @@ export const metadata: Metadata = buildPageMetadata({
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "TravelAgency",
-      "@id": "https://www.jaetravel.co.ke/#organization",
-      name: "Jae Travel Expeditions",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "Karen Roundabout",
-        addressLocality: "Nairobi",
-        addressRegion: "Nairobi County",
-        addressCountry: "KE",
-      },
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: "-1.3198",
-        longitude: "36.7073",
-      },
-      telephone: "+254726485228",
-      email: "info@jaetravel.co.ke",
-      sameAs: [
-        "https://www.facebook.com/jaetravel",
-        "https://www.instagram.com/jaetravel",
-        "https://twitter.com/jaetravel",
-      ],
-      priceRange: "$$$",
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.9",
-        reviewCount: "1200",
-        bestRating: "5",
-        worstRating: "1",
-      },
-    },
+
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/serengeti-safaris#product",

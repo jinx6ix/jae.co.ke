@@ -163,7 +163,7 @@ const faqSchema = {
 export default async function TourOperatorsPage() {
   return (
     <>
-      <JsonLd id="org-schema" data={organizationSchema} />
+
       <JsonLd id="website-schema" data={webSiteSchema} />
       <JsonLd id="webpage-schema" data={webPageSchema} />
       <JsonLd id="breadcrumb-schema" data={breadcrumbSchema} />

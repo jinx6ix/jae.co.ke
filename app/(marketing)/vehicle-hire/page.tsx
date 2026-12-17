@@ -34,7 +34,7 @@ async function StructuredData() {
   const autoRentalSchema = {
     "@context": "https://schema.org",
     "@type": "AutoRental",
-    "@id": `${BASE_URL}#organization`,
+    "@id": `${BASE_URL}/vehicle-hire#organization`,
     name: "Jae Travel Expeditions",
     description:
       "Kenya's premier safari vehicle hire company offering 4x4 Land Cruisers, safari vans, luxury vehicles and accessible safari vehicles for self-drive and guided safaris across Kenya, Tanzania, Uganda and Rwanda.",
@@ -110,12 +110,7 @@ async function StructuredData() {
         },
       })),
     },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: 4.9,
-      reviewCount: 21,
-      bestRating: 5,
-    },
+
     sameAs: [
       "https://www.facebook.com/jaetravel",
       "https://www.instagram.com/jaetravel",

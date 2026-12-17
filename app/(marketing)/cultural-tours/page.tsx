@@ -90,24 +90,7 @@ export const metadata: Metadata = buildPageMetadata({
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "TravelAgency",
-      "@id": "https://www.jaetravel.co.ke/#organization",
-      name: "Jae Travel Expeditions",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "Karen Roundabout",
-        addressLocality: "Nairobi",
-        addressRegion: "Nairobi County",
-        addressCountry: "KE",
-      },
-      telephone: "+254726485228",
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.9",
-        reviewCount: "1200",
-      },
-    },
+
     {
       "@type": "Product",
       "@id": "https://www.jaetravel.co.ke/cultural-tours#product",

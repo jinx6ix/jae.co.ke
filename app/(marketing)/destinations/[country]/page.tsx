@@ -42,67 +42,7 @@ function generateDestinationSchema(destination: typeof destinations[0]) {
   return {
     "@context": "https://schema.org",
     "@graph": [
-      // 1. Organization + LocalBusiness (with aggregateRating & individual reviews)
-      {
-        "@type": ["Organization", "LocalBusiness"],
-        "@id": "https://www.jaetravel.co.ke/#organization",
-        "name": "Jae Travel Expeditions",
-        "url": "https://www.jaetravel.co.ke",
-        "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
-        "telephone": "+254726485228",
-        "description": "East Africa’s leading operator of wheelchair-accessible, sustainable safaris in Kenya, Tanzania, Rwanda, and Uganda.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "bestRating": "5",
-          "reviewCount": 15
-        },
-        // Individual reviews – Google can display rich stars + review snippets
-        "review": [
-          {
-            "@type": "Review",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "David Chen"
-            },
-            "datePublished": "2025-08-20",
-            "reviewBody": `Our safari in ${destination.name} was absolutely breathtaking! Jae Travel's guides knew every corner of the park, and the accessibility features were flawless. Highly recommend!`
-          },
-          {
-            "@type": "Review",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Sarah Johnson"
-            },
-            "datePublished": "2025-07-15",
-            "reviewBody": `Amazing experience exploring ${destination.name} with Jae Travel! Professional team, comfortable transport, and incredible wildlife sightings. Everything was perfectly organized.`
-          },
-          {
-            "@type": "Review",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Michael Thompson"
-            },
-            "datePublished": "2025-09-05",
-            "reviewBody": `Jae Travel delivered an unforgettable trip to ${destination.name}! The best guides, stunning scenery, and seamless planning. Best safari company in East Africa!`
-          }
-        ]
-      },
+
 
       // 2. Main Place entity (optimized for rich Place results)
       {

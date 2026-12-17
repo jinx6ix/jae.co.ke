@@ -69,29 +69,8 @@ export const metadata: Metadata = buildPageMetadata({
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    // 1. Organization
-    {
-      "@type": "TravelAgency",
-      "@id": "https://www.jaetravel.co.ke/#organization",
-      name: "Jae Travel Expeditions",
-      url: "https://www.jaetravel.co.ke",
-      logo: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
-      description: "East Africa safari tours specializing in gorilla trekking, wildlife safaris and accessible travel across Kenya, Uganda, Rwanda and Tanzania.",
-      telephone: "+254726485228",
-      email: "info@jaetravel.co.ke",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "Karen Roundabout",
-        addressLocality: "Nairobi",
-        addressRegion: "Nairobi County",
-        addressCountry: "KE"
-      },
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.9",
-        reviewCount: "1200"
-      }
-    },
+
+
 
     // 2. BreadcrumbList
     {

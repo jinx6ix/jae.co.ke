@@ -24,18 +24,7 @@ export const metadata: Metadata = buildPageMetadata({
 const contactPageSchema = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": ["Organization", "LocalBusiness"],
-      "@id": "https://www.jaetravel.co.ke/#organization",
-      "name": "Jae Travel Expeditions",
-      "url": "https://www.jaetravel.co.ke",
-      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
-      "telephone": "+254726485228",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "KE"
-      }
-    },
+
     {
       "@type": "ContactPage",
       "@id": "https://www.jaetravel.co.ke/contact/#webpage",

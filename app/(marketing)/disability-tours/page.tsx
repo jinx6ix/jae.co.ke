@@ -187,52 +187,7 @@ export const metadata: Metadata = buildPageMetadata({
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": ["Organization", "LocalBusiness"],
-      "@id": "https://www.jaetravel.co.ke/#organization",
-      "name": "Jae Travel Expeditions – Wheelchair Accessible Safari Kenya 2027",
-      "url": "https://www.jaetravel.co.ke",
-      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
-      "description":
-        "East Africa's #1 specialist in wheelchair accessible safaris Kenya 2027 – German hydraulic lift vehicles (400kg), barrier-free lodges, disability-trained guides for Masai Mara, Serengeti, and gorilla trekking.",
-      "telephone": "+254726485228",
-      "email": "info@jaetravel.co.ke",
-      "address": { "@type": "PostalAddress", "addressCountry": "KE" },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday",
-        ],
-        "opens": "08:00",
-        "closes": "18:00",
-      },
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+254726485228",
-          "contactType": "Customer Service",
-          "availableLanguage": ["English", "Swahili"],
-          "areaServed": ["KE", "TZ", "RW", "UG"],
-        },
-        {
-          "@type": "ContactPoint",
-          "telephone": "+254726485228",
-          "contactType": "WhatsApp",
-          "url": "https://wa.me/254726485228",
-        },
-      ],
-      "sameAs": [
-        "https://www.facebook.com/JaeTravelExpeditions",
-        "https://www.instagram.com/JaeTravelExpeditions",
-        "https://wa.me/254726485228",
-      ],
-    },
+
     {
       "@type": "WebSite",
       "@id": "https://www.jaetravel.co.ke/#website",

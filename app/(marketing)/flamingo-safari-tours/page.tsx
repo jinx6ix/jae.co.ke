@@ -94,41 +94,7 @@ export const metadata: Metadata = buildPageMetadata({
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "TravelAgency",
-      "@id": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/#organization",
-      name: "Jae Travel Expeditions",
-      url: "https://www.jaetravel.co.ke",
-      logo: "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
-      sameAs: [
-        "https://www.facebook.com/jaetravel",
-        "https://www.instagram.com/jaetravel",
-        "https://twitter.com/jaetravel",
-      ],
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "Karen Roundabout",
-        addressLocality: "Nairobi",
-        addressRegion: "Nairobi County",
-        addressCountry: "KE",
-      },
-      telephone: "+254****5228",
-      email: "info@jaetravel.co.ke",
-      description: "Jae Travel Expeditions is a Kenya-based safari tour operator specializing in flamingo safaris, wildlife tours, and accessible travel experiences across East Africa since 2015.",
-      contactPoint: {
-        "@type": "ContactPoint",
-        telephone: "+254-726-485-228",
-        contactType: "customer service",
-        availableLanguage: ["English", "Swahili"],
-      },
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.9",
-        reviewCount: "1200",
-        bestRating: "5",
-        worstRating: "1",
-      },
-    },
+
     {
       "@type": "Product",
       "@id": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/flamingo-safari-tours#product",

@@ -17,76 +17,8 @@ import JsonLd from "@/components/JsonLd"
 const destinationsSchema = {
   "@context": "https://schema.org",
   "@graph": [
-    // 1. Organization + LocalBusiness (with aggregateRating & individual reviews for rich stars)
-    {
-      "@type": ["Organization", "LocalBusiness"],
-      "@id": "https://www.jaetravel.co.ke/#organization",
-      "name": "Jae Travel Expeditions",
-      "url": "https://www.jaetravel.co.ke",
-      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
-      "telephone": "+254726485228",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "KE",
-        "addressLocality": "Nairobi",
-        "postalCode": "00100",
-        "streetAddress": "123 Safari Lane",
-        "email": "info@jaetravel.co.ke",
-        "telephone": "+254726485228"
-      },
-      "description": "East Africa’s leading operator of wheelchair-accessible, sustainable safaris in Kenya, Tanzania, Rwanda, and Uganda.",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": 15
-      },
-      // Individual reviews – Google can display these as rich snippets + star ratings
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "David Chen"
-          },
-          "datePublished": "2025-08-20",
-          "reviewBody": "Jae Travel took us to the best East Africa destinations — Masai Mara, Serengeti, and Volcanoes National Park. Everything was perfectly planned, accessible, and unforgettable!"
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Sarah Johnson"
-          },
-          "datePublished": "2025-07-15",
-          "reviewBody": "Amazing multi-country safari with Jae Travel! From gorilla trekking in Rwanda to the Great Migration in Tanzania — the guides and logistics were outstanding. Highly recommend!"
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Michael Thompson"
-          },
-          "datePublished": "2025-09-05",
-          "reviewBody": "Jae Travel showed us the true beauty of East Africa — Serengeti, Bwindi, Zanzibar, and more. Professional, safe, and truly accessible. Best safari company we've ever used!"
-        }
-      ]
-    },
+
+
 
     // 2. WebSite
     {
