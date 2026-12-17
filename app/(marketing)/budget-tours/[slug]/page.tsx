@@ -2,6 +2,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs"
 import { buildPageMetadata } from "@/lib/page-seo"
 import { ReviewsSlider } from "@/components/ReviewsSlider"
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
+import { ORGANIZATION_ID } from "@/lib/schema"
 // app/budget-tours/[slug]/page.tsx
 import type { Metadata, ResolvingMetadata } from "next";
 import Script from "next/script";
@@ -132,11 +133,7 @@ export default async function TourDetailPage(props: Props) {
           "priceValidUntil": "2027-12-31",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/NewCondition",
-          "seller": {
-            "@type": "Organization",
-            "name": "JaeTravel Expeditions",
-            "url": "https://www.jaetravel.co.ke"
-          }
+          "seller": { "@id": ORGANIZATION_ID },
         },
         "aggregateRating": {
           "@type": "AggregateRating",
@@ -205,11 +202,7 @@ export default async function TourDetailPage(props: Props) {
           "name": `Day ${day.day}: ${day.title}`,
           "description": day.content
         })),
-        "provider": {
-          "@type": "Organization",
-          "name": "JaeTravel Expeditions",
-          "url": "https://www.jaetravel.co.ke"
-        },
+        "provider": { "@id": ORGANIZATION_ID },
         "duration": tour.duration,
         "startLocation": {
           "@type": "Place",

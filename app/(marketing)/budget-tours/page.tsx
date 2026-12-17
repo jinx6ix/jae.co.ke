@@ -3,6 +3,7 @@ import { buildReviewsArraySchema, buildAggregateRatingSchema } from "@/lib/revie
 import { ReviewsSlider } from "@/components/ReviewsSlider"
 import { buildPageMetadata } from "@/lib/page-seo"
 import { AllPageSEOSchema } from "@/components/AllPageSEOSchema"
+import { ORGANIZATION_ID } from "@/lib/schema"
 import { getLiveReviews } from "@/lib/reviews-live"
 // app/budget-tours/page.tsx
 import type { Metadata } from "next";
@@ -99,53 +100,6 @@ const schema = {
         "addressCountry": "KE",
         "addressLocality": "Masai Mara"
       }
-    },
-
-    // 2. Organization + LocalBusiness (with aggregateRating & individual reviews for rich stars)
-    {
-      "@type": ["Organization", "LocalBusiness"],
-      "@id": "https://www.jaetravel.co.ke/#organization",
-      "name": "JaeTravel Expeditions",
-      "description": "Professional Kenya tour operator specializing in budget safaris, cheap safaris in Kenya, budget tours in Kenya, and unforgettable safari experiences",
-      "url": "https://www.jaetravel.co.ke",
-      "logo": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/logo.png",
-      "telephone": "+254726485228",
-      "email": "info@jaetravel.co.ke",
-      "priceRange": "$$",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Nairobi",
-        "postalCode": "00100",
-        "addressCountry": "KE",
-        "addressLocality": "Nairobi"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+254726485228",
-        "contactType": "customer service",
-        "areaServed": "KE",
-        "availableLanguage": ["English", "Swahili"]
-      },
-      "sameAs": [
-        "https://www.facebook.com/jaetravelexpeditions",
-        "https://www.instagram.com/jaetravel",
-        "https://twitter.com/jaetravelke"
-      ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": 15
-      },
-    },
-
-    // 3. WebSite
-    {
-      "@type": "WebSite",
-      "@id": "https://www.jaetravel.co.ke/#website",
-      "url": "https://www.jaetravel.co.ke",
-      "name": "JaeTravel Expeditions - Kenya Tour Operator",
-      "publisher": { "@id": "https://www.jaetravel.co.ke/#organization" }
     },
 
     // 4. WebPage
@@ -297,21 +251,18 @@ const schema = {
       ]
     },
 
-    // 9. VideoObject Schema
+    // 9. VideoObject Schema — real video from the JaeTravel YouTube channel
     {
       "@type": "VideoObject",
       "@id": `${absoluteUrl}#video`,
-      "name": "Budget Safari in Masai Mara - Wildebeest Migration Highlights",
-      "description": "Experience the thrill of witnessing the Great Wildebeest Migration on a budget safari in Kenya. See lions, leopards, and river crossings.",
-      "thumbnailUrl": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.com/migration-thumb.jpg",
-      "uploadDate": "2025-01-01T00:00:00Z",
+      "name": "Experience the Great Migration in Kenya's Maasai Mara. Witness the Big Five",
+      "description": "MaasaiMara ##KenyaSafaris ##GreatMigration.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/D9oM9bJAs9U/maxresdefault.jpg",
+      "uploadDate": "2026-08-06T00:00:00Z",
       "duration": "PT2M30S",
-      "contentUrl": "https://www.jaetravel.co.ke/videos/budget-safari-masai-mara.mp4",
-      "embedUrl": "https://www.youtube.com/embed/budget-safari-id",
-      "publisher": {
-        "@type": "Organization",
-        "name": "JaeTravel Expeditions"
-      }
+      "contentUrl": "https://www.youtube.com/watch?v=D9oM9bJAs9U",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/D9oM9bJAs9U",
+      "publisher": { "@id": ORGANIZATION_ID },
     }
   ]
 };
