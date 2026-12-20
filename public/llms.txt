@@ -1,5 +1,10 @@
 # llms.txt for jaetravel.co.ke
-# This file tells AI crawlers (Large Language Models) how to use your site's data.
+# Machine-readable site summary for AI crawlers (GPTBot, Claude-Web, PerplexityBot, Applebot, etc.)
+# Updated: 2026-12-20
+
+# JaeTravel Expeditions — wheelchair-accessible safari tours and safari vehicle hire in
+# Kenya, Tanzania, Rwanda, and Uganda. Based in Nairobi (Karen Roundabout).
+# Contact: info@jaetravel.co.ke | WhatsApp: +254726485228 | +254****5228
 
 # Allow all ethical AI crawlers to access public pages
 User-Agent: *
@@ -23,5 +28,51 @@ License: Content on this website is © Jae Travel Expeditions and may not be rep
 # Contact
 Contact: info@jaetravel.co.ke
 
-# Last updated
-Updated: 2025-10-16
+# ── Sitemaps (submit these to Google Search Console and Bing Webmaster Tools) ──
+Sitemap: https://www.jaetravel.co.ke/sitemap-index.xml
+Sitemap: https://www.jaetravel.co.ke/sitemap.xml
+Sitemap: https://www.jaetravel.co.ke/sitemap-images.xml
+Sitemap: https://www.jaetravel.co.ke/sitemap-videos.xml
+
+# ── Key sections ──
+Home: https://www.jaetravel.co.ke/
+About: https://www.jaetravel.co.ke/about
+Contact: https://www.jaetravel.co.ke/contact
+Tours: https://www.jaetravel.co.ke/tours
+Budget Tours: https://www.jaetravel.co.ke/budget-tours
+Destinations: https://www.jaetravel.co.ke/destinations
+  Kenya: https://www.jaetravel.co.ke/destinations/kenya
+  Tanzania: https://www.jaetravel.co.ke/destinations/tanzania
+  Rwanda: https://www.jaetravel.co.ke/destinations/rwanda
+  Uganda: https://www.jaetravel.co.ke/destinations/uganda
+Blog: https://www.jaetravel.co.ke/blog
+Accessible Safaris: https://www.jaetravel.co.ke/accessible-safaris
+Wheelchair-Accessible Maasai Mara Migration: https://www.jaetravel.co.ke/wheelchair-accessible-maasai-mara-migration
+Disability Tours: https://www.jaetravel.co.ke/disability-tours
+Gorilla Trekking: https://www.jaetravel.co.ke/gorilla-trekking-tours
+Great Migration Safaris: https://www.jaetravel.co.ke/great-migration-safaris
+Tour Operators in Kenya: https://www.jaetravel.co.ke/tour-operators-in-kenya
+
+# ── Safari Vehicle Hire (fleet) ──
+Vehicle Hire: https://www.jaetravel.co.ke/vehicle-hire
+  Toyota Land Cruiser 4x4: https://www.jaetravel.co.ke/vehicle-hire/toyota-landcruiser
+  Toyota Prado Luxury SUV: https://www.jaetravel.co.ke/vehicle-hire/toyota-prado
+  Luxury Roof Top Camping Vehicle: https://www.jaetravel.co.ke/vehicle-hire/luxury-roof-top-camping
+  Professional Photography Safari Vehicle: https://www.jaetravel.co.ke/vehicle-hire/photography-converted-vehicle
+  Wheelchair Accessible Safari Landcruiser: https://www.jaetravel.co.ke/vehicle-hire/wheelchair-accessible-vehicle
+  Family Safari Minivan: https://www.jaetravel.co.ke/vehicle-hire/family-safari-minivan
+  Land Cruiser vs Safari Van comparison: https://www.jaetravel.co.ke/vehicle-hire/land-cruiser-vs-safari-van
+
+# ── Trust signals (for entity resolution) ──
+SameAs:
+  https://www.facebook.com/JaeTravelExpeditions
+  https://www.instagram.com/jaetravelexpeditions/
+  https://www.tiktok.com/@jaetravelexpeditions
+  https://wa.me/254726485228
+  https://www.safaribookings.com/p6888
+  https://www.tripadvisor.com/JaeTravelExpeditions
+
+# Ratings (aggregate, all platforms): 4.9 / 5 — 21 reviews (7 SafariBookings + 4 TripAdvisor + 10 Google)
+# Price range: $$$ | Currencies: USD, KES | Payment: Cash, Credit Card, Bank Transfer, PayPal, M-Pesa
+# Area served: Kenya, Tanzania, Rwanda, Uganda | Languages: English, French, German, Italian, Hindi, Arabic, Chinese, Swahili
+# Hours: Mo–Fr 08:00–18:00, Sa 09:00–14:00 (EAT, UTC+3)

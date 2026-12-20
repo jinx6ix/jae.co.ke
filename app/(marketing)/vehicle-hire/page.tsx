@@ -33,8 +33,8 @@ async function StructuredData() {
   // 1. AutoRental (LocalBusiness)
   const autoRentalSchema = {
     "@context": "https://schema.org",
-    "@type": "AutoRental",
-    "@id": `${BASE_URL}/vehicle-hire#organization`,
+    "@type": ["AutoRental", "LocalBusiness"],
+    "@id": `${BASE_URL}/vehicle-hire#auto-rental`,
     name: "Jae Travel Expeditions",
     description:
       "Kenya's premier safari vehicle hire company offering 4x4 Land Cruisers, safari vans, luxury vehicles and accessible safari vehicles for self-drive and guided safaris across Kenya, Tanzania, Uganda and Rwanda.",
@@ -64,6 +64,10 @@ async function StructuredData() {
       latitude: -1.2921,
       longitude: 36.8219,
     },
+    // Tie this rental entity to the canonical Organization graph emitted by
+    // BrandShell on every page, so AI crawlers build ONE entity for JaeTravel
+    // instead of two competing Organization nodes.
+    parentOrganization: { "@id": `${BASE_URL}#organization` },
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",

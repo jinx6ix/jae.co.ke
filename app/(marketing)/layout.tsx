@@ -136,6 +136,7 @@ export default async function MarketingLayout({
     >
       <head>
         <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+        <link rel="llms.txt" href="/llms.txt" />
         <link rel="icon" href="/favicon.ico" />
         <link rel="manifest" href="/manifest.json" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
