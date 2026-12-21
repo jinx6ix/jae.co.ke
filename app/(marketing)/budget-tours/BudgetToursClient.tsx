@@ -1,30 +1,23 @@
 // app/budget-tours/BudgetToursClient.tsx
-"use client";
-
+// Server component: the tour grid is rendered on the server so the actual
+// inventory, prices and links are present in the initial HTML for search
+// engines and AI crawlers.
 import { TourCard } from "@/components/tour-card";
 import { budgetTours } from "@/lib/budget-tours-data";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { useState, useEffect } from "react";
 
 export default function BudgetToursClient() {
-    const [tours, setTours] = useState(budgetTours);
-  
-  // Filter tours to only show IDs 1-11
-  useEffect(() => {
-    // Extract numeric part of ID and filter tours 1-11
-    const filteredTours = budgetTours.filter(tour => {
-      // Extract numeric ID from string ID (e.g., "1", "2", "11")
-      const idMatch = tour.id.match(/\d+/);
-      if (idMatch) {
-        const numericId = parseInt(idMatch[0], 10);
-        return numericId >= 1 && numericId <= 11;
-      }
-      return false;
-    });
-    
-    setTours(filteredTours);
-  }, []);
+  // Filter tours to only show IDs 1-11 (server-side so the inventory is in
+  // the initial HTML for search engines and AI crawlers).
+  const tours = budgetTours.filter((tour) => {
+    const idMatch = tour.id.match(/\d+/);
+    if (idMatch) {
+      const numericId = parseInt(idMatch[0], 10);
+      return numericId >= 1 && numericId <= 11;
+    }
+    return false;
+  });
   return (
     <section id="tours" className="py-16 bg-background">
       <div className="container mx-auto px-4">

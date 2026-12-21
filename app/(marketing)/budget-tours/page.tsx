@@ -42,10 +42,14 @@ export const metadata: Metadata = buildPageMetadata({
   title: "Budget Safaris Kenya 2027 | Affordable Tours from $450",
   description: "Discover the best budget safaris in Kenya 2027 across Masai Mara, Nakuru, Naivasha and Amboseli. Affordable group and private safaris from $450.",
   path: "/budget-tours",
+  // Real hero image so og:image resolves to a valid image (not the /api/og route,
+  // which returns HTTP 500 on this Cloudflare/OpenNext deployment).
   image:
-    "/api/og?title=Budget%20Safaris%20Kenya%202027&subtitle=Affordable%20group%20and%20private%20safaris%20to%20Masai%20Mara%2C%20Nakuru%20and%20Amboseli%20from%20%24450",
+    "https://images.jaetravel.co.ke/Migration/DSC03720.jpg",
   imageAlt: "Budget safari tented camp in Masai Mara, Kenya at sunset",
-  availableLocales: ["fr", "de", "it", "hi", "ar", "zh"],
+  // No localized budget-tours routes exist, so do not advertise hreflang
+  // alternates to /fr/budget-tours, /de/budget-tours, etc. — those return
+  // soft-404s via the catch-all and hurt SEO. Self-referencing + x-default only.
   keywords: [
     "budget safaris Kenya 2027", "private safaris Kenya", "tented camps Masai Mara",
     "wildebeest migration safari", "budget safaris Masai Mara", "Masai Mara National Reserve tours",
@@ -176,7 +180,7 @@ const schema = {
             "itemListElement": tour.itinerary?.map((item, i) => ({
               "@type": "ListItem",
               "position": i + 1,
-              "name": item
+              "name": item.title
             })) || []
           },
           "offers": {
