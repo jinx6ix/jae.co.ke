@@ -1084,6 +1084,40 @@ export const blogPosts: BlogPost[] = [
       {
         "question": "Can I see all Big Five in one day?",
         "answer": "It is possible but challenging. A 1-day Masai Mara safari from Nairobi offers good chances for lion, leopard, elephant, and buffalo, but rhino is rare in the Mara. For rhino, add Lake Nakuru to your itinerary."
+      },
+    ]
+  },
+  {
+    "id": "28",
+    "slug": "how-much-is-a-tourist-land-cruiser-in-kenya",
+    "title": "How Much Is a Tourist Land Cruiser in Kenya? Rental & Hire Rates",
+    "excerpt": "Detailed pricing guide for hiring a customized safari Land Cruiser in Kenya, covering daily rental fees, driver allowances, fuel, and park entry.",
+    "content": "## Daily Rates for Tourist Land Cruisers\\n\\nIn Kenya, a fully customized 4x4 Safari Land Cruiser with pop-up roof and heavy-duty suspension typically rents for **$180 to $250 per day** with a professional driver-guide included.\\n\\n## What the Daily Rate Includes\\n- Custom 4x4 Safari Land Cruiser with pop-up photography roof\\n- Professional English-speaking safari driver-guide\\n- Comprehensive commercial passenger insurance\\n- Unlimited game drives within park operating hours\\n- Fuel allowances on standard guided packages\\n- Cooler box and onboard 220V inverter charging sockets\\n\\n## Shared Land Cruiser Safaris\\nIf you prefer not to hire a private vehicle, join our shared departures like the [Masai Mara 3 Days Superior Budget Shared Land Cruiser Safari](/budget-tours/masai-mara-3-days-superior-budget-shared-land-cruiser-safari) from just $730 per person all-inclusive.",
+    "author": "Antony Waititu",
+    "authorSlug": "antony-waititu",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-12-09",
+    "category": "Vehicles",
+    "image": "https://images.jaetravel.co.ke/landcruisers/Land_cruiser.jpeg",
+    "metaTitle": "How Much Is a Tourist Land Cruiser in Kenya? (2027 Rates)",
+    "metaDescription": "How much is a tourist Land Cruiser in Kenya? Explore daily hire rates ($180–$250/day), fuel costs, driver allowances, and full-package safari inclusions.",
+    "keywords": [
+      "how much is a tourist land cruiser in kenya",
+      "safari land cruiser hire cost",
+      "4x4 land cruiser daily rate"
+    ],
+    "relatedTours": [
+      {
+        "id": "wheelchair-accessible-safari-vehicle",
+        "slug": "wheelchair-accessible-safari-vehicle",
+        "title": "Wheelchair Accessible Safari Vehicle",
+        "source": "tours"
+      },
+      {
+        "id": "masai-mara-3-days-superior-budget-shared-land-cruiser-safari",
+        "slug": "masai-mara-3-days-superior-budget-shared-land-cruiser-safari",
+        "title": "Masai Mara 3 Days Superior Budget Shared Land Cruiser Safari",
+        "source": "budget-tours"
       }
     ]
   }
