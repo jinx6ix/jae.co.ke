@@ -1,8 +1,9 @@
-import ItineraryBuilderClient from "./ItineraryBuilderClient";
+import { ItineraryBuilderClientWrapper } from "./ItineraryBuilderClientWrapper";
 
 export const metadata = {
   title: "Safari Itinerary Builder | JaeTravel Expeditions",
-  description: "Build a custom wheelchair-accessible safari itinerary across Kenya, Tanzania, Rwanda, and Uganda with JaeTravel Expeditions.",
+  description:
+    "Build a custom wheelchair-accessible safari itinerary across Kenya, Tanzania, Rwanda, and Uganda with JaeTravel Expeditions.",
   openGraph: {
     title: "Safari Itinerary Builder | JaeTravel Expeditions",
     description: "Build a custom wheelchair-accessible safari itinerary across East Africa.",
@@ -23,7 +24,6 @@ export const metadata = {
   },
 };
 
-
 export default function ItineraryBuilderPage() {
-  return <ItineraryBuilderClient />;
+  return <ItineraryBuilderClientWrapper />;
 }
