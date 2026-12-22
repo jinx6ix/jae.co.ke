@@ -34,9 +34,9 @@ export const destinations: Destination[] = [
     ],
     bestTimeToVisit:
       "July to October for the Great Migration, January to February for calving season",
-    metaTitle: "Kenya Safari Tours & Travel Guide",
+    metaTitle: "Kenya Safari Tours: Masai Mara, Amboseli & Coast",
     metaDescription:
-      "Discover Kenya safari tours including Masai Mara, Amboseli, and coastal adventures with expert guides and wildlife experiences.",
+      "Kenya safari tours covering Masai Mara, Amboseli and the coast. Expert guides, Big Five wildlife, Great Migration and beach holidays from Nairobi.",
     keywords: [
       "Kenya Safari",
       "Masai Mara Tours",

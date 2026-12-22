@@ -33,7 +33,7 @@ export const budgetTours: Tour[] = [
   {
     id: "1",
     slug: "masai-mara-3-days-budget-land-cruiser-safari",
-    title: "Masai Mara 3 Days Budget Land Cruiser Safari Kenya 2027 - Affordable Group Tour from $450",
+    title: "3-Day Masai Mara Budget Safari Kenya | From $450",
     description: "Join our affordable 3-day Masai Mara budget safari in Kenya 2027 for an unforgettable wildlife adventure. Spot the Big Five on cheap game drives in shared 4x4 Land Cruisers, with budget camping and all-inclusive meals starting from $450. Perfect for first-time safari-goers and budget travelers seeking authentic African wildlife experiences.",
     shortDescription: "Perfect short Masai Mara budget safari. See the Big Five on shared game drives, stay in budget camps, enjoy all meals. Great for first-timers and solo travelers. From $450.",
     longDescription: `Experience the magic of Africa's most famous wildlife reserve on our affordable 3-Day Masai Mara Budget Safari Kenya 2027. This carefully crafted itinerary offers first-time safari-goers and budget-conscious travelers an authentic African wildlife experience without compromising on quality or wildlife viewing opportunities. Starting from just $450 per person, this cheap Masai Mara safari package represents exceptional value for money, providing all the essentials for an unforgettable adventure in one of the world's premier wildlife destinations.
@@ -57,7 +57,7 @@ This affordable Kenya safari 2027 represents smart travel planning. While longer
 Booking is straightforward through our WhatsApp booking system, with flexible departure dates and last-minute availability often possible. We recommend booking 2-3 months in advance for peak season (July-October) to secure preferred dates. Child discounts, group rates, and customizations are available upon request.
 
 Don't miss this opportunity to experience Masai Mara's wonders at budget pricing. Whether you're a first-time safari-goer, solo traveler seeking adventure, or budget-conscious wildlife enthusiast, this 3-day Masai Mara Budget Safari delivers authentic African experiences without breaking the bank. Book now for your 2027 adventure and create memories that will last a lifetime.`,
-    metaDescription: "Book 3-day Masai Mara budget safari Kenya 2027 from $450. Big Five game drives, shared Land Cruiser, budget camping, all meals. Daily departures from Nairobi.",
+    metaDescription: "Book a 3-day Masai Mara budget safari in Kenya 2027 from $450. Big Five game drives, shared Land Cruiser, budget camping and all meals.",
     keywords: ["3-day Masai Mara budget safari", "cheap Masai Mara safari Kenya 2027", "affordable Masai Mara group tour", "budget Kenya safari packages", "Masai Mara wildlife tour from $450", "cheap group safari Kenya", "budget camping Masai Mara", "Kenya safari deals 2027"],
     price: 450,
     originalPrice: 550,

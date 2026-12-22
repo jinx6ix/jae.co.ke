@@ -632,8 +632,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "2027-12-09",
     "category": "Wildlife",
     "image": "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
-    "metaTitle": "Big Five Animals in Kenya — Complete 2027 Guide",
-    "metaDescription": "What are the Big Five animals in Kenya? This 2027 guide names all five, explains why they are called the 'Big Five', and shows you the best parks to see each one.",
+    "metaTitle": "Big Five Animals in Kenya: Where to See Each One",
+    "metaDescription": "What are the Big Five animals in Kenya — lion, leopard, elephant, rhino and buffalo — and the best parks to see each one on safari.",
     "keywords": [
       "Big Five animals Kenya",
       "what are the Big Five",
@@ -821,8 +821,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "2027-12-09",
     "category": "Travel Tips",
     "image": "https://images.jaetravel.co.ke/Lion/DSC00135.jpg",
-    "metaTitle": "How Far Is the Masai Mara from Nairobi? (2027)",
-    "metaDescription": "How far is the Masai Mara from Nairobi? The reserve is about 225 km by road or 45 minutes by air. This guide compares driving, flying, and transfer options.",
+    "metaTitle": "How Far Is Masai Mara from Nairobi by Road or Air?",
+    "metaDescription": "Masai Mara is 225 km from Nairobi by road (5–6 hours) or 45 minutes by air. Compare driving, flying and transfer options for your safari.",
     "keywords": [
       "how far is Masai Mara from Nairobi",
       "Nairobi to Masai Mara",

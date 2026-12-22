@@ -110,9 +110,9 @@ export const vehicles: Vehicle[] = [
     priceCurrency: "USD",
     description:
       "Our custom-built Toyota Land Cruiser 4x4 safari vehicles feature pop-up roofs for 360-degree game viewing, heavy-duty suspension for rough park roads, and seating for up to seven passengers. Each vehicle includes high-frequency two-way radios, charging points for cameras, a cooler box, and full safety equipment. Available for self-drive or with an experienced Kenya safari driver-guide. 2027 rates: $250/day off-peak, $300/day peak season (Jul–Sep & Dec–Jan). Rates include fuel, driver allowance, and park fees (200 kms/day).",
-    metaTitle: "Toyota Land Cruiser Safari Hire Kenya | 4x4 Safari Vehicle $250/day",
+    metaTitle: "Toyota Land Cruiser Hire Kenya | 4x4 Safari $250/day",
     metaDescription:
-      "Toyota Land Cruiser 4x4 safari hire in Kenya from $250/day. Pop-up roof game viewing, 7 seats, driver or self-drive. Best for Masai Mara, Amboseli, Tsavo. Book now.",
+      "Toyota Land Cruiser 4x4 safari hire from $250/day in Kenya. Pop-up roof game viewing, 7 seats, driver or self-drive. Best for Masai Mara.",
     keywords: [
       "Toyota Landcruiser rental",
       "4x4 safari vehicle",

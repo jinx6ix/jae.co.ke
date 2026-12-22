@@ -28,8 +28,8 @@ const URL = BASE_URL + PATH
 const NOW = "2027-11-27"
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Tour Operators in Kenya | Licensed Safari Experts",
-  description: "Looking for the best licensed tour operators in Kenya? JaeTravel Expeditions is a KATO-certified local operator offering accessible safaris, 4x4 vehicle hire, and expert-guided tours across East Africa.",
+  title: "Best Tour Operators in Kenya | Licensed Safari Experts",
+  description: "Looking for the best tour operators in Kenya? KATO-certified local operator with accessible safaris, 4x4 vehicle hire and guided East Africa tours.",
   path: "/tour-operators-in-kenya",
 })
 
