@@ -317,9 +317,35 @@ export default async function TourOperatorsPage() {
             </div>
           </div>
         </div>
-      </section>
+        </section>
 
-      <main id="main-content">
+        {/* Meet the Founder */}
+        <section className="py-12 bg-brand-dark text-white">
+        <div className="container mx-auto px-4">
+        <div className="flex flex-col md:flex-row items-center gap-8">
+          <div className="md:w-1/3">
+            <Image
+              src="https://images.jaetravel.co.ke/personels/founder/antony.jpeg"
+              alt="Antony Waititu, Founder & Chief Safari Guide at JaeTravel Expeditions"
+              width={160}
+              height={160}
+              className="rounded-full mx-auto object-cover shadow-lg shadow-orange-500/30 border-4 border-brand-orange/30"
+            />
+          </div>
+          <div className="md:w-2/3">
+            <h3 className="mb-3 font-serif text-3xl font-bold text-white">Antony Waititu</h3>
+            <p className="mb-2 text-brand-orange font-semibold">Founder &amp; Chief Safari Guide</p>
+            <p className="text-brand-muted/90 leading-relaxed">
+              Maasai guide with 22+ years in the bush. Founded JaeTravel in 2008 to make safaris
+              accessible to all. He designs every trip, guides guests, prepares the vehicles, and
+              personally audits step-free lodges across Kenya, Tanzania, Rwanda, and Uganda.
+            </p>
+          </div>
+        </div>
+        </div>
+        </section>
+
+        <main id="main-content">
 
         {/* What Makes a Top-Tier Operator */}
         <section id="how-to-choose" className="py-20 bg-brand-muted/5" aria-labelledby="how-to-choose-heading">

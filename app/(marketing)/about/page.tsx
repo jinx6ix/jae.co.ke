@@ -71,7 +71,7 @@ const aboutPageSchema = {
       "worksFor": {
         "@id": "https://www.jaetravel.co.ke/#organization"
       },
-      "image": "https://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://jae-images.c99c20d94dabd5f1b7a35c6c1fc791ec.r2.cloudflarestorage.comhttps://images.jaetravel.co.ke/Cerval%20Cat/cerval_cat_stare.webp",
+      "image": "https://images.jaetravel.co.ke/personels/founder/antony.jpeg",
       "description": "Founder of JaeTravel Expeditions in Nairobi. He designs the trips, guides guests, prepares the vehicles, and does all the photography himself, and personally audits step-free lodges and cross-border wheelchair logistics across Kenya, Tanzania, Rwanda, and Uganda."
     },
 
@@ -215,7 +215,7 @@ const teamMembers = [
     name: "Antony Waititu",
     role: "Founder & Chief Safari Guide",
     bio: "Born in the Maasai Mara region, Antony has 22+ years guiding experience. He founded JaeTravel in 2008 to make safaris accessible to all. He runs the operation end to end — guiding, vehicle preparation, and all the photography — and personally audits step-free lodges and cross-border wheelchair logistics across Kenya, Tanzania, Rwanda, and Uganda. Fluent in English, Swahili, and Maa.",
-    image: "https://images.jaetravel.co.ke/Cerval%20Cat/cerval_cat_stare.webp",
+    image: "https://images.jaetravel.co.ke/personels/founder/antony.jpeg",
   },
 ]
 
