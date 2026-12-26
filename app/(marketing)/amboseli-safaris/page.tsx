@@ -694,6 +694,18 @@ const jsonLd = {
                       </div>
                     </div>
                   </div>
+                </a>                <a href="/big-five" className="block group">
+                  <div className="rounded-xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-lg transition-all">
+                    <div className="flex items-start gap-3 mb-3">
+                      <div className="flex-shrink-0 h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <span className="text-xs font-bold">→</span>
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">Big Five Safaris</h3>
+                        <p className="text-xs text-muted-foreground mt-1">Lion, leopard, elephant, rhino, buffalo</p>
+                      </div>
+                    </div>
+                  </div>
                 </a>
             </div>
           </section>

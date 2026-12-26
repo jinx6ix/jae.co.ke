@@ -236,11 +236,11 @@ function BigFiveCard({
           <h1 className="mb-6 font-serif text-4xl md:text-6xl font-bold text-balance">
             Big Five Safari Kenya
             <br />
-            <span className="text-primary">Lion · Leopard · Elephant · Rhino · Buffalo</span>
+            <span className="text-primary">Lion · Leopard · Elephant · Rhino · Buffalo — big five safari</span>
           </h1>
           <p className="mx-auto mb-10 max-w-3xl text-xl md:text-2xl text-white/90 leading-relaxed">
-            Experience Africa’s most iconic wildlife on thrilling <strong>game drives</strong> in Kenya’s top reserves. 
-            Our <Link href="/disability-tours" className="underline">wheelchair accessible safaris</Link> ensure everyone can witness these magnificent animals up close.
+            Experience Africa’s most iconic wildlife on thrilling <strong>game drives</strong> in Kenya’s top reserves. \
+            Planning a <strong>big five safari</strong>? Our <strong>big-five</strong> specialists run accessible game drives across the Masai Mara, Amboseli, Tsavo and Lake Nakuru. Our <Link href="/disability-tours" className="underline">wheelchair accessible safaris</Link> ensure everyone can witness these magnificent animals up close.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" asChild>

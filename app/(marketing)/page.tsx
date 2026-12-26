@@ -405,6 +405,9 @@ export default function HomePage() {
               <p className="text-lg text-muted-foreground leading-relaxed">
                 For primate enthusiasts, Rwanda and Uganda offer life-changing <strong>gorilla trekking</strong> experiences.
               </p>
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                And for classic big-game viewing, our <Link href="/big-five" className="underline hover:text-primary">Big Five safaris</Link> cover lion, leopard, elephant, rhino and buffalo across Kenya&rsquo;s top parks.
+              </p>
             </div>
           </div>
 
